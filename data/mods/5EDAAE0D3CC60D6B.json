@@ -1,0 +1,37 @@
+{
+ "guid": "5EDAAE0D3CC60D6B",
+ "name": "DCO_AI Reforger",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "version": "0.4.149",
+   "status": "submitted",
+   "values": {
+    "script_files": 405,
+    "classes": 2253,
+    "static_kb": 8878,
+    "functions_types": 1611,
+    "static_initializers": -4
+   },
+   "submissions": [
+    {
+     "issue": 1,
+     "by": "0xmex",
+     "measured": "2026-12-06",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.0",
+     "values": {
+      "script_files": 405,
+      "classes": 2253,
+      "static_kb": 8878,
+      "functions_types": 1611,
+      "static_initializers": -4
+     },
+     "compile_ms": 377.8,
+     "world_load_ms": 200.9
+    }
+   ]
+  }
+ ]
+}

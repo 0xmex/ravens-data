@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "guid": "vanilla",
+  "name": "Arma Reforger (no mods)",
+  "game_version": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 5779,
+   "classes": 11215,
+   "static_kb": 26091,
+   "functions_types": 4557,
+   "static_initializers": 774
+  }
+ },
+ {
+  "guid": "5EDAAE0D3CC60D6B",
+  "name": "DCO_AI Reforger",
+  "game_version": "1.9.0.42",
+  "version": "0.4.149",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 405,
+   "classes": 2253,
+   "static_kb": 8878,
+   "functions_types": 1611,
+   "static_initializers": -4
+  }
+ },
+ {
+  "guid": "69EAC5DC179C48C8",
+  "name": "Silence - PVE Remix Mod",
+  "game_version": "1.9.0.42",
+  "version": "1.1.73",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 91,
+   "static_kb": 456,
+   "functions_types": 95,
+   "static_initializers": 0
+  }
+ }
+]

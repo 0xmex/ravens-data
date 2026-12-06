@@ -57,7 +57,7 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
 
 ## How a value gets here
 
-1. An admin measures on their own machine: `muninn initcost -config server.json -alone -limits` (or
+1. An admin measures on their own machine: `muninn initcost -config config.json -alone -limits` (or
    `-mods <GUID>,<GUID>`). Each mod is started with only the mods it needs and compared with a start without mods.
 2. At the end Muninn asks whether to submit and opens the [issue form](https://github.com/0xmex/ravens-data/issues/new?template=submit.yml)
    filled in. The admin checks it and submits it under their own GitHub account.

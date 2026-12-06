@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Measure on your own machine with [Muninn](https://github.com/0xmex/ravens/releases):
-        `muninn initcost -config server.json -alone -limits` (or `-mods <GUID>,<GUID>`). At the end Muninn asks
+        `muninn initcost -config config.json -alone -limits` (or `-mods <GUID>,<GUID>`). At the end Muninn asks
         whether to submit and opens this form filled in. You can also paste the content of `initcost.json` into
         the Measurement field.
 

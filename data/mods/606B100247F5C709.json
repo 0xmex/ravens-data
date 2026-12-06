@@ -1,0 +1,51 @@
+{
+ "guid": "606B100247F5C709",
+ "name": "Bacon Loadout Editor",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.9.0",
+   "status": "submitted",
+   "values": {
+    "script_files": 27,
+    "classes": 104,
+    "static_kb": 331,
+    "functions_types": 61,
+    "static_initializers": 11
+   },
+   "own": {
+    "script_files": 27,
+    "classes": 104,
+    "static_kb": 331,
+    "functions_types": 61,
+    "static_initializers": 11
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 27,
+      "classes": 104,
+      "static_kb": 331,
+      "functions_types": 61,
+      "static_initializers": 11
+     },
+     "own": {
+      "script_files": 27,
+      "classes": 104,
+      "static_kb": 331,
+      "functions_types": 61,
+      "static_initializers": 11
+     },
+     "compile_ms": 34.1,
+     "world_load_ms": -942.3
+    }
+   ]
+  }
+ ]
+}

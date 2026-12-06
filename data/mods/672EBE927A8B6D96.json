@@ -1,0 +1,58 @@
+{
+ "guid": "672EBE927A8B6D96",
+ "name": "Zagoria 89 T80U",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.22",
+   "needs": [
+    {
+     "guid": "696AFA6207142000",
+     "name": "TALOS",
+     "version": "1.0.90"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 92,
+    "classes": 258,
+    "static_kb": 1606,
+    "functions_types": 163,
+    "static_initializers": 39
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 4,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 92,
+      "classes": 258,
+      "static_kb": 1606,
+      "functions_types": 163,
+      "static_initializers": 39
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 4,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 78.3,
+     "world_load_ms": -767.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "guid": "66C2ED22F25B05C9",
+ "name": "FORTEX Framework",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.48",
+   "needs": [
+    {
+     "guid": "645F08FA9E7CDEDE",
+     "name": "Attachment Framework",
+     "version": "1.0.43"
+    },
+    {
+     "guid": "64722DADC53CB75E",
+     "name": "NV-System",
+     "version": "1.0.40"
+    },
+    {
+     "guid": "687CD82F6E41D627",
+     "name": "Attachment Framework-Core",
+     "version": "1.0.20"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 102,
+    "classes": 370,
+    "static_kb": 734,
+    "functions_types": 156,
+    "static_initializers": 7
+   },
+   "own": {
+    "script_files": 39,
+    "classes": 218,
+    "static_kb": 480,
+    "functions_types": 98,
+    "static_initializers": 7
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 102,
+      "classes": 370,
+      "static_kb": 734,
+      "functions_types": 156,
+      "static_initializers": 7
+     },
+     "own": {
+      "script_files": 39,
+      "classes": 218,
+      "static_kb": 480,
+      "functions_types": 98,
+      "static_initializers": 7
+     },
+     "compile_ms": 40.6,
+     "world_load_ms": -830.5
+    }
+   ]
+  }
+ ]
+}

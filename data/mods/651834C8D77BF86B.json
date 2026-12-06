@@ -1,0 +1,68 @@
+{
+ "guid": "651834C8D77BF86B",
+ "name": "GRS - Modular Vests \u0026 Rigs",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.45",
+   "needs": [
+    {
+     "guid": "6515672F96701110",
+     "name": "GRS - Essentials",
+     "version": "1.0.70"
+    },
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 35,
+    "classes": 101,
+    "static_kb": 95,
+    "functions_types": 17,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 35,
+      "classes": 101,
+      "static_kb": 95,
+      "functions_types": 17,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 25.2,
+     "world_load_ms": -794.6
+    }
+   ]
+  }
+ ]
+}

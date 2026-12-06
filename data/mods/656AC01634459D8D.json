@@ -1,0 +1,51 @@
+{
+ "guid": "656AC01634459D8D",
+ "name": "Map Drawing",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.1.1",
+   "status": "submitted",
+   "values": {
+    "script_files": 7,
+    "classes": 11,
+    "static_kb": 49,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 7,
+    "classes": 11,
+    "static_kb": 49,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 7,
+      "classes": 11,
+      "static_kb": 49,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 7,
+      "classes": 11,
+      "static_kb": 49,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "compile_ms": -2.2,
+     "world_load_ms": -952.6
+    }
+   ]
+  }
+ ]
+}

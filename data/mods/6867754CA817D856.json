@@ -1,0 +1,58 @@
+{
+ "guid": "6867754CA817D856",
+ "name": "6TP - Military Free Fall",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.16",
+   "needs": [
+    {
+     "guid": "69EEAA01F4A11001",
+     "name": "Grey Mans Chute Framework",
+     "version": "0.2.8"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 18,
+    "classes": 39,
+    "static_kb": 206,
+    "functions_types": 18,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 14,
+    "static_kb": 2,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 18,
+      "classes": 39,
+      "static_kb": 206,
+      "functions_types": 18,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 14,
+      "static_kb": 2,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 3.6,
+     "world_load_ms": -978.1
+    }
+   ]
+  }
+ ]
+}

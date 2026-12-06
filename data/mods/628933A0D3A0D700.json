@@ -1,0 +1,63 @@
+{
+ "guid": "628933A0D3A0D700",
+ "name": "WCS_Mi-24V",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "9.1.0",
+   "needs": [
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "62CCD69DD17E4F2F",
+     "name": "AKI_Core",
+     "version": "9.0.2"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 280,
+    "classes": 766,
+    "static_kb": 2208,
+    "functions_types": 414,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 4,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 280,
+      "classes": 766,
+      "static_kb": 2208,
+      "functions_types": 414,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 4,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 106,
+     "world_load_ms": -631.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "guid": "690F67E53E6EDB09",
+ "name": "BFS - F.R.I.E.S Reforged",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.7",
+   "needs": [
+    {
+     "guid": "69156B5B321244C9",
+     "name": "Physics Rope",
+     "version": "1.0.7"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 9,
+    "classes": 28,
+    "static_kb": 167,
+    "functions_types": 23,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 6,
+    "classes": 21,
+    "static_kb": 114,
+    "functions_types": 16,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 9,
+      "classes": 28,
+      "static_kb": 167,
+      "functions_types": 23,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 6,
+      "classes": 21,
+      "static_kb": 114,
+      "functions_types": 16,
+      "static_initializers": 0
+     },
+     "compile_ms": 15,
+     "world_load_ms": -856
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "guid": "F583B9B2D9C0B25B",
+ "name": "Triad ACE Trenches",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "status": "submitted",
+   "values": {
+    "script_files": 134,
+    "classes": 215,
+    "static_kb": 298,
+    "functions_types": 63,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 134,
+    "classes": 215,
+    "static_kb": 298,
+    "functions_types": 63,
+    "static_initializers": 12
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 134,
+      "classes": 215,
+      "static_kb": 298,
+      "functions_types": 63,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 134,
+      "classes": 215,
+      "static_kb": 298,
+      "functions_types": 63,
+      "static_initializers": 12
+     },
+     "compile_ms": 16.8,
+     "world_load_ms": -916.8
+    }
+   ]
+  }
+ ]
+}

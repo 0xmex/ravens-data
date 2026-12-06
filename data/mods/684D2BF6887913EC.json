@@ -1,0 +1,58 @@
+{
+ "guid": "684D2BF6887913EC",
+ "name": "SHS- IVAS",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.161",
+   "needs": [
+    {
+     "guid": "688719AD953F7AD6",
+     "name": "SHS Modular Framework",
+     "version": "1.2.15"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 145,
+    "classes": 546,
+    "static_kb": 1484,
+    "functions_types": 256,
+    "static_initializers": 39
+   },
+   "own": {
+    "script_files": 91,
+    "classes": 293,
+    "static_kb": 1198,
+    "functions_types": 210,
+    "static_initializers": 35
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 145,
+      "classes": 546,
+      "static_kb": 1484,
+      "functions_types": 256,
+      "static_initializers": 39
+     },
+     "own": {
+      "script_files": 91,
+      "classes": 293,
+      "static_kb": 1198,
+      "functions_types": 210,
+      "static_initializers": 35
+     },
+     "compile_ms": 71.3,
+     "world_load_ms": -837.5
+    }
+   ]
+  }
+ ]
+}

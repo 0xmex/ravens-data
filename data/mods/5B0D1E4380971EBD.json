@@ -1,0 +1,51 @@
+{
+ "guid": "5B0D1E4380971EBD",
+ "name": "COALITION Squad Interface",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.9.12",
+   "status": "submitted",
+   "values": {
+    "script_files": 53,
+    "classes": 110,
+    "static_kb": 583,
+    "functions_types": 115,
+    "static_initializers": 140
+   },
+   "own": {
+    "script_files": 53,
+    "classes": 110,
+    "static_kb": 583,
+    "functions_types": 115,
+    "static_initializers": 140
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 53,
+      "classes": 110,
+      "static_kb": 583,
+      "functions_types": 115,
+      "static_initializers": 140
+     },
+     "own": {
+      "script_files": 53,
+      "classes": 110,
+      "static_kb": 583,
+      "functions_types": 115,
+      "static_initializers": 140
+     },
+     "compile_ms": 20.5,
+     "world_load_ms": -978.5
+    }
+   ]
+  }
+ ]
+}

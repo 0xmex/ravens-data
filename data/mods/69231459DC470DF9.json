@@ -1,0 +1,51 @@
+{
+ "guid": "69231459DC470DF9",
+ "name": "Integrity Script System",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.4.2",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 6,
+    "static_kb": 11,
+    "functions_types": 3,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 6,
+    "static_kb": 11,
+    "functions_types": 3,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 2,
+      "classes": 6,
+      "static_kb": 11,
+      "functions_types": 3,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 6,
+      "static_kb": 11,
+      "functions_types": 3,
+      "static_initializers": 1
+     },
+     "compile_ms": 17.4,
+     "world_load_ms": -972
+    }
+   ]
+  }
+ ]
+}

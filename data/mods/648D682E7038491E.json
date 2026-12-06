@@ -1,0 +1,68 @@
+{
+ "guid": "648D682E7038491E",
+ "name": "ADSSway - Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.3.42",
+   "needs": [
+    {
+     "guid": "6608FD6F58F3B90A",
+     "name": "ADSSway - PIP DOF - TEST",
+     "version": "1.0.9"
+    },
+    {
+     "guid": "6632F94B46173164",
+     "name": "Rayzi Utils",
+     "version": "1.0.12"
+    },
+    {
+     "guid": "684608DD7C7E0DFB",
+     "name": "Aiming Deadzone",
+     "version": "1.0.21"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 23,
+    "classes": 26,
+    "static_kb": 158,
+    "functions_types": 15,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 14,
+    "classes": 13,
+    "static_kb": 112,
+    "functions_types": 7,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 23,
+      "classes": 26,
+      "static_kb": 158,
+      "functions_types": 15,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 14,
+      "classes": 13,
+      "static_kb": 112,
+      "functions_types": 7,
+      "static_initializers": 0
+     },
+     "compile_ms": 6.7,
+     "world_load_ms": -885.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "guid": "633D67EA4C3EDB17",
+ "name": "T.A.O DEV",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.64",
+   "status": "submitted",
+   "values": {
+    "script_files": 18,
+    "classes": 25,
+    "static_kb": 91,
+    "functions_types": 14,
+    "static_initializers": 4
+   },
+   "own": {
+    "script_files": 18,
+    "classes": 25,
+    "static_kb": 91,
+    "functions_types": 14,
+    "static_initializers": 4
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 18,
+      "classes": 25,
+      "static_kb": 91,
+      "functions_types": 14,
+      "static_initializers": 4
+     },
+     "own": {
+      "script_files": 18,
+      "classes": 25,
+      "static_kb": 91,
+      "functions_types": 14,
+      "static_initializers": 4
+     },
+     "compile_ms": 6.5,
+     "world_load_ms": -2667.6
+    }
+   ]
+  }
+ ]
+}

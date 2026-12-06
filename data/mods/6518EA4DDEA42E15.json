@@ -1,0 +1,88 @@
+{
+ "guid": "6518EA4DDEA42E15",
+ "name": "GRS - Bundle",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.12",
+   "needs": [
+    {
+     "guid": "6515672F96701110",
+     "name": "GRS - Essentials",
+     "version": "1.0.70"
+    },
+    {
+     "guid": "65157D09F042428A",
+     "name": "GRS - Apparel",
+     "version": "1.0.68"
+    },
+    {
+     "guid": "651834C8D77BF86B",
+     "name": "GRS - Modular Vests \u0026 Rigs",
+     "version": "1.0.45"
+    },
+    {
+     "guid": "65183608D6DA5728",
+     "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+     "version": "1.0.59"
+    },
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    },
+    {
+     "guid": "6A4C66E4F04065A3",
+     "name": "GRS - Watches",
+     "version": "1.0.6"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 40,
+    "classes": 120,
+    "static_kb": 117,
+    "functions_types": 20,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 40,
+      "classes": 120,
+      "static_kb": 117,
+      "functions_types": 20,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 32.3,
+     "world_load_ms": -985.4
+    }
+   ]
+  }
+ ]
+}

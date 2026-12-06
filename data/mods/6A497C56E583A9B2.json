@@ -1,0 +1,58 @@
+{
+ "guid": "6A497C56E583A9B2",
+ "name": "Kova x ATAK Plugin Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.3",
+   "needs": [
+    {
+     "guid": "6A49417788E13618",
+     "name": "Kova x ATAK",
+     "version": "0.0.10"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 159,
+    "classes": 435,
+    "static_kb": 2680,
+    "functions_types": 485,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 12,
+    "classes": 42,
+    "static_kb": 151,
+    "functions_types": 26,
+    "static_initializers": 2
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 159,
+      "classes": 435,
+      "static_kb": 2680,
+      "functions_types": 485,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 12,
+      "classes": 42,
+      "static_kb": 151,
+      "functions_types": 26,
+      "static_initializers": 2
+     },
+     "compile_ms": 120.4,
+     "world_load_ms": -912.5
+    }
+   ]
+  }
+ ]
+}

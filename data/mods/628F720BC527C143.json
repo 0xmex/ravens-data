@@ -1,0 +1,73 @@
+{
+ "guid": "628F720BC527C143",
+ "name": "Rayzis Optics",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.3.85",
+   "needs": [
+    {
+     "guid": "6632F94B46173164",
+     "name": "Rayzi Utils",
+     "version": "1.0.12"
+    },
+    {
+     "guid": "6738DB574AAA1CB4",
+     "name": "Advanced Zeroing System",
+     "version": "1.0.22"
+    },
+    {
+     "guid": "6A3CCEC67529CE12",
+     "name": "Nested Attachments - Core",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6A46D7D65A7A5C9A",
+     "name": "Nested Attachments - Content",
+     "version": "1.0.0"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 34,
+    "classes": 183,
+    "static_kb": 243,
+    "functions_types": 45,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 14,
+    "classes": 36,
+    "static_kb": 102,
+    "functions_types": 11,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 34,
+      "classes": 183,
+      "static_kb": 243,
+      "functions_types": 45,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 14,
+      "classes": 36,
+      "static_kb": 102,
+      "functions_types": 11,
+      "static_initializers": 0
+     },
+     "compile_ms": 22.3,
+     "world_load_ms": -803.6
+    }
+   ]
+  }
+ ]
+}

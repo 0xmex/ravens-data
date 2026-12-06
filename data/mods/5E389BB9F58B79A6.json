@@ -1,0 +1,58 @@
+{
+ "guid": "5E389BB9F58B79A6",
+ "name": "WCS_SpaceCore",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "9.1.0",
+   "needs": [
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 283,
+    "classes": 749,
+    "static_kb": 2088,
+    "functions_types": 384,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 20,
+    "classes": 56,
+    "static_kb": 53,
+    "functions_types": 6,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 283,
+      "classes": 749,
+      "static_kb": 2088,
+      "functions_types": 384,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 20,
+      "classes": 56,
+      "static_kb": 53,
+      "functions_types": 6,
+      "static_initializers": 0
+     },
+     "compile_ms": 88.4,
+     "world_load_ms": -738.7
+    }
+   ]
+  }
+ ]
+}

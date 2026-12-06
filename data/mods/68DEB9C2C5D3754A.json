@@ -1,0 +1,51 @@
+{
+ "guid": "68DEB9C2C5D3754A",
+ "name": "Whiskey Middle East Ambience",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.2",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 19,
+    "static_kb": 72,
+    "functions_types": 14,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 19,
+    "static_kb": 72,
+    "functions_types": 14,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 2,
+      "classes": 19,
+      "static_kb": 72,
+      "functions_types": 14,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 19,
+      "static_kb": 72,
+      "functions_types": 14,
+      "static_initializers": 1
+     },
+     "compile_ms": 7.1,
+     "world_load_ms": -738.2
+    }
+   ]
+  }
+ ]
+}

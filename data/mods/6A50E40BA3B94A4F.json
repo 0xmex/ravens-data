@@ -1,0 +1,51 @@
+{
+ "guid": "6A50E40BA3B94A4F",
+ "name": "Milsim Creator Framework-Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.62",
+   "status": "submitted",
+   "values": {
+    "script_files": 148,
+    "classes": 537,
+    "static_kb": 1471,
+    "functions_types": 319,
+    "static_initializers": 23
+   },
+   "own": {
+    "script_files": 148,
+    "classes": 537,
+    "static_kb": 1471,
+    "functions_types": 319,
+    "static_initializers": 23
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 148,
+      "classes": 537,
+      "static_kb": 1471,
+      "functions_types": 319,
+      "static_initializers": 23
+     },
+     "own": {
+      "script_files": 148,
+      "classes": 537,
+      "static_kb": 1471,
+      "functions_types": 319,
+      "static_initializers": 23
+     },
+     "compile_ms": 51.6,
+     "world_load_ms": -897.5
+    }
+   ]
+  }
+ ]
+}

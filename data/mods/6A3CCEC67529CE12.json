@@ -1,0 +1,51 @@
+{
+ "guid": "6A3CCEC67529CE12",
+ "name": "Nested Attachments - Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "status": "submitted",
+   "values": {
+    "script_files": 9,
+    "classes": 124,
+    "static_kb": 84,
+    "functions_types": 19,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 9,
+    "classes": 124,
+    "static_kb": 84,
+    "functions_types": 19,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 9,
+      "classes": 124,
+      "static_kb": 84,
+      "functions_types": 19,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 9,
+      "classes": 124,
+      "static_kb": 84,
+      "functions_types": 19,
+      "static_initializers": 0
+     },
+     "compile_ms": 13.1,
+     "world_load_ms": -916.8
+    }
+   ]
+  }
+ ]
+}

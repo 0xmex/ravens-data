@@ -1,0 +1,51 @@
+{
+ "guid": "68AB562502EB08A3",
+ "name": "GRS_BEARDS",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.8",
+   "status": "submitted",
+   "values": {
+    "script_files": 3,
+    "classes": 14,
+    "static_kb": 2,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 14,
+    "static_kb": 2,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 3,
+      "classes": 14,
+      "static_kb": 2,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 14,
+      "static_kb": 2,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 9.9,
+     "world_load_ms": -974.3
+    }
+   ]
+  }
+ ]
+}

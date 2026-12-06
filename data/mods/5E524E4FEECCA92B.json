@@ -1,0 +1,63 @@
+{
+ "guid": "5E524E4FEECCA92B",
+ "name": "WCS_BMP-1",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "9.0.2",
+   "needs": [
+    {
+     "guid": "5E389BB9F58B79A6",
+     "name": "WCS_SpaceCore",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 284,
+    "classes": 765,
+    "static_kb": 2091,
+    "functions_types": 384,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 16,
+    "static_kb": 3,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 284,
+      "classes": 765,
+      "static_kb": 2091,
+      "functions_types": 384,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 16,
+      "static_kb": 3,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 79.6,
+     "world_load_ms": -747.3
+    }
+   ]
+  }
+ ]
+}

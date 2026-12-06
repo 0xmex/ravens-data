@@ -1,0 +1,58 @@
+{
+ "guid": "62CCD69DD17E4F2F",
+ "name": "AKI_Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "9.0.2",
+   "needs": [
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 279,
+    "classes": 762,
+    "static_kb": 2208,
+    "functions_types": 414,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 16,
+    "classes": 69,
+    "static_kb": 173,
+    "functions_types": 36,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 279,
+      "classes": 762,
+      "static_kb": 2208,
+      "functions_types": 414,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 16,
+      "classes": 69,
+      "static_kb": 173,
+      "functions_types": 36,
+      "static_initializers": 0
+     },
+     "compile_ms": 83.6,
+     "world_load_ms": -601
+    }
+   ]
+  }
+ ]
+}

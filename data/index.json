@@ -4,13 +4,817 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 5779,
    "classes": 11215,
    "static_kb": 26091,
    "functions_types": 4557,
    "static_initializers": 774
+  }
+ },
+ {
+  "guid": "6867754CA817D856",
+  "name": "6TP - Military Free Fall",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.16",
+  "needs": [
+   {
+    "guid": "69EEAA01F4A11001",
+    "name": "Grey Mans Chute Framework",
+    "version": "0.2.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 18,
+   "classes": 39,
+   "static_kb": 206,
+   "functions_types": 18,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 14,
+   "static_kb": 2,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "648D682E7038491E",
+  "name": "ADSSway - Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.3.42",
+  "needs": [
+   {
+    "guid": "6608FD6F58F3B90A",
+    "name": "ADSSway - PIP DOF - TEST",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "6632F94B46173164",
+    "name": "Rayzi Utils",
+    "version": "1.0.12"
+   },
+   {
+    "guid": "684608DD7C7E0DFB",
+    "name": "Aiming Deadzone",
+    "version": "1.0.21"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 23,
+   "classes": 26,
+   "static_kb": 158,
+   "functions_types": 15,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 14,
+   "classes": 13,
+   "static_kb": 112,
+   "functions_types": 7,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6608FD6F58F3B90A",
+  "name": "ADSSway - PIP DOF - TEST",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.9",
+  "needs": [
+   {
+    "guid": "6632F94B46173164",
+    "name": "Rayzi Utils",
+    "version": "1.0.12"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 5,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 4,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6738DB574AAA1CB4",
+  "name": "Advanced Zeroing System",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 10,
+   "classes": 21,
+   "static_kb": 56,
+   "functions_types": 13,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 21,
+   "static_kb": 56,
+   "functions_types": 13,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "6877455D094BA18C",
+  "name": "AI Horny Mute",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "684608DD7C7E0DFB",
+  "name": "Aiming Deadzone",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.21",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 7,
+   "classes": 10,
+   "static_kb": 41,
+   "functions_types": 5,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 10,
+   "static_kb": 41,
+   "functions_types": 5,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "62CCD69DD17E4F2F",
+  "name": "AKI_Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.0.2",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 279,
+   "classes": 762,
+   "static_kb": 2208,
+   "functions_types": 414,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 16,
+   "classes": 69,
+   "static_kb": 173,
+   "functions_types": 36,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6266DCA9193C705E",
+  "name": "Anizay",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.13",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "2E9A9A2776A918B1",
+  "name": "Arabic Voices",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A2975EAD3E138CE",
+  "name": "arsenal",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.43",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 8,
+   "static_kb": 19,
+   "functions_types": 3,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 8,
+   "static_kb": 19,
+   "functions_types": 3,
+   "static_initializers": 2
+  }
+ },
+ {
+  "guid": "64ED6553B8AF6B62",
+  "name": "Atmospheric Weather Mod",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.39",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "645F08FA9E7CDEDE",
+  "name": "Attachment Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.43",
+  "needs": [
+   {
+    "guid": "687CD82F6E41D627",
+    "name": "Attachment Framework-Core",
+    "version": "1.0.20"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 34,
+   "classes": 102,
+   "static_kb": 164,
+   "functions_types": 38,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "687CD82F6E41D627",
+  "name": "Attachment Framework-Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.20",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 34,
+   "classes": 102,
+   "static_kb": 164,
+   "functions_types": 38,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 34,
+   "classes": 102,
+   "static_kb": 164,
+   "functions_types": 38,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "606B100247F5C709",
+  "name": "Bacon Loadout Editor",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.9.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 27,
+   "classes": 104,
+   "static_kb": 331,
+   "functions_types": 61,
+   "static_initializers": 11
+  },
+  "own": {
+   "script_files": 27,
+   "classes": 104,
+   "static_kb": 331,
+   "functions_types": 61,
+   "static_initializers": 11
+  }
+ },
+ {
+  "guid": "66AC017A37713A62",
+  "name": "BetterSounds Voice overhaul",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "59673B6FBB95459F",
+  "name": "BetterTracers -ABANDONED-",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.0.4",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 4,
+   "classes": 7,
+   "static_kb": 27,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 7,
+   "static_kb": 27,
+   "functions_types": 2,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "695CF766C1D378B4",
+  "name": "BFS - Custom Player Names",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.5",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 10,
+   "classes": 13,
+   "static_kb": 36,
+   "functions_types": 8,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 13,
+   "static_kb": 36,
+   "functions_types": 8,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "695F3EBA39E5AC0F",
+  "name": "BFS - Custom Player Names CSI",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.4",
+  "needs": [
+   {
+    "guid": "5B0D1E4380971EBD",
+    "name": "COALITION Squad Interface",
+    "version": "1.9.12"
+   },
+   {
+    "guid": "695CF766C1D378B4",
+    "name": "BFS - Custom Player Names",
+    "version": "0.0.5"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 124,
+   "static_kb": 620,
+   "functions_types": 123,
+   "static_initializers": 140
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "690F67E53E6EDB09",
+  "name": "BFS - F.R.I.E.S Reforged",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "needs": [
+   {
+    "guid": "69156B5B321244C9",
+    "name": "Physics Rope",
+    "version": "1.0.7"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 9,
+   "classes": 28,
+   "static_kb": 167,
+   "functions_types": 23,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 21,
+   "static_kb": 114,
+   "functions_types": 16,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5F1EE615E7AE3106",
+  "name": "BGONE",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.25",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 25,
+   "classes": 38,
+   "static_kb": 95,
+   "functions_types": 13,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 38,
+   "static_kb": 95,
+   "functions_types": 13,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "5C9758250C8C56F1",
+  "name": "Bon Action Animations",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 17,
+   "classes": 38,
+   "static_kb": 55,
+   "functions_types": 13,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 38,
+   "static_kb": 55,
+   "functions_types": 13,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "646B350F36C6D3E4",
+  "name": "Breachable Doors",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.11",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 26,
+   "classes": 35,
+   "static_kb": 73,
+   "functions_types": 15,
+   "static_initializers": 7
+  },
+  "own": {
+   "script_files": 26,
+   "classes": 35,
+   "static_kb": 73,
+   "functions_types": 15,
+   "static_initializers": 7
+  }
+ },
+ {
+  "guid": "6174A376E06661BF",
+  "name": "Brutal Voices",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "59673B087BFF710C",
+  "name": "Bundeswehr Mod",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.3.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 120,
+   "classes": 344,
+   "static_kb": 912,
+   "functions_types": 141,
+   "static_initializers": 5
+  },
+  "own": {
+   "script_files": 120,
+   "classes": 344,
+   "static_kb": 912,
+   "functions_types": 141,
+   "static_initializers": 5
+  }
+ },
+ {
+  "guid": "661B062B26BDB12F",
+  "name": "Catch a Ride",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A660DA9870D64EA",
+  "name": "Chimeras More Map Markers",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "61BD6595183FCEBD",
+  "name": "Chungus Bolt Guns",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.68",
+  "needs": [
+   {
+    "guid": "66D6340C1D565C98",
+    "name": "Chungus Core",
+    "version": "1.0.14"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 55,
+   "classes": 130,
+   "static_kb": 383,
+   "functions_types": 80,
+   "static_initializers": 7
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "66D6340C1D565C98",
+  "name": "Chungus Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.14",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 55,
+   "classes": 130,
+   "static_kb": 383,
+   "functions_types": 80,
+   "static_initializers": 7
+  },
+  "own": {
+   "script_files": 55,
+   "classes": 130,
+   "static_kb": 383,
+   "functions_types": 80,
+   "static_initializers": 7
+  }
+ },
+ {
+  "guid": "632759EBF041FA2D",
+  "name": "CM-SquadRadioSound",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.11",
+  "needs": [
+   {
+    "guid": "64C4C737F0774668",
+    "name": "CM-SquadRadioSound-Addon",
+    "version": "0.0.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 4,
+   "classes": 7,
+   "static_kb": 75,
+   "functions_types": 12,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 7,
+   "static_kb": 75,
+   "functions_types": 12,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "64C4C737F0774668",
+  "name": "CM-SquadRadioSound-Addon",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5B0D1E4380971EBD",
+  "name": "COALITION Squad Interface",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.9.12",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 53,
+   "classes": 110,
+   "static_kb": 583,
+   "functions_types": 115,
+   "static_initializers": 140
+  },
+  "own": {
+   "script_files": 53,
+   "classes": 110,
+   "static_kb": 583,
+   "functions_types": 115,
+   "static_initializers": 140
+  }
+ },
+ {
+  "guid": "68FCF11534562F2E",
+  "name": "Competent AI driving",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5F268647F8A1A1F4",
+  "name": "CRX Enfusion A.I.",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.3.78",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 220,
+   "classes": 273,
+   "static_kb": 743,
+   "functions_types": 95,
+   "static_initializers": 20
+  },
+  "own": {
+   "script_files": 220,
+   "classes": 273,
+   "static_kb": 743,
+   "functions_types": 95,
+   "static_initializers": 20
   }
  },
  {
@@ -29,6 +833,1776 @@
   }
  },
  {
+  "guid": "69D4B8A05C764676",
+  "name": "Death sound effect",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 3,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 3,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5F2944B7474F043F",
+  "name": "Disable Game Master Budgets",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 4,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 4,
+   "functions_types": 2,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5EF8AADD3B3C81F2",
+  "name": "Disable VON unconscious",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "665C00EFCCAE1AB3",
+  "name": "EE_Suppression",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 12,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 12,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A02B35D22BF34F1",
+  "name": "FORTEX - RTG TEST Delete",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "needs": [
+   {
+    "guid": "645F08FA9E7CDEDE",
+    "name": "Attachment Framework",
+    "version": "1.0.43"
+   },
+   {
+    "guid": "64722DADC53CB75E",
+    "name": "NV-System",
+    "version": "1.0.40"
+   },
+   {
+    "guid": "66C2ED22F25B05C9",
+    "name": "FORTEX Framework",
+    "version": "1.0.48"
+   },
+   {
+    "guid": "687CD82F6E41D627",
+    "name": "Attachment Framework-Core",
+    "version": "1.0.20"
+   },
+   {
+    "guid": "6A06D038F879DCFB",
+    "name": "FORTEX RTG Asset pack",
+    "version": "1.0.10"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 102,
+   "classes": 370,
+   "static_kb": 734,
+   "functions_types": 156,
+   "static_initializers": 7
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "66C2ED22F25B05C9",
+  "name": "FORTEX Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.48",
+  "needs": [
+   {
+    "guid": "645F08FA9E7CDEDE",
+    "name": "Attachment Framework",
+    "version": "1.0.43"
+   },
+   {
+    "guid": "64722DADC53CB75E",
+    "name": "NV-System",
+    "version": "1.0.40"
+   },
+   {
+    "guid": "687CD82F6E41D627",
+    "name": "Attachment Framework-Core",
+    "version": "1.0.20"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 102,
+   "classes": 370,
+   "static_kb": 734,
+   "functions_types": 156,
+   "static_initializers": 7
+  },
+  "own": {
+   "script_files": 39,
+   "classes": 218,
+   "static_kb": 480,
+   "functions_types": 98,
+   "static_initializers": 7
+  }
+ },
+ {
+  "guid": "6A06D038F879DCFB",
+  "name": "FORTEX RTG Asset pack",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "696107822DD5B47E",
+  "name": "FRS_Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.169",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 166,
+   "classes": 350,
+   "static_kb": 1895,
+   "functions_types": 269,
+   "static_initializers": 15
+  },
+  "own": {
+   "script_files": 166,
+   "classes": 350,
+   "static_kb": 1895,
+   "functions_types": 269,
+   "static_initializers": 15
+  }
+ },
+ {
+  "guid": "6996E9DDF9E5F3BF",
+  "name": "G-Series G300",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.13",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 263,
+   "classes": 693,
+   "static_kb": 2035,
+   "functions_types": 378,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5994AD5A9F33BE57",
+  "name": "Game Master FX",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.9.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 30,
+   "classes": 62,
+   "static_kb": 81,
+   "functions_types": 11,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 30,
+   "classes": 62,
+   "static_kb": 81,
+   "functions_types": 11,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "666947D8218E3B3F",
+  "name": "GM Trenches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "69EEAA01F4A11001",
+  "name": "Grey Mans Chute Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.2.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 15,
+   "classes": 25,
+   "static_kb": 204,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 25,
+   "static_kb": 204,
+   "functions_types": 17,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65157D09F042428A",
+  "name": "GRS - Apparel",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.68",
+  "needs": [
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 36,
+   "classes": 55,
+   "static_kb": 93,
+   "functions_types": 18,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 12,
+   "static_kb": -1,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65183608D6DA5728",
+  "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.59",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.70"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 33,
+   "classes": 99,
+   "static_kb": 94,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6518EA4DDEA42E15",
+  "name": "GRS - Bundle",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.70"
+   },
+   {
+    "guid": "65157D09F042428A",
+    "name": "GRS - Apparel",
+    "version": "1.0.68"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.45"
+   },
+   {
+    "guid": "65183608D6DA5728",
+    "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+    "version": "1.0.59"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "6A4C66E4F04065A3",
+    "name": "GRS - Watches",
+    "version": "1.0.6"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 120,
+   "static_kb": 117,
+   "functions_types": 20,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65DACC64CE785B6C",
+  "name": "GRS - Dev Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.56",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 32,
+   "classes": 41,
+   "static_kb": 89,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 32,
+   "classes": 41,
+   "static_kb": 89,
+   "functions_types": 17,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6515672F96701110",
+  "name": "GRS - Essentials",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.70",
+  "needs": [
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 33,
+   "classes": 99,
+   "static_kb": 94,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 58,
+   "static_kb": 5,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "651834C8D77BF86B",
+  "name": "GRS - Modular Vests \u0026 Rigs",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.45",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.70"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 35,
+   "classes": 101,
+   "static_kb": 95,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "657B064AE0E231DF",
+  "name": "GRS - Patches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.27",
+  "needs": [
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 34,
+   "classes": 43,
+   "static_kb": 94,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 2,
+   "static_kb": 5,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A4C66E4F04065A3",
+  "name": "GRS - Watches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 7,
+   "static_kb": 20,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 7,
+   "static_kb": 20,
+   "functions_types": 3,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A151CBBC7B43726",
+  "name": "GRS Armor Plates",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.70"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.45"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "6A2975EAD3E138CE",
+    "name": "arsenal",
+    "version": "0.0.43"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 116,
+   "static_kb": 130,
+   "functions_types": 24,
+   "static_initializers": 3
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 7,
+   "static_kb": 16,
+   "functions_types": 4,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "68AB562502EB08A3",
+  "name": "GRS_BEARDS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 14,
+   "static_kb": 2,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 14,
+   "static_kb": 2,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6B0708ABB92631FE",
+  "name": "HLS Feldjaeger",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "6996E9DDF9E5F3BF",
+    "name": "G-Series G300",
+    "version": "1.0.13"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 263,
+   "classes": 693,
+   "static_kb": 2035,
+   "functions_types": 378,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6AB2CBB89A69F94B",
+  "name": "HLSBundeswehrAnizayPvE",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.5.0",
+  "needs": [
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   },
+   {
+    "guid": "5B0D1E4380971EBD",
+    "name": "COALITION Squad Interface",
+    "version": "1.9.12"
+   },
+   {
+    "guid": "5F268647F8A1A1F4",
+    "name": "CRX Enfusion A.I.",
+    "version": "1.3.78"
+   },
+   {
+    "guid": "6266DCA9193C705E",
+    "name": "Anizay",
+    "version": "1.0.13"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "633D67EA4C3EDB17",
+    "name": "T.A.O DEV",
+    "version": "1.0.64"
+   },
+   {
+    "guid": "64CEC8E005828E5D",
+    "name": "Middle East Insurgents",
+    "version": "1.3.5"
+   },
+   {
+    "guid": "695CF766C1D378B4",
+    "name": "BFS - Custom Player Names",
+    "version": "0.0.5"
+   },
+   {
+    "guid": "6996E9DDF9E5F3BF",
+    "name": "G-Series G300",
+    "version": "1.0.13"
+   },
+   {
+    "guid": "6A50E40BA3B94A4F",
+    "name": "Milsim Creator Framework-Core",
+    "version": "0.0.62"
+   },
+   {
+    "guid": "6A50E40BA3B94B03",
+    "name": "Milsim Creator Framework-Intel",
+    "version": "0.0.52"
+   },
+   {
+    "guid": "6B0708ABB92631FE",
+    "name": "HLS Feldjaeger",
+    "version": "1.0.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 916,
+   "classes": 2192,
+   "static_kb": 6842,
+   "functions_types": 1235,
+   "static_initializers": 203
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 14,
+   "static_kb": 1,
+   "functions_types": -13,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6AD7687665EA87C1",
+  "name": "HX77",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 12,
+   "classes": 54,
+   "static_kb": 185,
+   "functions_types": 26,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 54,
+   "static_kb": 185,
+   "functions_types": 26,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "64F869693699EEA7",
+  "name": "Identity \u0026 Character Selector",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 5,
+   "classes": 8,
+   "static_kb": 12,
+   "functions_types": 4,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 8,
+   "static_kb": 12,
+   "functions_types": 4,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "69231459DC470DF9",
+  "name": "Integrity Script System",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.4.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 6,
+   "static_kb": 11,
+   "functions_types": 3,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 6,
+   "static_kb": 11,
+   "functions_types": 3,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "6ADC9436545B8161",
+  "name": "Julimond_Getraenke",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A49417788E13618",
+  "name": "Kova x ATAK",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 147,
+   "classes": 393,
+   "static_kb": 2529,
+   "functions_types": 459,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 147,
+   "classes": 393,
+   "static_kb": 2529,
+   "functions_types": 459,
+   "static_initializers": 10
+  }
+ },
+ {
+  "guid": "6A4A257AE5F281BE",
+  "name": "Kova x ATAK 3D Map",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.5",
+  "needs": [
+   {
+    "guid": "6A49417788E13618",
+    "name": "Kova x ATAK",
+    "version": "0.0.10"
+   },
+   {
+    "guid": "6A497C56E583A9B2",
+    "name": "Kova x ATAK Plugin Core",
+    "version": "0.0.3"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 168,
+   "classes": 462,
+   "static_kb": 3132,
+   "functions_types": 547,
+   "static_initializers": 13
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 27,
+   "static_kb": 452,
+   "functions_types": 62,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "6A497C56E583A9B2",
+  "name": "Kova x ATAK Plugin Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.3",
+  "needs": [
+   {
+    "guid": "6A49417788E13618",
+    "name": "Kova x ATAK",
+    "version": "0.0.10"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 159,
+   "classes": 435,
+   "static_kb": 2680,
+   "functions_types": 485,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 42,
+   "static_kb": 151,
+   "functions_types": 26,
+   "static_initializers": 2
+  }
+ },
+ {
+  "guid": "64DE57C0A1601D14",
+  "name": "Lunacy Audio",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.2.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "656AC01634459D8D",
+  "name": "Map Drawing",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 7,
+   "classes": 11,
+   "static_kb": 49,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 11,
+   "static_kb": 49,
+   "functions_types": 10,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6497438B19727E0D",
+  "name": "MG3 with RIS rail",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "64CEC8E005828E5D",
+  "name": "Middle East Insurgents",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.3.5",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 13,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 13,
+   "functions_types": 2,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A50E40BA3B94A4F",
+  "name": "Milsim Creator Framework-Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.62",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 148,
+   "classes": 537,
+   "static_kb": 1471,
+   "functions_types": 319,
+   "static_initializers": 23
+  },
+  "own": {
+   "script_files": 148,
+   "classes": 537,
+   "static_kb": 1471,
+   "functions_types": 319,
+   "static_initializers": 23
+  }
+ },
+ {
+  "guid": "6A50E40BA3B94B03",
+  "name": "Milsim Creator Framework-Intel",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.52",
+  "needs": [
+   {
+    "guid": "6A50E40BA3B94A4F",
+    "name": "Milsim Creator Framework-Core",
+    "version": "0.0.62"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 223,
+   "classes": 712,
+   "static_kb": 2434,
+   "functions_types": 501,
+   "static_initializers": 33
+  },
+  "own": {
+   "script_files": 75,
+   "classes": 175,
+   "static_kb": 963,
+   "functions_types": 182,
+   "static_initializers": 10
+  }
+ },
+ {
+  "guid": "648297C0F03CE43A",
+  "name": "ModularVoiceRange",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.19",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 10,
+   "classes": 15,
+   "static_kb": 16,
+   "functions_types": 3,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 15,
+   "static_kb": 16,
+   "functions_types": 3,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "66FAF6113997388F",
+  "name": "More Brutal Voices",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "needs": [
+   {
+    "guid": "6174A376E06661BF",
+    "name": "Brutal Voices",
+    "version": "1.0.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5DCE5E0D1005E001",
+  "name": "MoreCampaignBuildingAssets",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "61B84088181A8FA4",
+  "name": "Motorbike",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.24",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A46D7D65A7A5C9A",
+  "name": "Nested Attachments - Content",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "6A3CCEC67529CE12",
+    "name": "Nested Attachments - Core",
+    "version": "1.0.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 9,
+   "classes": 124,
+   "static_kb": 84,
+   "functions_types": 19,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A3CCEC67529CE12",
+  "name": "Nested Attachments - Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 9,
+   "classes": 124,
+   "static_kb": 84,
+   "functions_types": 19,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 124,
+   "static_kb": 84,
+   "functions_types": 19,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65230646E58B2EE7",
+  "name": "No More GM Voting",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "699D00EDF70C6394",
+  "name": "No Weapon HUD",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "64722DADC53CB75E",
+  "name": "NV-System",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.40",
+  "needs": [
+   {
+    "guid": "645F08FA9E7CDEDE",
+    "name": "Attachment Framework",
+    "version": "1.0.43"
+   },
+   {
+    "guid": "687CD82F6E41D627",
+    "name": "Attachment Framework-Core",
+    "version": "1.0.20"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 63,
+   "classes": 152,
+   "static_kb": 254,
+   "functions_types": 58,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 29,
+   "classes": 50,
+   "static_kb": 90,
+   "functions_types": 20,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "69956405999E4756",
+  "name": "Pezinho",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "69156B5B321244C9",
+  "name": "Physics Rope",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 7,
+   "static_kb": 53,
+   "functions_types": 7,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 7,
+   "static_kb": 53,
+   "functions_types": 7,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "68996556700D5CA1",
+  "name": "Prontos Parachutes",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 71,
+   "functions_types": 8,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 71,
+   "functions_types": 8,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6632F94B46173164",
+  "name": "Rayzi Utils",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 1,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 1,
+   "functions_types": 3,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "628F720BC527C143",
+  "name": "Rayzis Optics",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.3.85",
+  "needs": [
+   {
+    "guid": "6632F94B46173164",
+    "name": "Rayzi Utils",
+    "version": "1.0.12"
+   },
+   {
+    "guid": "6738DB574AAA1CB4",
+    "name": "Advanced Zeroing System",
+    "version": "1.0.22"
+   },
+   {
+    "guid": "6A3CCEC67529CE12",
+    "name": "Nested Attachments - Core",
+    "version": "1.0.1"
+   },
+   {
+    "guid": "6A46D7D65A7A5C9A",
+    "name": "Nested Attachments - Content",
+    "version": "1.0.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 34,
+   "classes": 183,
+   "static_kb": 243,
+   "functions_types": 45,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 14,
+   "classes": 36,
+   "static_kb": 102,
+   "functions_types": 11,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD60E204191D37",
+  "name": "Realistic Combat Drones",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.3.9",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 47,
+   "classes": 74,
+   "static_kb": 224,
+   "functions_types": 33,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 47,
+   "classes": 74,
+   "static_kb": 224,
+   "functions_types": 33,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6AAB77ACAAAE062E",
+  "name": "Realistic Rotor Wash",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "69A4D664A6284E06",
+  "name": "REAPER_AiHelicopters - WCS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.11",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 18,
+   "classes": 43,
+   "static_kb": 209,
+   "functions_types": 30,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 18,
+   "classes": 43,
+   "static_kb": 209,
+   "functions_types": 30,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "68746C2DCDABB93D",
+  "name": "REAPER_NH-90 HQ",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 12,
+   "classes": 45,
+   "static_kb": 170,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 45,
+   "static_kb": 170,
+   "functions_types": 17,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5ABD0CB57F7E9EB1",
+  "name": "RIS Laser Attachments",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.8.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 15,
+   "classes": 43,
+   "static_kb": 75,
+   "functions_types": 15,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 43,
+   "static_kb": 75,
+   "functions_types": 15,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A50B44B4570559A",
+  "name": "Russian Armed Forces - Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "needs": [
+   {
+    "guid": "606B100247F5C709",
+    "name": "Bacon Loadout Editor",
+    "version": "1.9.0"
+   },
+   {
+    "guid": "645F08FA9E7CDEDE",
+    "name": "Attachment Framework",
+    "version": "1.0.43"
+   },
+   {
+    "guid": "64722DADC53CB75E",
+    "name": "NV-System",
+    "version": "1.0.40"
+   },
+   {
+    "guid": "66C2ED22F25B05C9",
+    "name": "FORTEX Framework",
+    "version": "1.0.48"
+   },
+   {
+    "guid": "687CD82F6E41D627",
+    "name": "Attachment Framework-Core",
+    "version": "1.0.20"
+   },
+   {
+    "guid": "6A02B35D22BF34F1",
+    "name": "FORTEX - RTG TEST Delete",
+    "version": "1.0.22"
+   },
+   {
+    "guid": "6A06D038F879DCFB",
+    "name": "FORTEX RTG Asset pack",
+    "version": "1.0.10"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 129,
+   "classes": 474,
+   "static_kb": 1065,
+   "functions_types": 217,
+   "static_initializers": 19
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A1B0DB0AD60C4AF",
+  "name": "Russian_flag",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6A295E0AF0B307E7",
+  "name": "RUVicExpansion",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6529635700E0B228",
+  "name": "SBBG - Wrecks",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.4",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 58,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 58,
+   "static_initializers": 16
+  }
+ },
+ {
+  "guid": "6A1201C8CBEE7A5D",
+  "name": "ServerPerformanceByCryneX",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.20",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 12,
+   "classes": 12,
+   "static_kb": 48,
+   "functions_types": 10,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 12,
+   "static_kb": 48,
+   "functions_types": 10,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "69B252D91D8172C2",
+  "name": "SH-SimulatedMovement",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.1.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 12,
+   "classes": 15,
+   "static_kb": 83,
+   "functions_types": 15,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 15,
+   "static_kb": 83,
+   "functions_types": 15,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "688719AD953F7AD6",
+  "name": "SHS Modular Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.2.15",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 54,
+   "classes": 253,
+   "static_kb": 286,
+   "functions_types": 46,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 54,
+   "classes": 253,
+   "static_kb": 286,
+   "functions_types": 46,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "684D2BF6887913EC",
+  "name": "SHS- IVAS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.161",
+  "needs": [
+   {
+    "guid": "688719AD953F7AD6",
+    "name": "SHS Modular Framework",
+    "version": "1.2.15"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 145,
+   "classes": 546,
+   "static_kb": 1484,
+   "functions_types": 256,
+   "static_initializers": 39
+  },
+  "own": {
+   "script_files": 91,
+   "classes": 293,
+   "static_kb": 1198,
+   "functions_types": 210,
+   "static_initializers": 35
+  }
+ },
+ {
   "guid": "69EAC5DC179C48C8",
   "name": "Silence - PVE Remix Mod",
   "game_version": "1.9.0.42",
@@ -40,6 +2614,608 @@
    "classes": 91,
    "static_kb": 456,
    "functions_types": 95,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6864C085DBF0E9D5",
+  "name": "SimMovement - Headbob",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.0.17",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 7,
+   "classes": 12,
+   "static_kb": 54,
+   "functions_types": 6,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 12,
+   "static_kb": 54,
+   "functions_types": 6,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "66E16703F645404C",
+  "name": "SM-Hs Modular Helmets Pack",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.29",
+  "needs": [
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "684D2BF6887913EC",
+    "name": "SHS- IVAS",
+    "version": "1.0.161"
+   },
+   {
+    "guid": "688719AD953F7AD6",
+    "name": "SHS Modular Framework",
+    "version": "1.2.15"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 203,
+   "classes": 718,
+   "static_kb": 1594,
+   "functions_types": 272,
+   "static_initializers": 39
+  },
+  "own": {
+   "script_files": 24,
+   "classes": 129,
+   "static_kb": 10,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "59EAA899751805DF",
+  "name": "Stun Grenade",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.3.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 5,
+   "classes": 13,
+   "static_kb": 21,
+   "functions_types": 4,
+   "static_initializers": 3
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 13,
+   "static_kb": 21,
+   "functions_types": 4,
+   "static_initializers": 3
+  }
+ },
+ {
+  "guid": "5DC80CC55F805CAE",
+  "name": "Suspicious Item Props",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.3.4",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "633D67EA4C3EDB17",
+  "name": "T.A.O DEV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.64",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 18,
+   "classes": 25,
+   "static_kb": 91,
+   "functions_types": 14,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 18,
+   "classes": 25,
+   "static_kb": 91,
+   "functions_types": 14,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "61ECB5EFAA346151",
+  "name": "TacticalAnimationOverhaul TEST",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.0.78",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 17,
+   "classes": 23,
+   "static_kb": 87,
+   "functions_types": 13,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 23,
+   "static_kb": 87,
+   "functions_types": 13,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "696AFA6207142000",
+  "name": "TALOS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.90",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 90,
+   "classes": 254,
+   "static_kb": 1606,
+   "functions_types": 163,
+   "static_initializers": 39
+  },
+  "own": {
+   "script_files": 90,
+   "classes": 254,
+   "static_kb": 1606,
+   "functions_types": 163,
+   "static_initializers": 39
+  }
+ },
+ {
+  "guid": "632F64CB7D65D1FC",
+  "name": "TraceVehCore",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.67",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 276,
+   "classes": 720,
+   "static_kb": 2056,
+   "functions_types": 378,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 13,
+   "classes": 27,
+   "static_kb": 21,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "F583B9B2D9C0B25B",
+  "name": "Triad ACE Trenches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 134,
+   "classes": 215,
+   "static_kb": 298,
+   "functions_types": 63,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 134,
+   "classes": 215,
+   "static_kb": 298,
+   "functions_types": 63,
+   "static_initializers": 12
+  }
+ },
+ {
+  "guid": "6659622FA432A13D",
+  "name": "Used Civilian Vehicles",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "69F0D100D10A0001",
+  "name": "VCRPTaserD10",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.14",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 4,
+   "classes": 17,
+   "static_kb": 50,
+   "functions_types": 11,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 17,
+   "static_kb": 50,
+   "functions_types": 11,
+   "static_initializers": 2
+  }
+ },
+ {
+  "guid": "61D358A07E15C5FE",
+  "name": "Vinny - Sounds",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.2",
+  "needs": [
+   {
+    "guid": "5994AD5A9F33BE57",
+    "name": "Game Master FX",
+    "version": "1.9.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 30,
+   "classes": 62,
+   "static_kb": 81,
+   "functions_types": 11,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "629B2BA37EFFD577",
+  "name": "WCS_Armaments",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.1.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 263,
+   "classes": 693,
+   "static_kb": 2035,
+   "functions_types": 378,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 263,
+   "classes": 693,
+   "static_kb": 2035,
+   "functions_types": 378,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "5E524E4FEECCA92B",
+  "name": "WCS_BMP-1",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.0.2",
+  "needs": [
+   {
+    "guid": "5E389BB9F58B79A6",
+    "name": "WCS_SpaceCore",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 284,
+   "classes": 765,
+   "static_kb": 2091,
+   "functions_types": 384,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 16,
+   "static_kb": 3,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "612F512CD4CB21D5",
+  "name": "WCS_Earplugs",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.0.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 5,
+   "classes": 9,
+   "static_kb": 11,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 9,
+   "static_kb": 11,
+   "functions_types": 3,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "61D57616CAFBB23D",
+  "name": "WCS_LoadoutEditor",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.0.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 42,
+   "classes": 108,
+   "static_kb": 532,
+   "functions_types": 109,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 42,
+   "classes": 108,
+   "static_kb": 532,
+   "functions_types": 109,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "628933A0D3A0D700",
+  "name": "WCS_Mi-24V",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.1.0",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "62CCD69DD17E4F2F",
+    "name": "AKI_Core",
+    "version": "9.0.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 280,
+   "classes": 766,
+   "static_kb": 2208,
+   "functions_types": 414,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5E389BB9F58B79A6",
+  "name": "WCS_SpaceCore",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.1.0",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 283,
+   "classes": 749,
+   "static_kb": 2088,
+   "functions_types": 384,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 20,
+   "classes": 56,
+   "static_kb": 53,
+   "functions_types": 6,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "68F006D910E7546F",
+  "name": "WCS_Weapon_Scripts",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.1.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 59,
+   "classes": 408,
+   "static_kb": 169,
+   "functions_types": 24,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 59,
+   "classes": 408,
+   "static_kb": 169,
+   "functions_types": 24,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "68DEB9C2C5D3754A",
+  "name": "Whiskey Middle East Ambience",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 19,
+   "static_kb": 72,
+   "functions_types": 14,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 19,
+   "static_kb": 72,
+   "functions_types": 14,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "62F364B35E9B51B0",
+  "name": "Wirecutters 2",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.12",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 4,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 4,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "6052A9DD45564825",
+  "name": "You can sit",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "672EBE927A8B6D96",
+  "name": "Zagoria 89 T80U",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "needs": [
+   {
+    "guid": "696AFA6207142000",
+    "name": "TALOS",
+    "version": "1.0.90"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 92,
+   "classes": 258,
+   "static_kb": 1606,
+   "functions_types": 163,
+   "static_initializers": 39
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 4,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5C9AD9EF76F6B5EA",
+  "name": "ZU-23",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.7.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 4,
+   "static_kb": 2,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 4,
+   "static_kb": 2,
+   "functions_types": 1,
    "static_initializers": 0
   }
  }

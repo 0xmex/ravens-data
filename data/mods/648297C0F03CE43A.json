@@ -1,0 +1,51 @@
+{
+ "guid": "648297C0F03CE43A",
+ "name": "ModularVoiceRange",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.19",
+   "status": "submitted",
+   "values": {
+    "script_files": 10,
+    "classes": 15,
+    "static_kb": 16,
+    "functions_types": 3,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 15,
+    "static_kb": 16,
+    "functions_types": 3,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 10,
+      "classes": 15,
+      "static_kb": 16,
+      "functions_types": 3,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 15,
+      "static_kb": 16,
+      "functions_types": 3,
+      "static_initializers": 1
+     },
+     "compile_ms": 4.6,
+     "world_load_ms": -937.6
+    }
+   ]
+  }
+ ]
+}

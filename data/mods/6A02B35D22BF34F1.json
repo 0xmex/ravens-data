@@ -1,0 +1,78 @@
+{
+ "guid": "6A02B35D22BF34F1",
+ "name": "FORTEX - RTG TEST Delete",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.22",
+   "needs": [
+    {
+     "guid": "645F08FA9E7CDEDE",
+     "name": "Attachment Framework",
+     "version": "1.0.43"
+    },
+    {
+     "guid": "64722DADC53CB75E",
+     "name": "NV-System",
+     "version": "1.0.40"
+    },
+    {
+     "guid": "66C2ED22F25B05C9",
+     "name": "FORTEX Framework",
+     "version": "1.0.48"
+    },
+    {
+     "guid": "687CD82F6E41D627",
+     "name": "Attachment Framework-Core",
+     "version": "1.0.20"
+    },
+    {
+     "guid": "6A06D038F879DCFB",
+     "name": "FORTEX RTG Asset pack",
+     "version": "1.0.10"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 102,
+    "classes": 370,
+    "static_kb": 734,
+    "functions_types": 156,
+    "static_initializers": 7
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 2,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-06",
+     "platform": "linux",
+     "muninn": "0.11.4",
+     "values": {
+      "script_files": 102,
+      "classes": 370,
+      "static_kb": 734,
+      "functions_types": 156,
+      "static_initializers": 7
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 27.8,
+     "world_load_ms": -920.8
+    }
+   ]
+  }
+ ]
+}

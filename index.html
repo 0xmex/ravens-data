@@ -24,6 +24,8 @@
     color: var(--fg); cursor: pointer; }
   .tabs button[aria-selected=true] { background: var(--bar); border-color: var(--bar); color: #fff; }
   dl.cmds { margin: 8px 0; }
+  details.tip { margin: 8px 0; }
+  details.tip summary { cursor: pointer; }
   dl.cmds dt { margin-top: 8px; }
   dl.cmds dd { margin: 0; }
   pre.cmd { margin: 6px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--head);
@@ -255,7 +257,8 @@ function drawHowto() {
   const run = howto.os === "windows" ? ".\\muninn.exe" : "./muninn";
   const p1 = el("p", "", "1. Download ");
   const a = el("a", "", file); a.href = howto.version ? `https://github.com/0xmex/ravens/releases/download/v${v}/${file}` : rel;
-  p1.append(a, ` and open ${howto.os === "windows" ? "PowerShell" : "a terminal"} in its folder.`);
+  p1.append(a, ` into a folder with enough free space: the server downloads your modset's mods there (often tens of GB),
+    and Muninn removes them at the end. Open ${howto.os === "windows" ? "PowerShell" : "a terminal"} in that folder.`);
   box.append(p1);
   // 2. the check: the hash GitHub reports for the release file, the same as in the release's SHA256SUMS
   const hash = howto.digests[file];
@@ -274,7 +277,10 @@ function drawHowto() {
     : `echo "${hash || "<SHA-256 from SHA256SUMS>"}  ${file}" | sha256sum -c`));
   box.append(el("p", "", "3. Rename it:"), el("pre", "cmd", rename));
   if (howto.os === "windows") box.append(el("p", "muted small", "Windows may warn on the first start because the file is not signed; the check above tells you it is the released file."));
-  box.append(el("p", "", "4. Measure, in one of three ways:"));
+  const p4 = el("p", "", "4. Measure, in one of three ways. Give the path to your server's config with ");
+  p4.append(el("code", "", "-config"), howto.os === "windows" ? ", for example " : ", for example ",
+    el("code", "", howto.os === "windows" ? "-config D:\\Server\\config.json" : "-config ~/server/config.json"), ".");
+  box.append(p4);
   const dl = el("dl", "cmds");
   for (const [text, flag] of flags) {
     const dd = el("dd");
@@ -282,6 +288,20 @@ function drawHowto() {
     dl.append(el("dt", "", text), dd);
   }
   box.append(dl);
+  // the tip for those who have the mods already: -cache reuses them instead of downloading
+  const tip = el("details", "tip");
+  tip.append(el("summary", "", "Already have the mods? Reuse them instead of downloading"));
+  const t1 = el("p", "", "Add ");
+  t1.append(el("code", "", "-cache"), " with the folder that holds the ", el("code", "", "addons"),
+    " folder. The server uses the mods there and only downloads what is missing or outdated; at the end Muninn removes only what it downloaded, the mods that were there stay (",
+    el("code", "", "-keep-mods"), " keeps the new ones too).");
+  tip.append(t1, el("pre", "cmd", howto.os === "windows"
+    ? `${run} initcost -config config.json -alone -limits -skip-known -cache "$env:USERPROFILE\\Documents\\My Games\\ArmaReforger"`
+    : `${run} initcost -config config.json -alone -limits -skip-known -cache <folder with addons>`));
+  tip.append(el("p", "muted small", howto.os === "windows"
+    ? "That is the game's own mod folder: close the game first. The server may update outdated mods in it, as the game would at its next start."
+    : "For example the folder your server downloads its mods into. Stop that server first; it may update outdated mods in it, as it would at its next start."));
+  box.append(tip);
   if (howto.os === "linux") box.append(el("p", "muted small", "The server is expected in ~/.local/share/Steam/steamapps/common/Arma Reforger Server; give another folder with -server."));
   else box.append(el("p", "muted small", "The server is expected in C:\\Program Files (x86)\\Steam\\steamapps\\common\\Arma Reforger Server; give another folder with -server."));
 }

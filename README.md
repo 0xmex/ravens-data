@@ -86,27 +86,3 @@ A submission carries only mod GUIDs, names and versions, the game version, the s
 numbers, and the submitter's GitHub login (public on the issue anyway): no server names, players or configs.
 
 License: the data is CC0 (public domain); the page and the workflow are MIT.
-
-## Deutsch
-
-**Das Problem:** Alle Skripte eines Servers, die des Spiels und aller Mods, landen in einem Skript-Modul mit zwei
-Grenzen, die Bohemia nirgends nennt: Funktionen und generische Typen (darüber stürzt der Server in `#InitGlobals` ab)
-und statische Initialisierer (darüber `Too many instructions per function`, das Modul kompiliert nicht). Die Datei im
-Log kam nur zuletzt dran und ist selten die Ursache; ein einziges Mod-Update kann einen laufenden Server
-startunfähig machen.
-
-**Was wir gefunden haben** (Arma Reforger 1.9.0.42): Vanilla lässt 4.557 Funktionen/Typen und 774 statische
-Initialisierer frei, exakt und wiederholbar gemessen. Der Anteil einer Mod schwankt stark (eine große KI-Mod etwa
-1.600, eine kleine Szenario-Mod unter 100) und kann negativ sein, wenn eine Mod Vanilla-Skripte ersetzt. Fair
-vergleichen lässt sich nur jede Mod allein mit ihren Abhängigkeiten gegen einen Start ohne Mods. Quellen: die
-Bohemia-Tickets [ARGF-881](https://report.bistudio.com/issues/ARGF-881) und [T200535](https://feedback.bistudio.com/T200535),
-die Workshop-Mod [InitGlobals Budget Fix](https://reforger.armaplatform.com/workshop/B8ED52DBF80F518C) und unsere
-eigenen Messungen ([DESIGN.md](https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026)).
-
-Was Arma-Reforger-Mods unter den beiden Skript-Grenzen kosten, die sich alle Skripte eines Servers teilen, gemessen
-von Server-Admins mit [Muninn](https://github.com/0xmex/ravens) und hier gesammelt. Messen mit
-`muninn initcost -config server.json -alone -limits`; am Ende fragt Muninn, ob es die Messung einsenden soll, und
-öffnet das ausgefüllte Formular. Eine GitHub Action prüft die Messung und legt sie ab. Die Messung ist exakt, darum
-hat jeder Schlüssel (Spielversion, Mod-Version, Versionen der benötigten Mods) genau einen richtigen Wert: Werte
-werden nie geändert, nur ergänzt; eine Einsendung ist *submitted*, zwei gleiche von verschiedenen Leuten
-*confirmed*, abweichende *differs* (markiert, nie gemittelt). Daten: CC0; Seite und Workflow: MIT.

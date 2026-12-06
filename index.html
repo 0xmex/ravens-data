@@ -103,7 +103,7 @@ function draw() {
     (!q || e.name.toLowerCase().includes(q) || e.guid.toLowerCase().includes(q)));
   if (!all) { // the newest version of each mod
     const best = new Map();
-    for (const e of rows) { const b = best.get(e.guid); if (!b || cmpVersion(e.version, b.version) > 0) best.set(e.guid, e); }
+    for (const e of rows) { const b = best.get(e.guid); if (!b || cmpVersion(e.mod_version, b.mod_version) > 0) best.set(e.guid, e); }
     rows = [...best.values()];
   }
   rows = rows.map((e) => ({ ...e, types: e.values.functions_types, statics: e.values.static_initializers,
@@ -124,7 +124,7 @@ function draw() {
     const tr = el("tr");
     const name = el("td");
     const a = el("a", "", r.name); a.href = `https://reforger.armaplatform.com/workshop/${r.guid}`; a.rel = "noopener";
-    name.append(a, el("span", "muted", ` ${r.version}`));
+    name.append(a, el("span", "muted", ` ${r.mod_version}`));
     if (r.needs && r.needs.length) name.append(el("div", "muted small", "with " + r.needs.map((d) => `${d.name} ${d.version}`).join(", ")));
     tr.append(name);
     for (const k of ["types", "statics"]) {

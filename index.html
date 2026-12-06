@@ -18,7 +18,9 @@
       --warn: #d29922; --bad: #f85149; --head: #161b22; }
   }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.6 "JetBrains Mono", ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
-  code { font: inherit; white-space: nowrap; }
+  code { font: inherit; white-space: nowrap; background: var(--head); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  pre.cmd { margin: 6px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--head);
+    color: var(--fg); overflow-x: auto; font: inherit; }
   details.why { margin: 12px 0; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
   details.why summary { cursor: pointer; font-weight: 600; }
   details.why ul { margin: 6px 0; padding-left: 20px; }
@@ -96,8 +98,12 @@
     <p><b>Units:</b> the limits are counted in probe declarations (Muninn's unit); a negative share (green) means the mod
       frees room because it replaces vanilla scripts. Files, classes and static memory (K) are what the mod adds to the
       script module. Next to other mods a mod can cost less than alone (shared code).</p>
-    <p>Submit your own measurements: run Muninn and answer yes at the end, or
-      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a>. Data: CC0.
+    <p>Submit your own measurements: <a href="https://github.com/0xmex/ravens/releases/latest">download Muninn</a>, run it
+      with your server's config on a PC with the free Arma Reforger dedicated server, and answer yes at the end (or
+      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a> with its
+      <code>initcost.json</code>):</p>
+    <pre class="cmd">muninn initcost -config server.json -alone -limits -skip-known</pre>
+    <p><code>-skip-known</code> skips the mods this table already holds in the same versions. Data: CC0.
       Font: <a href="OFL-JetBrainsMono.txt">JetBrains Mono</a> (SIL Open Font License 1.1).</p>
   </footer>
 </main>

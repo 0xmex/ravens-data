@@ -42,6 +42,10 @@
   tr:last-child td { border-bottom: 0; }
   .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--bar); vertical-align: middle; margin-right: 6px; }
   .bar.neg { background: var(--free); }
+  .bars { display: inline-flex; gap: 1px; margin-right: 6px; vertical-align: middle; }
+  .bars .bar { margin-right: 0; }
+  .bars .bar:not(:last-child) { border-radius: 4px 0 0 4px; }
+  .bars .bar.needs { opacity: .35; border-radius: 0 4px 4px 0; }
   .st { font-size: 13px; white-space: nowrap; }
   .st.confirmed { color: var(--free); }
   .st.differs { color: var(--bad); font-weight: 600; }
@@ -54,8 +58,8 @@
 <main>
   <h1>Ravens data</h1>
   <p>What Arma Reforger mods cost under the two script limits all scripts of a server share, measured by admins with
-    <a href="https://github.com/0xmex/ravens">Muninn</a> (<code>muninn initcost -alone -limits</code>): each mod with the
-    mods it needs, against a server without mods. A mod that takes a large share leaves less room for the others; when
+    <a href="https://github.com/0xmex/ravens">Muninn</a> (<code>muninn initcost -alone -limits</code>): each mod's own
+    share, and the mod with the mods it needs against a server without mods. A mod that takes a large share leaves less room for the others; when
     the room runs out, the server fails with <em>Too many instructions</em> or crashes in <em>#InitGlobals</em>.</p>
   <details class="why">
     <summary>Why this matters: the problem, what we found, sources</summary>
@@ -95,6 +99,10 @@
       <span class="st confirmed">confirmed</span> two or more people measured the same values;
       <span class="st differs">differs</span> measurements disagree (never averaged; open the history).
       The measurement is exact, so a key (game version, mod version, versions of the mods it needs) has one right value.</p>
+    <p><b>Own and with needs:</b> <i>own</i> is what the mod adds to the mods it needs (the start with them against the
+      start with only them); <i>with needs</i> is the mod with everything it needs against no mods, what it costs on
+      its own server. In the bar the light part is what the needed mods take. To estimate a modset, add up the
+      <i>own</i> shares: <i>with needs</i> would count a shared mod (a core or framework) once for every mod that needs it.</p>
     <p><b>Units:</b> the limits are counted in probe declarations (Muninn's unit); a negative share (green) means the mod
       frees room because it replaces vanilla scripts. Files, classes and static memory (K) are what the mod adds to the
       script module. Next to other mods a mod can cost less than alone (shared code).</p>
@@ -111,13 +119,15 @@
 "use strict";
 const cols = [
   { key: "name", label: "Mod" },
-  { key: "types", label: "Functions/types", num: true, bar: true },
-  { key: "statics", label: "Static init.", num: true, bar: true },
-  { key: "files", label: "Files", num: true },
-  { key: "static", label: "Static K", num: true },
+  { key: "typesOwn", label: "Functions/types own", num: true, title: "what the mod adds to the mods it needs" },
+  { key: "types", label: "with needs", num: true, title: "the mod with the mods it needs, against no mods" },
+  { key: "staticsOwn", label: "Static init. own", num: true, title: "what the mod adds to the mods it needs" },
+  { key: "statics", label: "with needs", num: true, title: "the mod with the mods it needs, against no mods" },
+  { key: "files", label: "Files own", num: true },
+  { key: "static", label: "Static K own", num: true },
   { key: "status", label: "Status" },
 ];
-let data = [], sortKey = "types", desc = true;
+let data = [], sortKey = "typesOwn", desc = true;
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
 const num = (n) => n.toLocaleString("en-US");
@@ -145,15 +155,22 @@ function draw() {
     for (const e of rows) { const b = best.get(e.guid); if (!b || cmpVersion(e.mod_version, b.mod_version) > 0) best.set(e.guid, e); }
     rows = [...best.values()];
   }
-  rows = rows.map((e) => ({ ...e, types: e.values.functions_types, statics: e.values.static_initializers,
-    files: e.values.script_files, static: e.values.static_kb }));
+  rows = rows.map((e) => {
+    // a mod that needs nothing: its own share is its share; older submissions (Muninn 0.11.2 and before) have none
+    const own = e.own || (e.needs && e.needs.length ? null : e.values);
+    return { ...e, types: e.values.functions_types, statics: e.values.static_initializers,
+      typesOwn: own ? own.functions_types : null, staticsOwn: own ? own.static_initializers : null,
+      files: own ? own.script_files : null, static: own ? own.static_kb : null };
+  });
   rows.sort((a, b) => { const x = a[sortKey], y = b[sortKey];
+    if (x === null || y === null) return (x === null) - (y === null); // not measured: always last
     const d = typeof x === "string" ? x.localeCompare(y) : x - y; return desc ? -d : d; });
   const max = { types: van ? van.values.functions_types : Math.max(1, ...rows.map((r) => Math.abs(r.types))),
     statics: van ? van.values.static_initializers : Math.max(1, ...rows.map((r) => Math.abs(r.statics))) };
   const head = $("head"); head.textContent = "";
   for (const c of cols) {
     const th = el("th", c.num ? "num" : ""); const b = el("button", "", c.label + (c.key === sortKey ? (desc ? " ▾" : " ▴") : ""));
+    if (c.title) th.title = c.title;
     b.addEventListener("click", () => { desc = c.key === sortKey ? !desc : !!c.num; sortKey = c.key; draw(); });
     th.setAttribute("aria-sort", c.key === sortKey ? (desc ? "descending" : "ascending") : "none");
     th.append(b); head.append(th);
@@ -166,13 +183,26 @@ function draw() {
     name.append(a, el("span", "muted", ` ${r.mod_version}`));
     if (r.needs && r.needs.length) name.append(el("div", "muted small", "with " + r.needs.map((d) => `${d.name} ${d.version}`).join(", ")));
     tr.append(name);
+    const px = (v, k) => Math.min(120, Math.round(120 * Math.abs(v) / max[k]));
+    const pct = (v, k) => van ? `${(100 * v / max[k]).toFixed(1)} % of the room without mods` : "";
     for (const k of ["types", "statics"]) {
-      const td = el("td", "num"); const v = r[k];
-      const bar = el("span", "bar" + (v < 0 ? " neg" : "")); bar.style.width = Math.min(120, Math.round(120 * Math.abs(v) / max[k])) + "px";
-      td.title = van ? `${(100 * v / max[k]).toFixed(1)} % of the room without mods` : "";
-      td.append(bar, document.createTextNode(num(v))); tr.append(td);
+      const own = r[k + "Own"], all = r[k];
+      // own: a bar in two parts, the mod's own share (dark) and what the mods it needs add (light)
+      const td = el("td", "num");
+      if (own === null) {
+        td.append(el("span", "muted", "–")); td.title = "not measured: submitted with Muninn 0.11.2 or older";
+      } else {
+        const bars = el("span", "bars");
+        bars.append(Object.assign(el("span", "bar" + (own < 0 ? " neg" : "")), { style: `width:${px(own, k)}px` }));
+        const rest = all - own;
+        if (rest > 0 && own >= 0) bars.append(Object.assign(el("span", "bar needs"), { style: `width:${px(rest, k)}px` }));
+        td.title = pct(own, k) + (rest ? `; with what it needs ${num(all)}` : "");
+        td.append(bars, document.createTextNode(num(own)));
+      }
+      const tw = el("td", "num muted", num(all)); tw.title = pct(all, k);
+      tr.append(td, tw);
     }
-    tr.append(el("td", "num", num(r.files)), el("td", "num", num(r.static)));
+    for (const v of [r.files, r.static]) tr.append(v === null ? el("td", "num muted", "–") : el("td", "num", num(v)));
     const st = el("td"); const h = el("a", "st " + r.status, `${r.status} (${r.submissions})`);
     h.href = `https://github.com/0xmex/ravens-data/blob/main/data/mods/${r.guid}.json`; h.title = "history of all measurements";
     st.append(h); tr.append(st);

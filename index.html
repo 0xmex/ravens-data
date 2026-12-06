@@ -19,6 +19,9 @@
   }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.6 "JetBrains Mono", ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
   code { font: inherit; white-space: nowrap; background: var(--head); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  dl.cmds { margin: 8px 0; }
+  dl.cmds dt { margin-top: 8px; }
+  dl.cmds dd { margin: 0; }
   pre.cmd { margin: 6px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--head);
     color: var(--fg); overflow-x: auto; font: inherit; }
   details.why { margin: 12px 0; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
@@ -110,8 +113,16 @@
       with your server's config on a PC with the free Arma Reforger dedicated server, and answer yes at the end (or
       <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a> with its
       <code>initcost.json</code>):</p>
-    <pre class="cmd">muninn initcost -config config.json -alone -limits -skip-known</pre>
-    <p><code>-skip-known</code> skips the mods this table already holds in the same versions. Data: CC0.
+    <dl class="cmds">
+      <dt>Only add mods the table does not have yet:</dt>
+      <dd><pre class="cmd">muninn initcost -config config.json -alone -limits -skip-known</pre></dd>
+      <dt>Also help confirm the mods with only one measurement so far (<span class="st submitted">submitted</span>), skipping only the <span class="st confirmed">confirmed</span> ones:</dt>
+      <dd><pre class="cmd">muninn initcost -config config.json -alone -limits -skip-confirmed</pre></dd>
+      <dt>Verify every entry of your modset, confirmed ones too (takes long: about 1-2 minutes per mod):</dt>
+      <dd><pre class="cmd">muninn initcost -config config.json -alone -limits</pre></dd>
+    </dl>
+    <p>A measurement counts as a confirmation only when someone else made the first one. Mods whose measurements
+      <span class="st differs">differ</span> are always measured again. Data: CC0.
       Font: <a href="OFL-JetBrainsMono.txt">JetBrains Mono</a> (SIL Open Font License 1.1).</p>
   </footer>
 </main>

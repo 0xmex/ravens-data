@@ -1,0 +1,170 @@
+name: Measure watched mods
+
+# Keeps the mods of watchlist.json measured. Every day:
+#   plan     Muninn reads the Workshop (muninn data watch) and plans the watched mods whose current version (with the
+#            current versions of what they need) the data does not hold yet; after a game update (new Steam build of
+#            the dedicated server) every watched mod. The plan comes in groups that fit one runner.
+#   measure  one job per group, on its own runner: installs the dedicated server, measures with
+#            muninn initcost -mods <group> -alone -limits, and opens an issue with the measurement and the label
+#            ci-review. Nothing is filed yet. The runner is thrown away afterwards (downloads included).
+#   done     remembers the server build once every group measured.
+# The maintainer reviews each issue: the label "measurement" files it (workflow file.yml, as github-actions[bot],
+# shown as "ci" and never confirming itself); closing it drops it. /withdraw takes filed data back.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Measure every watched mod, not only the changed ones"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: measure
+  cancel-in-progress: false
+
+env:
+  SERVER_APP: "1874900" # Arma Reforger Server on Steam
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.plan.outputs.groups }}
+      build: ${{ steps.build.outputs.build }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get Muninn (latest release, checked against SHA256SUMS)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/muninn && cd /tmp/muninn
+          gh release download --repo 0xmex/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
+          sha256sum --check --ignore-missing SHA256SUMS
+          mv muninn-*-linux-amd64 muninn && chmod +x muninn && ./muninn version
+
+      - name: Server build on Steam
+        id: build
+        run: |
+          mkdir -p /tmp/steamcmd && cd /tmp/steamcmd
+          curl -sSL https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar xz
+          ./steamcmd.sh +login anonymous +app_info_update 1 +app_info_print "$SERVER_APP" +quit > info.txt || true
+          build=$(awk '/"branches"/{b=1} b&&/"public"/{p=1} p&&/"buildid"/{gsub(/"/,"",$2); print $2; exit}' info.txt)
+          if [ -z "$build" ]; then echo "no build id from steamcmd"; tail -n 20 info.txt; exit 1; fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+          echo "server build $build, last measured $(cat ci/server-build 2>/dev/null || echo none)"
+
+      - name: Plan
+        id: plan
+        env:
+          ALL: ${{ inputs.all }}
+          BUILD: ${{ steps.build.outputs.build }}
+        run: |
+          flags=""
+          if [ "$ALL" = "true" ] || [ "$BUILD" != "$(cat ci/server-build 2>/dev/null)" ]; then flags="-all"; fi
+          /tmp/muninn/muninn data watch -watchlist watchlist.json -index data/index.json $flags -o /tmp/plan.json
+          echo "groups=$(jq -c '[.groups[] | {id, mods}]' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
+          echo "count=$(jq '.groups | length' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Plan"
+            jq -r '"\(.watched) watched, \(.due) due, \(.groups | length) groups"' /tmp/plan.json
+            jq -r '.groups[] | "- group \(.id): \(.names | length) mods, \(.bytes / 1073741824 * 10 | floor / 10) GB"' /tmp/plan.json
+            jq -r '(.errors // [])[] | "- error: \(.)"' /tmp/plan.json
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  measure:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: ${{ fromJson(needs.plan.outputs.groups) }}
+    steps:
+      - name: Make room (the server and the mods need the disk)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Get Muninn (latest release, checked against SHA256SUMS)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/muninn && cd /tmp/muninn
+          gh release download --repo 0xmex/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
+          sha256sum --check --ignore-missing SHA256SUMS
+          mv muninn-*-linux-amd64 muninn && chmod +x muninn && ./muninn version
+
+      - name: Install the dedicated server
+        run: |
+          mkdir -p /tmp/steamcmd && cd /tmp/steamcmd
+          curl -sSL https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar xz
+          # steamcmd updates itself on the first start and may stop with an error then: try again
+          for i in 1 2 3; do
+            ./steamcmd.sh +force_install_dir "$HOME/server" +login anonymous +app_update "$SERVER_APP" validate +quit && break
+          done
+          ls "$HOME/server/ArmaReforgerServer"
+
+      - name: Measure
+        env:
+          MODS: ${{ matrix.group.mods }}
+        run: |
+          /tmp/muninn/muninn initcost -mods "$MODS" -alone -limits -no-submit -server "$HOME/server" \
+            -cache "$HOME/mods" -o "$HOME/out" -timeout 20m
+
+      - name: Open the issue for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GROUP: ${{ matrix.group.id }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          game=$(jq -r .game_version "$HOME/out/initcost.json")
+          {
+            echo "Measured by the [measuring workflow]($RUN), group $GROUP. **Review before filing**: the label"
+            echo "\`measurement\` files it, closing the issue drops it."
+            echo
+            /tmp/muninn/muninn data body "$HOME/out/initcost.json"
+          } > /tmp/body.md
+          size=$(wc -c < /tmp/body.md)
+          if [ "$size" -gt 65000 ]; then echo "issue body $size bytes, more than GitHub takes"; exit 1; fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "CI measurement: group $GROUP, game $game" \
+            --label ci-review --body-file /tmp/body.md
+
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: initcost-group-${{ matrix.group.id }}
+          path: |
+            ~/out/initcost.txt
+            ~/out/initcost.json
+          if-no-files-found: ignore
+
+  done:
+    needs: [plan, measure]
+    if: always() && needs.plan.result == 'success' && (needs.measure.result == 'success' || needs.measure.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remember the server build
+        env:
+          BUILD: ${{ needs.plan.outputs.build }}
+        run: |
+          mkdir -p ci
+          [ "$(cat ci/server-build 2>/dev/null)" = "$BUILD" ] && exit 0
+          echo "$BUILD" > ci/server-build
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ci/server-build
+          git commit -m "ci: server build $BUILD measured"
+          git push || { git pull --rebase && git push; }

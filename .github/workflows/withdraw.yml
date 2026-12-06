@@ -1,0 +1,72 @@
+name: Withdraw a measurement
+
+# The maintainer takes back every submission of an issue with a comment on it:
+#   /withdraw <reason>
+# Muninn (muninn data withdraw) marks them withdrawn with the reason: they stay in the history and count nothing.
+# Only the repository owner's comments are acted on; the comment text reaches Muninn only as an environment variable.
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data # shared with the filing workflow, so the commits do not race
+  cancel-in-progress: false
+
+jobs:
+  withdraw:
+    if: >-
+      !github.event.issue.pull_request &&
+      github.event.comment.author_association == 'OWNER' &&
+      startsWith(github.event.comment.body, '/withdraw')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get Muninn (latest release, checked against SHA256SUMS)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/muninn && cd /tmp/muninn
+          gh release download --repo 0xmex/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
+          sha256sum --check --ignore-missing SHA256SUMS
+          mv muninn-*-linux-amd64 muninn && chmod +x muninn && ./muninn version
+
+      - name: Withdraw
+        id: withdraw
+        env:
+          COMMENT: ${{ github.event.comment.body }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          reason=$(printf '%s' "$COMMENT" | head -n 1 | sed -e 's#^/withdraw[[:space:]]*##')
+          set +e
+          /tmp/muninn/muninn data withdraw -data data -issue "$ISSUE" -reason "$reason" -reply /tmp/reply.md
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Commit
+        if: steps.withdraw.outputs.status == '0'
+        env:
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "data: withdraw the measurements from #$ISSUE"
+          git push || { git pull --rebase && git push; }
+
+      - name: Reply
+        if: steps.withdraw.outputs.status == '0' || steps.withdraw.outputs.status == '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE" --body-file /tmp/reply.md
+          if [ "${{ steps.withdraw.outputs.status }}" = 0 ]; then gh issue edit "$ISSUE" --add-label withdrawn; fi
+
+      - name: Fail on other errors
+        if: steps.withdraw.outputs.status != '0' && steps.withdraw.outputs.status != '3'
+        run: exit 1

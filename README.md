@@ -64,6 +64,12 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
 3. A GitHub Action checks it with `muninn data add` (schema, plausible values, nothing like a path or server
    address), files it into `data/`, replies with each mod's status and closes the issue.
 
+**Measuring workflow:** every day `measure.yml` checks the mods of [watchlist.json](watchlist.json) on the Workshop
+and measures those whose current version (or the current version of a mod they need) has no value yet; after a game
+update all of them. Each group of mods runs on its own GitHub runner and ends in an issue labelled `ci-review`. The
+maintainer reviews it: the label `measurement` files it like any submission, closing it drops it. Its values are
+marked **ci** and never confirm themselves: a person's measurement confirms them.
+
 ## Why the values can be trusted
 
 - **Exact measurement:** the limits are counted in probe declarations up to the limit, and script files, classes and
@@ -73,7 +79,10 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
   measurements of a mod alone count; a mod's cost inside a modset depends on the other mods.
 - **Append only:** a value is never changed. A game or mod update gives a new key; the old values stay as history.
 - **Status, not trust:** *submitted* (one measurement), *confirmed* (two or more people, same values), *differs*
-  (measurements disagree: flagged and shown separately, never averaged).
+  (measurements disagree: flagged and shown separately, never averaged), *withdrawn* (see below).
+- **Withdrawn, not deleted:** a submission shown to be wrong (a Muninn bug, a broken game build) is taken back by the
+  maintainer with a comment `/withdraw <reason>` on its issue. It stays in the history with the reason and counts
+  nothing; the mod is measured again.
 
 ## Files
 

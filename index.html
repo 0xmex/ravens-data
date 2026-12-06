@@ -59,6 +59,9 @@
   .st.confirmed { color: var(--free); }
   .st.differs { color: var(--bad); font-weight: 600; }
   .st.submitted { color: var(--warn); }
+  .st.withdrawn { color: var(--muted); text-decoration: line-through; }
+  tr.withdrawn td { opacity: .55; }
+  .ci { font-size: 11px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
   a { color: var(--bar); }
   footer { margin-top: 24px; }
 </style>
@@ -122,7 +125,11 @@
   <footer class="muted small">
     <p><b>Status:</b> <span class="st submitted">submitted</span> one measurement;
       <span class="st confirmed">confirmed</span> two or more people measured the same values;
-      <span class="st differs">differs</span> measurements disagree (never averaged; open the history).
+      <span class="st differs">differs</span> measurements disagree (never averaged; open the history);
+      <span class="st withdrawn">withdrawn</span> taken back by the maintainer because it was shown wrong (kept as history,
+      shown with "all mod versions"). <span class="ci">ci</span> measured by the
+      <a href="https://github.com/0xmex/ravens-data/tree/main/.github/workflows">measuring workflow</a>; the maintainer
+      reviews each run before it is filed, and it cannot confirm itself.
       The measurement is exact, so a key (game version, mod version, versions of the mods it needs) has one right value.</p>
     <p><b>Own and with needs:</b> <i>own</i> is what the mod adds to the mods it needs (the start with them against the
       start with only them); <i>with needs</i> is the mod with everything it needs against no mods, what it costs on
@@ -170,7 +177,8 @@ function draw() {
     : "";
   let rows = data.filter((e) => e.guid !== "vanilla" && e.game_version === game &&
     (!q || e.name.toLowerCase().includes(q) || e.guid.toLowerCase().includes(q)));
-  if (!all) { // the newest version of each mod
+  if (!all) { // the newest version of each mod that counts; withdrawn ones only with "all mod versions"
+    rows = rows.filter((e) => e.status !== "withdrawn");
     const best = new Map();
     for (const e of rows) { const b = best.get(e.guid); if (!b || cmpVersion(e.mod_version, b.mod_version) > 0) best.set(e.guid, e); }
     rows = [...best.values()];
@@ -197,7 +205,7 @@ function draw() {
   }
   const body = $("rows"); body.textContent = "";
   for (const r of rows) {
-    const tr = el("tr");
+    const tr = el("tr", r.status === "withdrawn" ? "withdrawn" : "");
     const name = el("td");
     const a = el("a", "", r.name); a.href = `https://reforger.armaplatform.com/workshop/${r.guid}`; a.rel = "noopener";
     name.append(a, el("span", "muted", ` ${r.mod_version}`));
@@ -225,7 +233,9 @@ function draw() {
     for (const v of [r.files, r.static]) tr.append(v === null ? el("td", "num muted", "–") : el("td", "num", num(v)));
     const st = el("td"); const h = el("a", "st " + r.status, `${r.status} (${r.submissions})`);
     h.href = `https://github.com/0xmex/ravens-data/blob/main/data/mods/${r.guid}.json`; h.title = "history of all measurements";
-    st.append(h); tr.append(st);
+    st.append(h);
+    if (r.ci) { const c = el("span", "ci", "ci"); c.title = "measured by the measuring workflow (reviewed by the maintainer before filing)"; st.append(" ", c); }
+    tr.append(st);
     body.append(tr);
   }
   if (!rows.length) { const tr = el("tr"); const td = el("td", "muted", "No measurements match."); td.colSpan = cols.length; tr.append(td); body.append(tr); }

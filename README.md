@@ -29,7 +29,7 @@ start any more, about 30 starts of a few seconds in a binary search. Measured on
 193598, Linux dedicated server):
 
 - **Vanilla leaves 4,557 functions/types and 774 static initializers** (4,558 crash, 775 do not compile, repeatably).
-  That matches the 4,560 to 4,565 types reported on 1.9.0.37 (ARGF-881).
+  That matches the 4,560 to 4,565 types reported on 1.9.0.37 ([ARGF-881](https://report.bistudio.com/issues/ARGF-881)).
 - **A mod's share differs hugely:** a 7-mod scenario modset took 1,690 of the 4,557; a single large AI mod about
   1,600; a small scenario mod under 100. Count of files or download size say little about it.
 - **A share can be negative.** Mods that replace vanilla scripts can free room: a modset left 778 static
@@ -52,7 +52,8 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
   statics of 223 vanilla scripts to first use to free room; reports a 112-mod list "over the limit by about 74 units".
 - Mods that moved their statics out of the shared init: [ArmaCommanderReforger PR #185](https://github.com/propst-design/ArmaCommanderReforger/pull/185),
   [Life-Framework issue #2756](https://github.com/Life-Framework/Life-Framework/issues/2756).
-- Our own measurements with Muninn (`muninn initcost -limits`), repeatable on any machine.
+- [Our own measurements](https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026) with [Muninn](https://github.com/0xmex/ravens) (`muninn initcost -limits`),
+  repeatable on any machine.
 
 ## How a value gets here
 

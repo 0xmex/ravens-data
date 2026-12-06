@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
 <title>Ravens data: what mods cost under the script limits</title>
 <link rel="icon" href="data:,">
 <style>
@@ -59,6 +60,7 @@
   .st.confirmed { color: var(--free); }
   .st.differs { color: var(--bad); font-weight: 600; }
   .st.submitted { color: var(--warn); }
+  #fresh.new { color: var(--free); }
   .st.withdrawn { color: var(--muted); text-decoration: line-through; }
   tr.withdrawn td { opacity: .55; }
   .ci { font-size: 11px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
@@ -117,6 +119,7 @@
     <label>Game version <select id="game"></select></label>
     <label><input id="all" type="checkbox"> all mod versions</label>
     <span id="count" class="muted small"></span>
+    <span id="fresh" class="muted small"></span>
   </div>
   <div class="wrap"><table>
     <thead><tr id="head"></tr></thead>
@@ -328,13 +331,42 @@ fetch("https://api.github.com/repos/0xmex/ravens/releases/latest").then((r) => r
     drawHowto();
   }).catch(() => {});
 
-fetch("data/index.json").then((r) => r.json()).then((d) => {
-  data = d;
+// The index is fetched without the browser cache (GitHub Pages lets browsers keep it 10 minutes) and again every
+// 2 minutes while the tab is visible and when it becomes visible: new measurements show up without a reload,
+// filters and sorting stay. A new game version is selected only when the newest one was selected before.
+let indexText = "", lastCheck = 0;
+const keyOf = (e) => `${e.game_version}|${e.guid}|${e.version}|${(e.needs || []).map((n) => n.guid + "@" + n.version).join(",")}`;
+function setGames(d) {
   const games = [...new Set(d.map((e) => e.game_version))].sort(cmpVersion).reverse();
-  for (const g of games) $("game").append(el("option", "", g));
+  const sel = $("game"), had = [...sel.options].map((o) => o.value);
+  const wasNewest = sel.value === "" || sel.value === had[0];
+  sel.textContent = "";
+  for (const g of games) sel.append(el("option", "", g));
+  return wasNewest;
+}
+function loadIndex(first) {
+  lastCheck = Date.now();
+  return fetch("data/index.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }).then((t) => {
+    const time = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    if (t === indexText) { $("fresh").textContent = `· checked ${time}`; return; }
+    const d = JSON.parse(t), before = new Set(data.map(keyOf));
+    const keep = $("game").value;
+    indexText = t; data = d;
+    const wasNewest = setGames(d);
+    if (!wasNewest && [...$("game").options].some((o) => o.value === keep)) $("game").value = keep;
+    draw();
+    const added = first ? 0 : d.filter((e) => !before.has(keyOf(e))).length;
+    $("fresh").textContent = added ? `· ${added} new ${added === 1 ? "entry" : "entries"} at ${time}` : `· checked ${time}`;
+    if (added) $("fresh").classList.add("new");
+  });
+}
+loadIndex(true).then(() => {
   for (const id of ["q", "game", "all"]) $(id).addEventListener("input", draw);
-  draw();
 }).catch(() => { $("rows").textContent = ""; $("rows").append(el("tr", "", "")); $("rows").firstChild.append(el("td", "muted", "No data yet.")); });
+setInterval(() => { if (!document.hidden && indexText) loadIndex(false).catch(() => {}); }, 120000);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && indexText && Date.now() - lastCheck > 30000) loadIndex(false).catch(() => {});
+});
 </script>
 </body>
 </html>

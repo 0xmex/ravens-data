@@ -27,7 +27,7 @@
   dl.cmds dt { margin-top: 8px; }
   dl.cmds dd { margin: 0; }
   pre.cmd { margin: 6px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--head);
-    color: var(--fg); overflow-x: auto; font: inherit; }
+    color: var(--fg); font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
   details.why { margin: 12px 0; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
   details.why summary { cursor: pointer; font-weight: 600; }
   details.why ul { margin: 6px 0; padding-left: 20px; }
@@ -231,7 +231,7 @@ function draw() {
 }
 
 // How can I help: the commands for the visitor's system, with the file names of Muninn's latest release
-const howto = { version: null, os: /Windows/i.test(navigator.userAgent) ? "windows" : /Mac/i.test(navigator.userAgent) ? "mac" : "linux" };
+const howto = { version: null, digests: {}, sums: null, os: /Windows/i.test(navigator.userAgent) ? "windows" : /Mac/i.test(navigator.userAgent) ? "mac" : "linux" };
 const flags = [
   ["Only add mods the table does not have yet:", "-skip-known"],
   ["Also help confirm the mods with only one measurement so far, skipping only the confirmed ones:", "-skip-confirmed"],
@@ -255,10 +255,26 @@ function drawHowto() {
   const run = howto.os === "windows" ? ".\\muninn.exe" : "./muninn";
   const p1 = el("p", "", "1. Download ");
   const a = el("a", "", file); a.href = howto.version ? `https://github.com/0xmex/ravens/releases/download/v${v}/${file}` : rel;
-  p1.append(a, ` into the folder with your server's config.json, open ${howto.os === "windows" ? "PowerShell" : "a terminal"} there and rename it:`);
-  box.append(p1, el("pre", "cmd", rename));
-  if (howto.os === "windows") box.append(el("p", "muted small", "Windows may warn on the first start: the file is not signed. Its SHA-256 is in SHA256SUMS of the release."));
-  box.append(el("p", "", "2. Measure, in one of three ways:"));
+  p1.append(a, ` and open ${howto.os === "windows" ? "PowerShell" : "a terminal"} in its folder.`);
+  box.append(p1);
+  // 2. the check: the hash GitHub reports for the release file, the same as in the release's SHA256SUMS
+  const hash = howto.digests[file];
+  const p2 = el("p", "", "2. Check that the file is the one the release built, before you run it. ");
+  const sums = el("a", "", "SHA256SUMS"); sums.href = howto.sums || rel;
+  const relPage = el("a", "", "release page"); relPage.href = howto.version ? `https://github.com/0xmex/ravens/releases/tag/v${v}` : rel;
+  if (hash) {
+    p2.append("The SHA-256 below is the one GitHub reports for this file of the ", relPage, ", the same as in its ", sums,
+      " (written by the release workflow when it built the file). The command must print ",
+      el("b", "", howto.os === "windows" ? "True" : `${file}: OK`), "; otherwise delete the file and do not run it.");
+  } else {
+    p2.append("Compare the file's SHA-256 with its line in ", sums, " of the ", relPage, "; if they differ, delete the file and do not run it.");
+  }
+  box.append(p2, el("pre", "cmd", howto.os === "windows"
+    ? `(Get-FileHash .\\${file} -Algorithm SHA256).Hash -eq "${hash || "<SHA-256 from SHA256SUMS>"}"`
+    : `echo "${hash || "<SHA-256 from SHA256SUMS>"}  ${file}" | sha256sum -c`));
+  box.append(el("p", "", "3. Rename it:"), el("pre", "cmd", rename));
+  if (howto.os === "windows") box.append(el("p", "muted small", "Windows may warn on the first start because the file is not signed; the check above tells you it is the released file."));
+  box.append(el("p", "", "4. Measure, in one of three ways:"));
   const dl = el("dl", "cmds");
   for (const [text, flag] of flags) {
     const dd = el("dd");
@@ -272,7 +288,15 @@ function drawHowto() {
 for (const b of document.querySelectorAll(".tabs button")) b.addEventListener("click", () => { howto.os = b.dataset.os; drawHowto(); });
 drawHowto();
 fetch("https://api.github.com/repos/0xmex/ravens/releases/latest").then((r) => r.ok ? r.json() : null)
-  .then((r) => { if (r && /^v\d/.test(r.tag_name)) { howto.version = r.tag_name.slice(1); drawHowto(); } }).catch(() => {});
+  .then((r) => {
+    if (!r || !/^v\d/.test(r.tag_name)) return;
+    howto.version = r.tag_name.slice(1);
+    for (const a of r.assets || []) {
+      if (a.name === "SHA256SUMS") howto.sums = a.browser_download_url;
+      if (/^sha256:[0-9a-f]{64}$/.test(a.digest || "")) howto.digests[a.name] = a.digest.slice(7);
+    }
+    drawHowto();
+  }).catch(() => {});
 
 fetch("data/index.json").then((r) => r.json()).then((d) => {
   data = d;

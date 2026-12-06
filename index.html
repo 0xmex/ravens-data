@@ -6,13 +6,23 @@
 <title>Ravens data: what mods cost under the script limits</title>
 <link rel="icon" href="data:,">
 <style>
+  /* JetBrains Mono, as on the Muninn page (SIL Open Font License 1.1, OFL-JetBrainsMono.txt), served from this site */
+  @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 100 500; font-display: swap;
+    src: url("JetBrainsMono-Regular.woff2") format("woff2"); }
+  @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 600 900; font-display: swap;
+    src: url("JetBrainsMono-Bold.woff2") format("woff2"); }
   :root { --bg: #fff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --bar: #2f6fdb; --free: #1a7f37;
     --warn: #9a6700; --bad: #cf222e; --head: #f6f8fa; }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #30363d; --bar: #58a6ff; --free: #3fb950;
       --warn: #d29922; --bad: #f85149; --head: #161b22; }
   }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.6 "JetBrains Mono", ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+  code { font: inherit; white-space: nowrap; }
+  details.why { margin: 12px 0; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
+  details.why summary { cursor: pointer; font-weight: 600; }
+  details.why ul { margin: 6px 0; padding-left: 20px; }
+  details.why li { margin: 3px 0; }
   main { max-width: 1200px; margin: 0 auto; padding: 24px 16px 48px; }
   h1 { font-size: 24px; margin: 0 0 4px; }
   p { margin: 8px 0; }
@@ -45,6 +55,26 @@
     <a href="https://github.com/0xmex/ravens">Muninn</a> (<code>muninn initcost -alone -limits</code>): each mod with the
     mods it needs, against a server without mods. A mod that takes a large share leaves less room for the others; when
     the room runs out, the server fails with <em>Too many instructions</em> or crashes in <em>#InitGlobals</em>.</p>
+  <details class="why">
+    <summary>Why this matters: the problem, what we found, sources</summary>
+    <p><b>The problem.</b> All scripts of a server, the game's and every mod's, compile into one script module with two
+      limits that Bohemia does not publish: <b>functions and generic types</b> (over it the server crashes in
+      <em>#InitGlobals</em>) and <b>static initializers</b> (over it <em>Too many instructions per function</em>, the
+      module does not compile). The file named in the log only came last and is rarely the cause; one mod update can
+      stop a server that worked yesterday.</p>
+    <p><b>What we found</b> (game 1.9.0.42):</p>
+    <ul>
+      <li>Vanilla leaves 4,557 functions/types and 774 static initializers, measured exactly and repeatably.</li>
+      <li>A mod's share differs hugely: a large AI mod about 1,600, a small scenario mod under 100.</li>
+      <li>A share can be negative: mods that replace vanilla scripts free room.</li>
+      <li>Only a mod measured alone (with the mods it needs) is comparable; inside a modset its cost depends on the others.</li>
+    </ul>
+    <p><b>Sources:</b> Bohemia tickets <a href="https://report.bistudio.com/issues/ARGF-881">ARGF-881</a> and
+      <a href="https://feedback.bistudio.com/T200535">T200535</a>, the Workshop mod
+      <a href="https://reforger.armaplatform.com/workshop/B8ED52DBF80F518C">InitGlobals Budget Fix</a>, and our own
+      measurements. Details: <a href="https://github.com/0xmex/ravens-data#the-problem">README</a> and
+      <a href="https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">Ravens design notes</a>.</p>
+  </details>
   <p id="vanilla" class="muted"></p>
   <div class="controls">
     <input id="q" type="search" placeholder="Search mod name or GUID" aria-label="Search mods">
@@ -65,7 +95,8 @@
       frees room because it replaces vanilla scripts. Files, classes and static memory (K) are what the mod adds to the
       script module. Next to other mods a mod can cost less than alone (shared code).</p>
     <p>Submit your own measurements: run Muninn and answer yes at the end, or
-      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a>. Data: CC0.</p>
+      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a>. Data: CC0.
+      Font: <a href="OFL-JetBrainsMono.txt">JetBrains Mono</a> (SIL Open Font License 1.1).</p>
   </footer>
 </main>
 <script>

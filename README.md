@@ -85,4 +85,4 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
 A submission carries only mod GUIDs, names and versions, the game version, the server's OS, Muninn's version, the
 numbers, and the submitter's GitHub login (public on the issue anyway): no server names, players or configs.
 
-License: the data is CC0 (public domain); the page and the workflow are MIT.
+License: the data is CC0 (public domain); the page and the workflow are MIT; the font, JetBrains Mono, is OFL 1.1.

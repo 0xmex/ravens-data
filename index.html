@@ -19,6 +19,10 @@
   }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.6 "JetBrains Mono", ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
   code { font: inherit; white-space: nowrap; background: var(--head); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  .tabs { display: flex; gap: 6px; margin: 10px 0 4px; }
+  .tabs button { font: inherit; padding: 4px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg);
+    color: var(--fg); cursor: pointer; }
+  .tabs button[aria-selected=true] { background: var(--bar); border-color: var(--bar); color: #fff; }
   dl.cmds { margin: 8px 0; }
   dl.cmds dt { margin-top: 8px; }
   dl.cmds dd { margin: 0; }
@@ -86,6 +90,22 @@
       <a href="https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">our own measurements</a>. Details: <a href="https://github.com/0xmex/ravens-data#the-problem">README</a> and
       <a href="https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">Ravens design notes</a>.</p>
   </details>
+  <details class="why" id="help">
+    <summary>How can I help? Measure your mods and submit them</summary>
+    <p>On a PC with the free <b>Arma Reforger Server</b> (Steam, Library, Tools), Muninn starts the server with each mod
+      of your config and measures what it takes. At the end it asks whether to submit and opens the filled-in
+      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">form</a>; you check it and submit it
+      with your GitHub account. Muninn itself sends nothing.</p>
+    <div class="tabs" role="tablist" aria-label="Your system">
+      <button type="button" role="tab" data-os="windows">Windows</button>
+      <button type="button" role="tab" data-os="linux">Linux</button>
+      <button type="button" role="tab" data-os="mac">macOS</button>
+    </div>
+    <div id="howto"></div>
+    <p class="muted small">A measurement counts as a confirmation only when someone else made the first one. Mods whose
+      measurements <span class="st differs">differ</span> are always measured again. Tested on Linux, Windows feedback
+      welcome.</p>
+  </details>
   <p id="vanilla" class="muted"></p>
   <div class="controls">
     <input id="q" type="search" placeholder="Search mod name or GUID" aria-label="Search mods">
@@ -109,20 +129,7 @@
     <p><b>Units:</b> the limits are counted in probe declarations (Muninn's unit); a negative share (green) means the mod
       frees room because it replaces vanilla scripts. Files, classes and static memory (K) are what the mod adds to the
       script module. Next to other mods a mod can cost less than alone (shared code).</p>
-    <p>Submit your own measurements: <a href="https://github.com/0xmex/ravens/releases/latest">download Muninn</a>, run it
-      with your server's config on a PC with the free Arma Reforger dedicated server, and answer yes at the end (or
-      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a> with its
-      <code>initcost.json</code>):</p>
-    <dl class="cmds">
-      <dt>Only add mods the table does not have yet:</dt>
-      <dd><pre class="cmd">muninn initcost -config config.json -alone -limits -skip-known</pre></dd>
-      <dt>Also help confirm the mods with only one measurement so far (<span class="st submitted">submitted</span>), skipping only the <span class="st confirmed">confirmed</span> ones:</dt>
-      <dd><pre class="cmd">muninn initcost -config config.json -alone -limits -skip-confirmed</pre></dd>
-      <dt>Verify every entry of your modset, confirmed ones too (takes long: about 1-2 minutes per mod):</dt>
-      <dd><pre class="cmd">muninn initcost -config config.json -alone -limits</pre></dd>
-    </dl>
-    <p>A measurement counts as a confirmation only when someone else made the first one. Mods whose measurements
-      <span class="st differs">differ</span> are always measured again. Data: CC0.
+    <p>Measure and submit your own mods: see <a href="#help">How can I help?</a> above. Data: CC0.
       Font: <a href="OFL-JetBrainsMono.txt">JetBrains Mono</a> (SIL Open Font License 1.1).</p>
   </footer>
 </main>
@@ -222,6 +229,50 @@ function draw() {
   if (!rows.length) { const tr = el("tr"); const td = el("td", "muted", "No measurements match."); td.colSpan = cols.length; tr.append(td); body.append(tr); }
   $("count").textContent = `${rows.length} mods`;
 }
+
+// How can I help: the commands for the visitor's system, with the file names of Muninn's latest release
+const howto = { version: null, os: /Windows/i.test(navigator.userAgent) ? "windows" : /Mac/i.test(navigator.userAgent) ? "mac" : "linux" };
+const flags = [
+  ["Only add mods the table does not have yet:", "-skip-known"],
+  ["Also help confirm the mods with only one measurement so far, skipping only the confirmed ones:", "-skip-confirmed"],
+  ["Verify every entry of your modset, confirmed ones too (takes long: about 1-2 minutes per mod):", ""],
+];
+function drawHowto() {
+  for (const b of document.querySelectorAll(".tabs button")) b.setAttribute("aria-selected", b.dataset.os === howto.os);
+  const box = $("howto"); box.textContent = "";
+  const v = howto.version || "<version>";
+  const rel = "https://github.com/0xmex/ravens/releases/latest";
+  if (howto.os === "mac") {
+    const p = el("p", "", "The Arma Reforger dedicated server exists for Windows and Linux only, so a Mac cannot measure. " +
+      "You can still analyse your server's logs on the ");
+    const m = el("a", "", "Muninn page"); m.href = "https://0xmex.github.io/ravens/";
+    p.append(m, "; to measure, use a Windows or Linux PC.");
+    box.append(p);
+    return;
+  }
+  const file = howto.os === "windows" ? `muninn-${v}-windows-amd64.exe` : `muninn-${v}-linux-amd64`;
+  const rename = howto.os === "windows" ? `Rename-Item ${file} muninn.exe` : `mv ${file} muninn && chmod +x muninn`;
+  const run = howto.os === "windows" ? ".\\muninn.exe" : "./muninn";
+  const p1 = el("p", "", "1. Download ");
+  const a = el("a", "", file); a.href = howto.version ? `https://github.com/0xmex/ravens/releases/download/v${v}/${file}` : rel;
+  p1.append(a, ` into the folder with your server's config.json, open ${howto.os === "windows" ? "PowerShell" : "a terminal"} there and rename it:`);
+  box.append(p1, el("pre", "cmd", rename));
+  if (howto.os === "windows") box.append(el("p", "muted small", "Windows may warn on the first start: the file is not signed. Its SHA-256 is in SHA256SUMS of the release."));
+  box.append(el("p", "", "2. Measure, in one of three ways:"));
+  const dl = el("dl", "cmds");
+  for (const [text, flag] of flags) {
+    const dd = el("dd");
+    dd.append(el("pre", "cmd", `${run} initcost -config config.json -alone -limits${flag ? " " + flag : ""}`));
+    dl.append(el("dt", "", text), dd);
+  }
+  box.append(dl);
+  if (howto.os === "linux") box.append(el("p", "muted small", "The server is expected in ~/.local/share/Steam/steamapps/common/Arma Reforger Server; give another folder with -server."));
+  else box.append(el("p", "muted small", "The server is expected in C:\\Program Files (x86)\\Steam\\steamapps\\common\\Arma Reforger Server; give another folder with -server."));
+}
+for (const b of document.querySelectorAll(".tabs button")) b.addEventListener("click", () => { howto.os = b.dataset.os; drawHowto(); });
+drawHowto();
+fetch("https://api.github.com/repos/0xmex/ravens/releases/latest").then((r) => r.ok ? r.json() : null)
+  .then((r) => { if (r && /^v\d/.test(r.tag_name)) { howto.version = r.tag_name.slice(1); drawHowto(); } }).catch(() => {});
 
 fetch("data/index.json").then((r) => r.json()).then((d) => {
   data = d;

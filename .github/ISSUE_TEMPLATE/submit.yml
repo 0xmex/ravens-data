@@ -1,0 +1,39 @@
+name: Submit a measurement
+description: Share what mods cost under the script limits, measured with muninn initcost -alone -limits.
+title: "Measurement"
+labels: ["measurement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Measure on your own machine with [Muninn](https://github.com/0xmex/ravens/releases):
+        `muninn initcost -config server.json -alone -limits` (or `-mods <GUID>,<GUID>`). At the end Muninn asks
+        whether to submit and opens this form filled in. You can also paste the content of `initcost.json` into
+        the Measurement field.
+
+        A measurement holds only mod GUIDs, names and versions, the game version and numbers: no server name,
+        no players, no config. It is checked and filed automatically; the reply tells you each mod's status.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Filled in by Muninn, for reading only; the values filed come from the Measurement field.
+  - type: textarea
+    id: measurement
+    attributes:
+      label: Measurement
+      description: The block Muninn filled in, or the content of initcost.json.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional. Anything unusual about this measurement.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Publishing
+      options:
+        - label: I measured this myself, and it may be published in this repo under CC0 (public domain).
+          required: true

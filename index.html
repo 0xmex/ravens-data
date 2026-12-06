@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravens data: what mods cost under the script limits</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --bg: #fff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --bar: #2f6fdb; --free: #1a7f37;
+    --warn: #9a6700; --bad: #cf222e; --head: #f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #30363d; --bar: #58a6ff; --free: #3fb950;
+      --warn: #d29922; --bad: #f85149; --head: #161b22; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  p { margin: 8px 0; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; }
+  .controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 16px 0; }
+  input, select { font: inherit; padding: 4px 8px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; }
+  input[type=search] { min-width: 260px; }
+  .wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--head); position: sticky; top: 0; font-weight: 600; white-space: nowrap; }
+  th button { all: unset; cursor: pointer; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--bar); vertical-align: middle; margin-right: 6px; }
+  .bar.neg { background: var(--free); }
+  .st { font-size: 13px; white-space: nowrap; }
+  .st.confirmed { color: var(--free); }
+  .st.differs { color: var(--bad); font-weight: 600; }
+  .st.submitted { color: var(--warn); }
+  a { color: var(--bar); }
+  footer { margin-top: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ravens data</h1>
+  <p>What Arma Reforger mods cost under the two script limits all scripts of a server share, measured by admins with
+    <a href="https://github.com/0xmex/ravens">Muninn</a> (<code>muninn initcost -alone -limits</code>): each mod with the
+    mods it needs, against a server without mods. A mod that takes a large share leaves less room for the others; when
+    the room runs out, the server fails with <em>Too many instructions</em> or crashes in <em>#InitGlobals</em>.</p>
+  <p id="vanilla" class="muted"></p>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search mod name or GUID" aria-label="Search mods">
+    <label>Game version <select id="game"></select></label>
+    <label><input id="all" type="checkbox"> all mod versions</label>
+    <span id="count" class="muted small"></span>
+  </div>
+  <div class="wrap"><table>
+    <thead><tr id="head"></tr></thead>
+    <tbody id="rows"><tr><td class="muted">Loading ...</td></tr></tbody>
+  </table></div>
+  <footer class="muted small">
+    <p><b>Status:</b> <span class="st submitted">submitted</span> one measurement;
+      <span class="st confirmed">confirmed</span> two or more people measured the same values;
+      <span class="st differs">differs</span> measurements disagree (never averaged; open the history).
+      The measurement is exact, so a key (game version, mod version, versions of the mods it needs) has one right value.</p>
+    <p><b>Units:</b> the limits are counted in probe declarations (Muninn's unit); a negative share (green) means the mod
+      frees room because it replaces vanilla scripts. Files, classes and static memory (K) are what the mod adds to the
+      script module. Next to other mods a mod can cost less than alone (shared code).</p>
+    <p>Submit your own measurements: run Muninn and answer yes at the end, or
+      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">open the form</a>. Data: CC0.</p>
+  </footer>
+</main>
+<script>
+"use strict";
+const cols = [
+  { key: "name", label: "Mod" },
+  { key: "types", label: "Functions/types", num: true, bar: true },
+  { key: "statics", label: "Static init.", num: true, bar: true },
+  { key: "files", label: "Files", num: true },
+  { key: "static", label: "Static K", num: true },
+  { key: "status", label: "Status" },
+];
+let data = [], sortKey = "types", desc = true;
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const num = (n) => n.toLocaleString("en-US");
+
+function cmpVersion(a, b) {
+  const x = a.split(/[.-]/), y = b.split(/[.-]/);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const p = parseInt(x[i] || "0", 10), q = parseInt(y[i] || "0", 10);
+    if (p !== q) return p - q;
+    if ((x[i] || "") !== (y[i] || "")) return (x[i] || "").localeCompare(y[i] || "");
+  }
+  return 0;
+}
+
+function draw() {
+  const game = $("game").value, q = $("q").value.trim().toLowerCase(), all = $("all").checked;
+  const van = data.find((e) => e.guid === "vanilla" && e.game_version === game);
+  $("vanilla").textContent = van
+    ? `Game ${game} without mods: room for ${num(van.values.functions_types)} functions/types and ${num(van.values.static_initializers)} static initializers (${van.status}).`
+    : "";
+  let rows = data.filter((e) => e.guid !== "vanilla" && e.game_version === game &&
+    (!q || e.name.toLowerCase().includes(q) || e.guid.toLowerCase().includes(q)));
+  if (!all) { // the newest version of each mod
+    const best = new Map();
+    for (const e of rows) { const b = best.get(e.guid); if (!b || cmpVersion(e.version, b.version) > 0) best.set(e.guid, e); }
+    rows = [...best.values()];
+  }
+  rows = rows.map((e) => ({ ...e, types: e.values.functions_types, statics: e.values.static_initializers,
+    files: e.values.script_files, static: e.values.static_kb }));
+  rows.sort((a, b) => { const x = a[sortKey], y = b[sortKey];
+    const d = typeof x === "string" ? x.localeCompare(y) : x - y; return desc ? -d : d; });
+  const max = { types: van ? van.values.functions_types : Math.max(1, ...rows.map((r) => Math.abs(r.types))),
+    statics: van ? van.values.static_initializers : Math.max(1, ...rows.map((r) => Math.abs(r.statics))) };
+  const head = $("head"); head.textContent = "";
+  for (const c of cols) {
+    const th = el("th", c.num ? "num" : ""); const b = el("button", "", c.label + (c.key === sortKey ? (desc ? " ▾" : " ▴") : ""));
+    b.addEventListener("click", () => { desc = c.key === sortKey ? !desc : !!c.num; sortKey = c.key; draw(); });
+    th.setAttribute("aria-sort", c.key === sortKey ? (desc ? "descending" : "ascending") : "none");
+    th.append(b); head.append(th);
+  }
+  const body = $("rows"); body.textContent = "";
+  for (const r of rows) {
+    const tr = el("tr");
+    const name = el("td");
+    const a = el("a", "", r.name); a.href = `https://reforger.armaplatform.com/workshop/${r.guid}`; a.rel = "noopener";
+    name.append(a, el("span", "muted", ` ${r.version}`));
+    if (r.needs && r.needs.length) name.append(el("div", "muted small", "with " + r.needs.map((d) => `${d.name} ${d.version}`).join(", ")));
+    tr.append(name);
+    for (const k of ["types", "statics"]) {
+      const td = el("td", "num"); const v = r[k];
+      const bar = el("span", "bar" + (v < 0 ? " neg" : "")); bar.style.width = Math.min(120, Math.round(120 * Math.abs(v) / max[k])) + "px";
+      td.title = van ? `${(100 * v / max[k]).toFixed(1)} % of the room without mods` : "";
+      td.append(bar, document.createTextNode(num(v))); tr.append(td);
+    }
+    tr.append(el("td", "num", num(r.files)), el("td", "num", num(r.static)));
+    const st = el("td"); const h = el("a", "st " + r.status, `${r.status} (${r.submissions})`);
+    h.href = `https://github.com/0xmex/ravens-data/blob/main/data/mods/${r.guid}.json`; h.title = "history of all measurements";
+    st.append(h); tr.append(st);
+    body.append(tr);
+  }
+  if (!rows.length) { const tr = el("tr"); const td = el("td", "muted", "No measurements match."); td.colSpan = cols.length; tr.append(td); body.append(tr); }
+  $("count").textContent = `${rows.length} mods`;
+}
+
+fetch("data/index.json").then((r) => r.json()).then((d) => {
+  data = d;
+  const games = [...new Set(d.map((e) => e.game_version))].sort(cmpVersion).reverse();
+  for (const g of games) $("game").append(el("option", "", g));
+  for (const id of ["q", "game", "all"]) $(id).addEventListener("input", draw);
+  draw();
+}).catch(() => { $("rows").textContent = ""; $("rows").append(el("tr", "", "")); $("rows").firstChild.append(el("td", "muted", "No data yet.")); });
+</script>
+</body>
+</html>

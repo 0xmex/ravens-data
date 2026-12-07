@@ -1,0 +1,58 @@
+{
+ "guid": "65AD7D1E9EEAFA53",
+ "name": "ACE Explosives Dev",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.42",
+   "needs": [
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 139,
+    "classes": 218,
+    "static_kb": 290,
+    "functions_types": 65,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 17,
+    "classes": 20,
+    "static_kb": 25,
+    "functions_types": 7,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 3,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.7",
+     "values": {
+      "script_files": 139,
+      "classes": 218,
+      "static_kb": 290,
+      "functions_types": 65,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 17,
+      "classes": 20,
+      "static_kb": 25,
+      "functions_types": 7,
+      "static_initializers": 0
+     },
+     "compile_ms": 25,
+     "world_load_ms": 37.9
+    }
+   ]
+  }
+ ]
+}

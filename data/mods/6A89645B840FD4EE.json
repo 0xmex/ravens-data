@@ -1,0 +1,51 @@
+{
+ "guid": "6A89645B840FD4EE",
+ "name": "S\u0026D Drone Systems",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.5.2",
+   "status": "submitted",
+   "values": {
+    "script_files": 248,
+    "classes": 775,
+    "static_kb": 4966,
+    "functions_types": 769,
+    "static_initializers": 15
+   },
+   "own": {
+    "script_files": 248,
+    "classes": 775,
+    "static_kb": 4966,
+    "functions_types": 769,
+    "static_initializers": 15
+   },
+   "submissions": [
+    {
+     "issue": 3,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.7",
+     "values": {
+      "script_files": 248,
+      "classes": 775,
+      "static_kb": 4966,
+      "functions_types": 769,
+      "static_initializers": 15
+     },
+     "own": {
+      "script_files": 248,
+      "classes": 775,
+      "static_kb": 4966,
+      "functions_types": 769,
+      "static_initializers": 15
+     },
+     "compile_ms": 210.4,
+     "world_load_ms": 135.1
+    }
+   ]
+  }
+ ]
+}

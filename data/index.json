@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -39,6 +39,512 @@
    "classes": 14,
    "static_kb": 2,
    "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "2A8F80393FA071F1",
+  "name": "A400M Atlas",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "needs": [
+   {
+    "guid": "69A8A34027DA65C5",
+    "name": "Propeller Flight Core",
+    "version": "1.0.19"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 39,
+   "classes": 140,
+   "static_kb": 718,
+   "functions_types": 99,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 27,
+   "classes": 117,
+   "static_kb": 569,
+   "functions_types": 83,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "65AD7C139EB4C1A1",
+  "name": "ACE Backblast Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 124,
+   "classes": 202,
+   "static_kb": 270,
+   "functions_types": 59,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 4,
+   "static_kb": 5,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7C249E4ECDFB",
+  "name": "ACE Captives Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 147,
+   "classes": 229,
+   "static_kb": 304,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 31,
+   "static_kb": 39,
+   "functions_types": 7,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7C379CBD394D",
+  "name": "ACE Carrying Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 130,
+   "classes": 206,
+   "static_kb": 271,
+   "functions_types": 59,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 8,
+   "classes": 8,
+   "static_kb": 6,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7BCC9F6B3B4E",
+  "name": "ACE Chopping Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 124,
+   "classes": 199,
+   "static_kb": 264,
+   "functions_types": 57,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 1,
+   "static_kb": -1,
+   "functions_types": -1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "664AFDC993C9CE1A",
+  "name": "ACE Cook-Off Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 130,
+   "classes": 215,
+   "static_kb": 298,
+   "functions_types": 66,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 8,
+   "classes": 17,
+   "static_kb": 33,
+   "functions_types": 8,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7D0D9941A380",
+  "name": "ACE Core Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 122,
+   "classes": 198,
+   "static_kb": 265,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 122,
+   "classes": 198,
+   "static_kb": 265,
+   "functions_types": 58,
+   "static_initializers": 12
+  }
+ },
+ {
+  "guid": "65AD7D1E9EEAFA53",
+  "name": "ACE Explosives Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 139,
+   "classes": 218,
+   "static_kb": 290,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 20,
+   "static_kb": 25,
+   "functions_types": 7,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "68EAA4B96976D557",
+  "name": "ACE Facepaint Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 202,
+   "static_kb": 273,
+   "functions_types": 59,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 4,
+   "static_kb": 8,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7D2E9866FA6E",
+  "name": "ACE Finger Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 135,
+   "classes": 215,
+   "static_kb": 298,
+   "functions_types": 63,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 13,
+   "classes": 17,
+   "static_kb": 33,
+   "functions_types": 5,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "671F73D99978B4F2",
+  "name": "ACE Medical Breathing Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D4F994EA327",
+    "name": "ACE Medical Circulation Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 303,
+   "classes": 419,
+   "static_kb": 625,
+   "functions_types": 126,
+   "static_initializers": 18
+  },
+  "own": {
+   "script_files": 44,
+   "classes": 49,
+   "static_kb": 88,
+   "functions_types": 15,
+   "static_initializers": 2
+  }
+ },
+ {
+  "guid": "65AD7D4F994EA327",
+  "name": "ACE Medical Circulation Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 259,
+   "classes": 370,
+   "static_kb": 537,
+   "functions_types": 111,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 77,
+   "classes": 106,
+   "static_kb": 180,
+   "functions_types": 37,
+   "static_initializers": 4
+  }
+ },
+ {
+  "guid": "6586079789278413",
+  "name": "ACE Medical Core Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 182,
+   "classes": 264,
+   "static_kb": 357,
+   "functions_types": 74,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 60,
+   "classes": 66,
+   "static_kb": 92,
+   "functions_types": 16,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65B343F799FB521B",
+  "name": "ACE Medical Hitzones Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 197,
+   "classes": 279,
+   "static_kb": 379,
+   "functions_types": 81,
+   "static_initializers": 13
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 15,
+   "static_kb": 22,
+   "functions_types": 7,
+   "static_initializers": 1
+  }
+ },
+ {
+  "guid": "65B8EA178A3E94E3",
+  "name": "ACE Overheating Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 158,
+   "classes": 257,
+   "static_kb": 394,
+   "functions_types": 87,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 36,
+   "classes": 59,
+   "static_kb": 129,
+   "functions_types": 29,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7CB89F219E38",
+  "name": "ACE Tactical Ladder Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 202,
+   "static_kb": 271,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 4,
+   "static_kb": 6,
+   "functions_types": 2,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65AD7CE59E8DB349",
+  "name": "ACE Trenches Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.43",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 129,
+   "classes": 207,
+   "static_kb": 273,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 9,
+   "static_kb": 8,
+   "functions_types": 2,
    "static_initializers": 0
   }
  },
@@ -174,6 +680,28 @@
    "static_kb": 41,
    "functions_types": 5,
    "static_initializers": 0
+  }
+ },
+ {
+  "guid": "694EFBCC38E93D25",
+  "name": "Air Assets and Operations",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.5.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 92,
+   "classes": 166,
+   "static_kb": 860,
+   "functions_types": 107,
+   "static_initializers": 17
+  },
+  "own": {
+   "script_files": 92,
+   "classes": 166,
+   "static_kb": 860,
+   "functions_types": 107,
+   "static_initializers": 17
   }
  },
  {
@@ -367,6 +895,28 @@
   }
  },
  {
+  "guid": "A8E14CF1A4F2B10C",
+  "name": "Better Ragdoll",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 4,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 4,
+   "functions_types": 1,
+   "static_initializers": 0
+  }
+ },
+ {
   "guid": "66AC017A37713A62",
   "name": "BetterSounds Voice overhaul",
   "game_version": "1.9.0.42",
@@ -515,6 +1065,28 @@
    "static_kb": 95,
    "functions_types": 13,
    "static_initializers": 1
+  }
+ },
+ {
+  "guid": "B597D022F33EA9DC",
+  "name": "Bifrost View Distance",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.9.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 26,
+   "classes": 50,
+   "static_kb": 545,
+   "functions_types": 51,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 26,
+   "classes": 50,
+   "static_kb": 545,
+   "functions_types": 51,
+   "static_initializers": 2
   }
  },
  {
@@ -2207,6 +2779,28 @@
   }
  },
  {
+  "guid": "69A8A34027DA65C5",
+  "name": "Propeller Flight Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.19",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 12,
+   "classes": 23,
+   "static_kb": 149,
+   "functions_types": 16,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 23,
+   "static_kb": 149,
+   "functions_types": 16,
+   "static_initializers": 0
+  }
+ },
+ {
   "guid": "6632F94B46173164",
   "name": "Rayzi Utils",
   "game_version": "1.9.0.42",
@@ -2486,6 +3080,28 @@
   }
  },
  {
+  "guid": "6A89645B840FD4EE",
+  "name": "S\u0026D Drone Systems",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.5.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 248,
+   "classes": 775,
+   "static_kb": 4966,
+   "functions_types": 769,
+   "static_initializers": 15
+  },
+  "own": {
+   "script_files": 248,
+   "classes": 775,
+   "static_kb": 4966,
+   "functions_types": 769,
+   "static_initializers": 15
+  }
+ },
+ {
   "guid": "6529635700E0B228",
   "name": "SBBG - Wrecks",
   "game_version": "1.9.0.42",
@@ -2681,6 +3297,35 @@
    "static_kb": 10,
    "functions_types": 0,
    "static_initializers": 0
+  }
+ },
+ {
+  "guid": "65D050C86106E5BC",
+  "name": "Smokeable Smokes",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.2.4",
+  "needs": [
+   {
+    "guid": "5D0551624969C92E",
+    "name": "Zeliks Character",
+    "version": "1.1.21"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 55,
+   "classes": 79,
+   "static_kb": 168,
+   "functions_types": 33,
+   "static_initializers": 5
+  },
+  "own": {
+   "script_files": 52,
+   "classes": 65,
+   "static_kb": 166,
+   "functions_types": 32,
+   "static_initializers": 5
   }
  },
  {
@@ -3194,6 +3839,28 @@
    "classes": 4,
    "static_kb": 0,
    "functions_types": 0,
+   "static_initializers": 0
+  }
+ },
+ {
+  "guid": "5D0551624969C92E",
+  "name": "Zeliks Character",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.21",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 14,
+   "static_kb": 2,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 14,
+   "static_kb": 2,
+   "functions_types": 1,
    "static_initializers": 0
   }
  },

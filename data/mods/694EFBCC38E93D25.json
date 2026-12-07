@@ -1,0 +1,51 @@
+{
+ "guid": "694EFBCC38E93D25",
+ "name": "Air Assets and Operations",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.5.8",
+   "status": "submitted",
+   "values": {
+    "script_files": 92,
+    "classes": 166,
+    "static_kb": 860,
+    "functions_types": 107,
+    "static_initializers": 17
+   },
+   "own": {
+    "script_files": 92,
+    "classes": 166,
+    "static_kb": 860,
+    "functions_types": 107,
+    "static_initializers": 17
+   },
+   "submissions": [
+    {
+     "issue": 3,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.7",
+     "values": {
+      "script_files": 92,
+      "classes": 166,
+      "static_kb": 860,
+      "functions_types": 107,
+      "static_initializers": 17
+     },
+     "own": {
+      "script_files": 92,
+      "classes": 166,
+      "static_kb": 860,
+      "functions_types": 107,
+      "static_initializers": 17
+     },
+     "compile_ms": 31.5,
+     "world_load_ms": 38.9
+    }
+   ]
+  }
+ ]
+}

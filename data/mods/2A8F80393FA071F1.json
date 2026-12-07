@@ -1,0 +1,58 @@
+{
+ "guid": "2A8F80393FA071F1",
+ "name": "A400M Atlas",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.10",
+   "needs": [
+    {
+     "guid": "69A8A34027DA65C5",
+     "name": "Propeller Flight Core",
+     "version": "1.0.19"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 39,
+    "classes": 140,
+    "static_kb": 718,
+    "functions_types": 99,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 27,
+    "classes": 117,
+    "static_kb": 569,
+    "functions_types": 83,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 3,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.7",
+     "values": {
+      "script_files": 39,
+      "classes": 140,
+      "static_kb": 718,
+      "functions_types": 99,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 27,
+      "classes": 117,
+      "static_kb": 569,
+      "functions_types": 83,
+      "static_initializers": 1
+     },
+     "compile_ms": 33.5,
+     "world_load_ms": 38.7
+    }
+   ]
+  }
+ ]
+}

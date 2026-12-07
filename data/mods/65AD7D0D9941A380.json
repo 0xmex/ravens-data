@@ -1,0 +1,51 @@
+{
+ "guid": "65AD7D0D9941A380",
+ "name": "ACE Core Dev",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 122,
+    "classes": 198,
+    "static_kb": 265,
+    "functions_types": 58,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 122,
+    "classes": 198,
+    "static_kb": 265,
+    "functions_types": 58,
+    "static_initializers": 12
+   },
+   "submissions": [
+    {
+     "issue": 3,
+     "by": "0xmex",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.7",
+     "values": {
+      "script_files": 122,
+      "classes": 198,
+      "static_kb": 265,
+      "functions_types": 58,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 122,
+      "classes": 198,
+      "static_kb": 265,
+      "functions_types": 58,
+      "static_initializers": 12
+     },
+     "compile_ms": 10.3,
+     "world_load_ms": 104.2
+    }
+   ]
+  }
+ ]
+}

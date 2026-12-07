@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 14,
+  "submissions": 15,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -2010,15 +2010,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "5B7E2C94A1D63F08",
@@ -2207,15 +2215,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
   "built_for": "1.8.0.13",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "697F6DDA9FB1DC3C",
@@ -2308,15 +2324,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.0.43",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 3,
    "classes": 8,
    "static_kb": 19,
    "functions_types": 3,
    "static_initializers": 2
-  }
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 8,
+   "static_kb": 19,
+   "functions_types": 3,
+   "static_initializers": 2
+  },
+  "ci": true
  },
  {
   "guid": "64ED6553B8AF6B62",
@@ -2324,15 +2348,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.39",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "645F08FA9E7CDEDE",
@@ -2395,15 +2427,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.9.0",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 27,
    "classes": 104,
    "static_kb": 331,
    "functions_types": 61,
    "static_initializers": 11
-  }
+  },
+  "own": {
+   "script_files": 27,
+   "classes": 104,
+   "static_kb": 331,
+   "functions_types": 61,
+   "static_initializers": 11
+  },
+  "ci": true
  },
  {
   "guid": "687CD5AF7A229911",
@@ -2481,15 +2521,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
   "built_for": "1.6.0.54",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "59673B6FBB95459F",
@@ -2497,15 +2545,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "3.0.4",
   "built_for": "1.6.0.68",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 4,
    "classes": 7,
    "static_kb": 27,
    "functions_types": 2,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 7,
+   "static_kb": 27,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "695CF766C1D378B4",
@@ -3281,15 +3337,23 @@
     "version": "1.0.14"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 55,
    "classes": 130,
    "static_kb": 383,
    "functions_types": 80,
    "static_initializers": 7
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "66D6340C1D565C98",
@@ -3297,15 +3361,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.14",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 55,
    "classes": 130,
    "static_kb": 383,
    "functions_types": 80,
    "static_initializers": 7
-  }
+  },
+  "own": {
+   "script_files": 55,
+   "classes": 130,
+   "static_kb": 383,
+   "functions_types": 80,
+   "static_initializers": 7
+  },
+  "ci": true
  },
  {
   "guid": "7ED0C1A9B42F6385",
@@ -3344,15 +3416,23 @@
     "version": "0.0.8"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 4,
    "classes": 7,
    "static_kb": 75,
    "functions_types": 12,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 7,
+   "static_kb": 75,
+   "functions_types": 12,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "64C4C737F0774668",
@@ -3360,15 +3440,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.0.8",
   "built_for": "1.8.0.13",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "5B0D1E4380971EBD",
@@ -3762,15 +3850,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
   "built_for": "1.6.0.119",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "61B514B96692C049",
@@ -4203,15 +4299,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
   "built_for": "1.3.0.130",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 1,
    "classes": 4,
    "static_kb": 4,
    "functions_types": 2,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 4,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "5EF8AADD3B3C81F2",
@@ -4219,15 +4323,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
   "built_for": "1.0.0.59",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6954F3B92541BF37",
@@ -4362,15 +4474,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
   "built_for": "1.6.0.68",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 1,
    "classes": 4,
    "static_kb": 12,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 12,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6528C95796EBEDE0",
@@ -4974,15 +5094,23 @@
     "version": "1.0.56"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 36,
    "classes": 55,
    "static_kb": 93,
    "functions_types": 18,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 12,
+   "static_kb": -1,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65183608D6DA5728",
@@ -5002,15 +5130,23 @@
     "version": "1.0.56"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 33,
    "classes": 99,
    "static_kb": 94,
    "functions_types": 17,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6518EA4DDEA42E15",
@@ -5055,15 +5191,23 @@
     "version": "1.0.6"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 40,
    "classes": 120,
    "static_kb": 117,
    "functions_types": 20,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65DACC64CE785B6C",
@@ -5198,15 +5342,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
   "built_for": "1.8.0.13",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 3,
    "classes": 7,
    "static_kb": 20,
    "functions_types": 3,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 7,
+   "static_kb": 20,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A151CBBC7B43726",
@@ -5241,15 +5393,23 @@
     "version": "0.0.43"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 40,
    "classes": 116,
    "static_kb": 130,
    "functions_types": 24,
    "static_initializers": 3
-  }
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 7,
+   "static_kb": 16,
+   "functions_types": 4,
+   "static_initializers": 1
+  },
+  "ci": true
  },
  {
   "guid": "68AB562502EB08A3",
@@ -5549,15 +5709,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
   "built_for": "1.3.0.157",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 5,
    "classes": 8,
    "static_kb": 12,
    "functions_types": 4,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 8,
+   "static_kb": 12,
+   "functions_types": 4,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "64C8D58C09911353",
@@ -5689,15 +5857,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.3",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6088A3044B7ECBFD",
@@ -5765,15 +5941,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.0.10",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 147,
    "classes": 393,
    "static_kb": 2529,
    "functions_types": 459,
    "static_initializers": 10
-  }
+  },
+  "own": {
+   "script_files": 147,
+   "classes": 393,
+   "static_kb": 2529,
+   "functions_types": 459,
+   "static_initializers": 10
+  },
+  "ci": true
  },
  {
   "guid": "6A4A257AE5F281BE",
@@ -5793,15 +5977,23 @@
     "version": "0.0.3"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 168,
    "classes": 462,
    "static_kb": 3132,
    "functions_types": 547,
    "static_initializers": 13
-  }
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 27,
+   "static_kb": 452,
+   "functions_types": 62,
+   "static_initializers": 1
+  },
+  "ci": true
  },
  {
   "guid": "6A497C56E583A9B2",
@@ -5816,15 +6008,23 @@
     "version": "0.0.10"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 159,
    "classes": 435,
    "static_kb": 2680,
    "functions_types": 485,
    "static_initializers": 12
-  }
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 42,
+   "static_kb": 151,
+   "functions_types": 26,
+   "static_initializers": 2
+  },
+  "ci": true
  },
  {
   "guid": "628729E87E79DA7F",
@@ -6215,15 +6415,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.0.19",
   "built_for": "1.6.0.119",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 10,
    "classes": 15,
    "static_kb": 16,
    "functions_types": 3,
    "static_initializers": 1
-  }
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 15,
+   "static_kb": 16,
+   "functions_types": 3,
+   "static_initializers": 1
+  },
+  "ci": true
  },
  {
   "guid": "66FAF6113997388F",
@@ -6254,15 +6462,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
   "built_for": "1.0.0.47",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "61B84088181A8FA4",
@@ -6270,15 +6486,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.24",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 1,
    "classes": 1,
    "static_kb": 1,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A46D7D65A7A5C9A",
@@ -7112,15 +7336,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.8.0",
   "built_for": "1.8.0.10",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 15,
    "classes": 43,
    "static_kb": 75,
    "functions_types": 15,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 43,
+   "static_kb": 75,
+   "functions_types": 15,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A50B44B4570559A",
@@ -7165,15 +7397,23 @@
     "version": "1.0.10"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 129,
    "classes": 474,
-   "static_kb": 1065,
+   "static_kb": 1064,
    "functions_types": 217,
    "static_initializers": 19
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A1B0DB0AD60C4AF",
@@ -7628,15 +7868,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
   "built_for": "1.9.0.37",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 12,
    "classes": 15,
    "static_kb": 83,
    "functions_types": 15,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 15,
+   "static_kb": 83,
+   "functions_types": 15,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "59BA048FA618471A",
@@ -7926,15 +8174,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "2.0.17",
   "built_for": "1.8.0.10",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 7,
    "classes": 12,
    "static_kb": 54,
    "functions_types": 6,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 12,
+   "static_kb": 54,
+   "functions_types": 6,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "66E16703F645404C",
@@ -8034,15 +8290,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.3.0",
   "built_for": "1.3.0.130",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 5,
    "classes": 13,
    "static_kb": 21,
    "functions_types": 4,
    "static_initializers": 3
-  }
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 13,
+   "static_kb": 21,
+   "functions_types": 4,
+   "static_initializers": 3
+  },
+  "ci": true
  },
  {
   "guid": "5DC80CC55F805CAE",
@@ -8090,15 +8354,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "2.0.78",
   "built_for": "1.8.0.10",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 17,
    "classes": 23,
    "static_kb": 87,
    "functions_types": 13,
    "static_initializers": 4
-  }
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 23,
+   "static_kb": 87,
+   "functions_types": 13,
+   "static_initializers": 4
+  },
+  "ci": true
  },
  {
   "guid": "615EEBD9BDFEEE9B",
@@ -8464,31 +8736,47 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
   "built_for": "1.8.0.10",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "69F0D100D10A0001",
-  "name": "VCRPTaserD10",
+  "name": "VCRP Taser D10",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.14",
   "built_for": "1.8.0.13",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 4,
    "classes": 17,
    "static_kb": 50,
    "functions_types": 11,
    "static_initializers": 2
-  }
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 17,
+   "static_kb": 50,
+   "functions_types": 11,
+   "static_initializers": 2
+  },
+  "ci": true
  },
  {
   "guid": "68A12C42CFB34A49",
@@ -8774,15 +9062,23 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.12",
   "built_for": "1.6.0.76",
-  "status": "withdrawn",
-  "submissions": 2,
+  "status": "submitted",
+  "submissions": 3,
   "values": {
    "script_files": 2,
    "classes": 3,
    "static_kb": 4,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 4,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6052A9DD45564825",

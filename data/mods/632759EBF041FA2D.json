@@ -13,8 +13,15 @@
      "version": "0.0.8"
     }
    ],
-   "status": "withdrawn",
+   "status": "submitted",
    "values": {
+    "script_files": 4,
+    "classes": 7,
+    "static_kb": 75,
+    "functions_types": 12,
+    "static_initializers": 0
+   },
+   "own": {
     "script_files": 4,
     "classes": 7,
     "static_kb": 75,
@@ -73,6 +80,30 @@
      "withdrawn_on": "2026-12-07",
      "compile_ms": -7.5,
      "world_load_ms": -208.4
+    },
+    {
+     "issue": 21,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.13",
+     "values": {
+      "script_files": 4,
+      "classes": 7,
+      "static_kb": 75,
+      "functions_types": 12,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 4,
+      "classes": 7,
+      "static_kb": 75,
+      "functions_types": 12,
+      "static_initializers": 0
+     },
+     "compile_ms": -67.9,
+     "world_load_ms": 2545.7
     }
    ]
   }

@@ -1,13 +1,20 @@
 {
  "guid": "69F0D100D10A0001",
- "name": "VCRPTaserD10",
+ "name": "VCRP Taser D10",
  "entries": [
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.0.14",
    "built_for": "1.8.0.13",
-   "status": "withdrawn",
+   "status": "submitted",
    "values": {
+    "script_files": 4,
+    "classes": 17,
+    "static_kb": 50,
+    "functions_types": 11,
+    "static_initializers": 2
+   },
+   "own": {
     "script_files": 4,
     "classes": 17,
     "static_kb": 50,
@@ -40,6 +47,30 @@
      "withdrawn_on": "2026-12-07",
      "compile_ms": 18.4,
      "world_load_ms": -934.9
+    },
+    {
+     "issue": 21,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.13",
+     "values": {
+      "script_files": 4,
+      "classes": 17,
+      "static_kb": 50,
+      "functions_types": 11,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 4,
+      "classes": 17,
+      "static_kb": 50,
+      "functions_types": 11,
+      "static_initializers": 2
+     },
+     "compile_ms": -79,
+     "world_load_ms": 2821.1
     }
    ]
   }

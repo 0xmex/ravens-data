@@ -6,8 +6,15 @@
    "game_version": "1.9.0.42",
    "mod_version": "1.0.6",
    "built_for": "1.8.0.13",
-   "status": "withdrawn",
+   "status": "submitted",
    "values": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "own": {
     "script_files": 1,
     "classes": 1,
     "static_kb": 0,
@@ -40,6 +47,30 @@
      "withdrawn_on": "2026-12-07",
      "compile_ms": -0.6,
      "world_load_ms": -941.7
+    },
+    {
+     "issue": 20,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.13",
+     "values": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 96.9,
+     "world_load_ms": 245.1
     }
    ]
   }

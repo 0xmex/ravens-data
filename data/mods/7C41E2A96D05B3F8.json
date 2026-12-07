@@ -1,0 +1,73 @@
+{
+ "guid": "7C41E2A96D05B3F8",
+ "name": "FF - FIA and AFRF Vehicles",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.6",
+   "needs": [
+    {
+     "guid": "5D6EA74A94173EDF",
+     "name": "Enfusion Database Framework",
+     "version": "0.6.10"
+    },
+    {
+     "guid": "5D6EBC81EB1842EF",
+     "name": "Enfusion Persistence Framework",
+     "version": "0.6.18"
+    },
+    {
+     "guid": "60085331FE49E3D7",
+     "name": "MCW - Air Assault",
+     "version": "1.5.0"
+    },
+    {
+     "guid": "CAFEBEEFF0CACC1A",
+     "name": "Freedom Fighters",
+     "version": "0.70.1"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 1132,
+    "classes": 3425,
+    "static_kb": 7631,
+    "functions_types": 1570,
+    "static_initializers": 78
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 6,
+    "static_kb": 21,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 18,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 1132,
+      "classes": 3425,
+      "static_kb": 7631,
+      "functions_types": 1570,
+      "static_initializers": 78
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 6,
+      "static_kb": 21,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "compile_ms": 381.9,
+     "world_load_ms": -441.2
+    }
+   ]
+  }
+ ]
+}

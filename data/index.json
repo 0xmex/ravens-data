@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 12,
+  "submissions": 13,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -1925,6 +1925,29 @@
   }
  },
  {
+  "guid": "5B7E2C94A1D63F08",
+  "name": "AI Marker Crash Fix",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68B2E735099BA541",
   "name": "AI Using Stingers",
   "game_version": "1.9.0.42",
@@ -2058,6 +2081,66 @@
    "functions_types": 0,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "697F6DDA9FB1DC3C",
+  "name": "ArlandBundeswehrTrainingGround",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "607890C143259412",
+    "name": "Bundeswehr Equipment - Stable",
+    "version": "3.0.0"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "65AD60E204191D37",
+    "name": "Realistic Combat Drones",
+    "version": "2.3.9"
+   },
+   {
+    "guid": "672B0395726428B6",
+    "name": "506IRRU - Enhanced Radio",
+    "version": "1.0.38"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 853,
+   "classes": 2052,
+   "static_kb": 5412,
+   "functions_types": 909,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "60B524F7A5AE96A8",
@@ -2530,7 +2613,7 @@
    }
   ],
   "status": "differs",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 790,
    "classes": 1945,
@@ -2593,6 +2676,51 @@
   }
  },
  {
+  "guid": "616549F4A150E0DD",
+  "name": "Bundeswehr GTK Boxer",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "5E58A3FB8CE68CBB",
+    "name": "RHS TerraCore2",
+    "version": "0.1.35"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "59673B087BFF710C",
   "name": "Bundeswehr Mod",
   "game_version": "1.9.0.42",
@@ -2612,6 +2740,61 @@
    "static_kb": 912,
    "functions_types": 141,
    "static_initializers": 5
+  },
+  "ci": true
+ },
+ {
+  "guid": "69ED10425AD6AD4C",
+  "name": "Bundeswehr PvE Conflict",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61B514B96692C049",
+    "name": "ConflictPVERemixedVanilla2.0",
+    "version": "2.6.25"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "628729E87E79DA7F",
+    "name": "LinearConflictPVE",
+    "version": "1.5.10"
+   },
+   {
+    "guid": "69E17553CC7F23BA",
+    "name": "PVE_Takistan",
+    "version": "1.0.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 31,
+   "classes": 45,
+   "static_kb": 312,
+   "functions_types": 47,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -2673,6 +2856,36 @@
    "functions_types": 141,
    "static_initializers": 5
   }
+ },
+ {
+  "guid": "6A10B8BA883EA59E",
+  "name": "BWMod to US Arsenal",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.3",
+  "needs": [
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 120,
+   "classes": 344,
+   "static_kb": 912,
+   "functions_types": 141,
+   "static_initializers": 5
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "661B062B26BDB12F",
@@ -3122,6 +3335,86 @@
   }
  },
  {
+  "guid": "61F3A9C24D7B80E5",
+  "name": "CPO Frontline PvE",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.7.0",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "6A0A9031594BEFB0",
+    "name": "COE2 Persistent Ops PvE",
+    "version": "1.5.26"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 386,
+   "classes": 707,
+   "static_kb": 2076,
+   "functions_types": 404,
+   "static_initializers": 53
+  },
+  "own": {
+   "script_files": 33,
+   "classes": 133,
+   "static_kb": 1078,
+   "functions_types": 200,
+   "static_initializers": 15
+  },
+  "ci": true
+ },
+ {
+  "guid": "8E52D3A16F07C94B",
+  "name": "CRX - Sharper AI",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "needs": [
+   {
+    "guid": "5F268647F8A1A1F4",
+    "name": "CRX Enfusion A.I.",
+    "version": "1.3.78"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 221,
+   "classes": 277,
+   "static_kb": 746,
+   "functions_types": 96,
+   "static_initializers": 20
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 3,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "5F268647F8A1A1F4",
   "name": "CRX Enfusion A.I.",
   "game_version": "1.9.0.42",
@@ -3417,6 +3710,96 @@
   "ci": true
  },
  {
+  "guid": "7C41E2A96D05B3F8",
+  "name": "FF - FIA and AFRF Vehicles",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "needs": [
+   {
+    "guid": "5D6EA74A94173EDF",
+    "name": "Enfusion Database Framework",
+    "version": "0.6.10"
+   },
+   {
+    "guid": "5D6EBC81EB1842EF",
+    "name": "Enfusion Persistence Framework",
+    "version": "0.6.18"
+   },
+   {
+    "guid": "60085331FE49E3D7",
+    "name": "MCW - Air Assault",
+    "version": "1.5.0"
+   },
+   {
+    "guid": "CAFEBEEFF0CACC1A",
+    "name": "Freedom Fighters",
+    "version": "0.70.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1132,
+   "classes": 3425,
+   "static_kb": 7631,
+   "functions_types": 1570,
+   "static_initializers": 78
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 6,
+   "static_kb": 21,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6F3A9C41D27B58E6",
+  "name": "FF - Instinct AI Compat",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "5D6EA74A94173EDF",
+    "name": "Enfusion Database Framework",
+    "version": "0.6.10"
+   },
+   {
+    "guid": "5D6EBC81EB1842EF",
+    "name": "Enfusion Persistence Framework",
+    "version": "0.6.18"
+   },
+   {
+    "guid": "6A76BEF304FC5ECA",
+    "name": "Instinct AI Brain",
+    "version": "1.0.12"
+   },
+   {
+    "guid": "CAFEBEEFF0CACC1A",
+    "name": "Freedom Fighters",
+    "version": "0.70.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1103,
+   "classes": 3372,
+   "static_kb": 7507,
+   "functions_types": 1533,
+   "static_initializers": 67
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 5,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A02B35D22BF34F1",
   "name": "FORTEX - RTG TEST Delete",
   "game_version": "1.9.0.42",
@@ -3624,15 +4007,23 @@
   "name": "G29",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.7",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 4,
    "classes": 8,
    "static_kb": 9,
    "functions_types": 2,
    "static_initializers": 2
-  }
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 8,
+   "static_kb": 9,
+   "functions_types": 2,
+   "static_initializers": 2
+  },
+  "ci": true
  },
  {
   "guid": "6A90D9B2002BE559",
@@ -4046,15 +4437,23 @@
   "name": "GTG Groups and Radios",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.6",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 1,
    "classes": 13,
    "static_kb": 33,
    "functions_types": 10,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 13,
+   "static_kb": 33,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6AB2CBB89A69F94B",
@@ -4293,15 +4692,23 @@
   "name": "Immersive Third Person",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.11",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 3,
    "classes": 3,
    "static_kb": 1,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65AF216E36F839F6",
@@ -4608,15 +5015,23 @@
   "name": "M777 Howitzer Artillery",
   "game_version": "1.9.0.42",
   "mod_version": "2.2.5",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 110,
    "classes": 232,
    "static_kb": 867,
    "functions_types": 121,
    "static_initializers": 14
-  }
+  },
+  "own": {
+   "script_files": 110,
+   "classes": 232,
+   "static_kb": 867,
+   "functions_types": 121,
+   "static_initializers": 14
+  },
+  "ci": true
  },
  {
   "guid": "6896852984E00689",
@@ -4630,15 +5045,23 @@
     "version": "2.2.5"
    }
   ],
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 110,
    "classes": 232,
    "static_kb": 867,
    "functions_types": 121,
    "static_initializers": 14
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "656AC01634459D8D",
@@ -5239,15 +5662,23 @@
   "name": "Realism Overhaul - AI",
   "game_version": "1.9.0.42",
   "mod_version": "1.6.2",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 11,
    "classes": 11,
    "static_kb": 8,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 11,
+   "classes": 11,
+   "static_kb": 8,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65AD60E204191D37",
@@ -5345,15 +5776,23 @@
   "name": "ReFX - Effects Enhancement",
   "game_version": "1.9.0.42",
   "mod_version": "3.1.0",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "1337C0DE5DABBEEF",
@@ -6078,15 +6517,23 @@
   "name": "Static Line Parachutes",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.0",
-  "status": "withdrawn",
-  "submissions": 1,
+  "status": "submitted",
+  "submissions": 2,
   "values": {
    "script_files": 11,
    "classes": 18,
    "static_kb": 135,
    "functions_types": 17,
    "static_initializers": 0
-  }
+  },
+  "own": {
+   "script_files": 11,
+   "classes": 18,
+   "static_kb": 135,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "59EAA899751805DF",
@@ -6297,6 +6744,36 @@
   "ci": true
  },
  {
+  "guid": "690AEE94B61AC892",
+  "name": "Takistan PvE Bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "needs": [
+   {
+    "guid": "6266DCA9193C705E",
+    "name": "Anizay",
+    "version": "1.0.13"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "696AFA6207142000",
   "name": "TALOS",
   "game_version": "1.9.0.42",
@@ -6408,6 +6885,41 @@
    "functions_types": 63,
    "static_initializers": 12
   }
+ },
+ {
+  "guid": "F583B9B2D9C0B25B",
+  "name": "Triad ACE Trenches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "needs": [
+   {
+    "guid": "65AD7CE59E8DB349",
+    "name": "ACE Trenches Dev",
+    "version": "1.5.43"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 134,
+   "classes": 215,
+   "static_kb": 298,
+   "functions_types": 63,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 8,
+   "static_kb": 25,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "688D66CBCE3CFA42",

@@ -1,0 +1,88 @@
+{
+ "guid": "697F6DDA9FB1DC3C",
+ "name": "ArlandBundeswehrTrainingGround",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.12",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "607890C143259412",
+     "name": "Bundeswehr Equipment - Stable",
+     "version": "3.0.0"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "65AD60E204191D37",
+     "name": "Realistic Combat Drones",
+     "version": "2.3.9"
+    },
+    {
+     "guid": "672B0395726428B6",
+     "name": "506IRRU - Enhanced Radio",
+     "version": "1.0.38"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5281"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 853,
+    "classes": 2052,
+    "static_kb": 5412,
+    "functions_types": 909,
+    "static_initializers": 49
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 18,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 853,
+      "classes": 2052,
+      "static_kb": 5412,
+      "functions_types": 909,
+      "static_initializers": 49
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 313.1,
+     "world_load_ms": 24.7
+    }
+   ]
+  }
+ ]
+}

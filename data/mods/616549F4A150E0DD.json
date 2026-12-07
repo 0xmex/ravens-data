@@ -41,6 +41,73 @@
      "world_load_ms": 218.7
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "5E58A3FB8CE68CBB",
+     "name": "RHS TerraCore2",
+     "version": "0.1.35"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5281"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 517,
+    "classes": 1181,
+    "static_kb": 3059,
+    "functions_types": 489,
+    "static_initializers": 49
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 18,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 517,
+      "classes": 1181,
+      "static_kb": 3059,
+      "functions_types": 489,
+      "static_initializers": 49
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 185.9,
+     "world_load_ms": -274.3
+    }
+   ]
   }
  ]
 }

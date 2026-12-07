@@ -1,0 +1,73 @@
+{
+ "guid": "6F3A9C41D27B58E6",
+ "name": "FF - Instinct AI Compat",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "needs": [
+    {
+     "guid": "5D6EA74A94173EDF",
+     "name": "Enfusion Database Framework",
+     "version": "0.6.10"
+    },
+    {
+     "guid": "5D6EBC81EB1842EF",
+     "name": "Enfusion Persistence Framework",
+     "version": "0.6.18"
+    },
+    {
+     "guid": "6A76BEF304FC5ECA",
+     "name": "Instinct AI Brain",
+     "version": "1.0.12"
+    },
+    {
+     "guid": "CAFEBEEFF0CACC1A",
+     "name": "Freedom Fighters",
+     "version": "0.70.1"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 1103,
+    "classes": 3372,
+    "static_kb": 7507,
+    "functions_types": 1533,
+    "static_initializers": 67
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 2,
+    "static_kb": 5,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 18,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 1103,
+      "classes": 3372,
+      "static_kb": 7507,
+      "functions_types": 1533,
+      "static_initializers": 67
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 2,
+      "static_kb": 5,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 454,
+     "world_load_ms": 396.7
+    }
+   ]
+  }
+ ]
+}

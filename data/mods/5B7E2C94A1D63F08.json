@@ -1,0 +1,51 @@
+{
+ "guid": "5B7E2C94A1D63F08",
+ "name": "AI Marker Crash Fix",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "status": "submitted",
+   "values": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 0,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 0,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 18,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 0,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 0,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": -36.5,
+     "world_load_ms": -24.4
+    }
+   ]
+  }
+ ]
+}

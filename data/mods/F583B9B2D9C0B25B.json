@@ -67,6 +67,63 @@
      "world_load_ms": 1368.4
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "needs": [
+    {
+     "guid": "65AD7CE59E8DB349",
+     "name": "ACE Trenches Dev",
+     "version": "1.5.43"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 134,
+    "classes": 215,
+    "static_kb": 298,
+    "functions_types": 63,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 5,
+    "classes": 8,
+    "static_kb": 25,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 18,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 134,
+      "classes": 215,
+      "static_kb": 298,
+      "functions_types": 63,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 5,
+      "classes": 8,
+      "static_kb": 25,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "compile_ms": 77.5,
+     "world_load_ms": -320.9
+    }
+   ]
   }
  ]
 }

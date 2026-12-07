@@ -17,7 +17,7 @@
      "version": "9.0.2"
     }
    ],
-   "status": "confirmed",
+   "status": "submitted",
    "values": {
     "script_files": 280,
     "classes": 766,
@@ -54,6 +54,8 @@
       "functions_types": 0,
       "static_initializers": 0
      },
+     "withdrawn": "Measured with Muninn 0.11.4, before own shares: for mods with needed mods the own share equals the value with needs. The mods are measured again with Muninn 0.11.11.",
+     "withdrawn_on": "2026-12-07",
      "compile_ms": 106,
      "world_load_ms": -631.4
     },

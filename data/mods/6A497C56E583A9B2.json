@@ -12,20 +12,13 @@
      "version": "0.0.10"
     }
    ],
-   "status": "submitted",
+   "status": "withdrawn",
    "values": {
     "script_files": 159,
     "classes": 435,
     "static_kb": 2680,
     "functions_types": 485,
     "static_initializers": 12
-   },
-   "own": {
-    "script_files": 12,
-    "classes": 42,
-    "static_kb": 151,
-    "functions_types": 26,
-    "static_initializers": 2
    },
    "submissions": [
     {
@@ -49,6 +42,8 @@
       "functions_types": 26,
       "static_initializers": 2
      },
+     "withdrawn": "Measured with Muninn 0.11.4, before own shares: for mods with needed mods the own share equals the value with needs. The mods are measured again with Muninn 0.11.11.",
+     "withdrawn_on": "2026-12-07",
      "compile_ms": 120.4,
      "world_load_ms": -912.5
     }

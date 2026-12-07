@@ -5,15 +5,8 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.1.11",
-   "status": "submitted",
+   "status": "withdrawn",
    "values": {
-    "script_files": 26,
-    "classes": 35,
-    "static_kb": 73,
-    "functions_types": 15,
-    "static_initializers": 7
-   },
-   "own": {
     "script_files": 26,
     "classes": 35,
     "static_kb": 73,
@@ -42,6 +35,8 @@
       "functions_types": 15,
       "static_initializers": 7
      },
+     "withdrawn": "Measured with Muninn 0.11.4, before own shares: for mods with needed mods the own share equals the value with needs. The mods are measured again with Muninn 0.11.11.",
+     "withdrawn_on": "2026-12-07",
      "compile_ms": 5.2,
      "world_load_ms": -425.4
     }

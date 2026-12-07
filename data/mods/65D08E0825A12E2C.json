@@ -1,0 +1,51 @@
+{
+ "guid": "65D08E0825A12E2C",
+ "name": "Realistic Combat Drones - RHS",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.10",
+   "status": "submitted",
+   "values": {
+    "script_files": 564,
+    "classes": 1255,
+    "static_kb": 3282,
+    "functions_types": 522,
+    "static_initializers": 49
+   },
+   "own": {
+    "script_files": 564,
+    "classes": 1255,
+    "static_kb": 3282,
+    "functions_types": 522,
+    "static_initializers": 49
+   },
+   "submissions": [
+    {
+     "issue": 14,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 564,
+      "classes": 1255,
+      "static_kb": 3282,
+      "functions_types": 522,
+      "static_initializers": 49
+     },
+     "own": {
+      "script_files": 564,
+      "classes": 1255,
+      "static_kb": 3282,
+      "functions_types": 522,
+      "static_initializers": 49
+     },
+     "compile_ms": 179.8,
+     "world_load_ms": 1219.7
+    }
+   ]
+  }
+ ]
+}

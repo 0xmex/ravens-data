@@ -1,0 +1,51 @@
+{
+ "guid": "6A2F10D504E00B0B",
+ "name": "SFD Bundeswehr NVG Visible",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.5",
+   "status": "submitted",
+   "values": {
+    "script_files": 638,
+    "classes": 1530,
+    "static_kb": 3976,
+    "functions_types": 626,
+    "static_initializers": 54
+   },
+   "own": {
+    "script_files": 638,
+    "classes": 1530,
+    "static_kb": 3976,
+    "functions_types": 626,
+    "static_initializers": 54
+   },
+   "submissions": [
+    {
+     "issue": 14,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 638,
+      "classes": 1530,
+      "static_kb": 3976,
+      "functions_types": 626,
+      "static_initializers": 54
+     },
+     "own": {
+      "script_files": 638,
+      "classes": 1530,
+      "static_kb": 3976,
+      "functions_types": 626,
+      "static_initializers": 54
+     },
+     "compile_ms": 218.9,
+     "world_load_ms": 1434.2
+    }
+   ]
+  }
+ ]
+}

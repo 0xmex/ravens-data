@@ -5,7 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.0.8",
-   "status": "confirmed",
+   "status": "submitted",
    "values": {
     "script_files": 3,
     "classes": 14,
@@ -66,6 +66,8 @@
       "functions_types": 1,
       "static_initializers": 0
      },
+     "withdrawn": "Measured with Muninn 0.11.10 or older: with -mods, a mod whose needed mods were not in the list was taken for one that needs nothing, so \"needs\" is empty and the own share equals the value with needs (fixed in 0.11.11). The mods are measured again.",
+     "withdrawn_on": "2026-12-07",
      "compile_ms": 6.7,
      "world_load_ms": -179.7
     }

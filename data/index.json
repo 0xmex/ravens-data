@@ -1682,7 +1682,7 @@
   "name": "AI Can See Drones",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 50,
@@ -1690,22 +1690,14 @@
    "static_kb": 252,
    "functions_types": 39,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 50,
-   "classes": 81,
-   "static_kb": 252,
-   "functions_types": 39,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6877455D094BA18C",
   "name": "AI Horny Mute",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 0,
@@ -1720,15 +1712,14 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "68B2E735099BA541",
   "name": "AI Using Stingers",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.38",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 278,
@@ -1736,15 +1727,7 @@
    "static_kb": 2180,
    "functions_types": 406,
    "static_initializers": 2
-  },
-  "own": {
-   "script_files": 278,
-   "classes": 726,
-   "static_kb": 2180,
-   "functions_types": 406,
-   "static_initializers": 2
-  },
-  "ci": true
+  }
  },
  {
   "guid": "684608DD7C7E0DFB",
@@ -2005,7 +1988,7 @@
   "name": "Bacon Loadout Editor",
   "game_version": "1.9.0.42",
   "mod_version": "1.9.0",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 27,
@@ -2020,8 +2003,7 @@
    "static_kb": 331,
    "functions_types": 61,
    "static_initializers": 11
-  },
-  "ci": true
+  }
  },
  {
   "guid": "687CD5AF7A229911",
@@ -2043,7 +2025,7 @@
   "name": "Better Ragdoll",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 1,
@@ -2058,8 +2040,7 @@
    "static_kb": 4,
    "functions_types": 1,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "66AC017A37713A62",
@@ -2371,7 +2352,7 @@
     "version": "0.3.0"
    }
   ],
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 120,
@@ -2379,15 +2360,7 @@
    "static_kb": 912,
    "functions_types": 141,
    "static_initializers": 5
-  },
-  "own": {
-   "script_files": 0,
-   "classes": 0,
-   "static_kb": 0,
-   "functions_types": 0,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "607890C143259412",
@@ -2522,7 +2495,7 @@
     "version": "0.3.0"
    }
   ],
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 120,
@@ -2530,15 +2503,7 @@
    "static_kb": 912,
    "functions_types": 141,
    "static_initializers": 5
-  },
-  "own": {
-   "script_files": 0,
-   "classes": 0,
-   "static_kb": 0,
-   "functions_types": 0,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6A6108B879DFA154",
@@ -2552,7 +2517,7 @@
     "version": "0.3.0"
    }
   ],
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 120,
@@ -2560,15 +2525,7 @@
    "static_kb": 912,
    "functions_types": 141,
    "static_initializers": 5
-  },
-  "own": {
-   "script_files": 0,
-   "classes": 0,
-   "static_kb": 0,
-   "functions_types": 0,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6A10B8BA883EA59E",
@@ -2649,7 +2606,7 @@
     "version": "1.0.14"
    }
   ],
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 55,
@@ -2664,15 +2621,14 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "66D6340C1D565C98",
   "name": "Chungus Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.14",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 55,
@@ -2687,15 +2643,14 @@
    "static_kb": 383,
    "functions_types": 80,
    "static_initializers": 7
-  },
-  "ci": true
+  }
  },
  {
   "guid": "7ED0C1A9B42F6385",
   "name": "Civilian Escort",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 2,
@@ -2703,15 +2658,7 @@
    "static_kb": 16,
    "functions_types": 3,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 2,
-   "classes": 5,
-   "static_kb": 16,
-   "functions_types": 3,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "632759EBF041FA2D",
@@ -2725,7 +2672,7 @@
     "version": "0.0.8"
    }
   ],
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 4,
@@ -2740,15 +2687,14 @@
    "static_kb": 75,
    "functions_types": 12,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "64C4C737F0774668",
   "name": "CM-SquadRadioSound-Addon",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.8",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 0,
@@ -2763,8 +2709,7 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5B0D1E4380971EBD",
@@ -2834,7 +2779,7 @@
   "name": "COE2 Building Presence",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 320,
@@ -2842,22 +2787,14 @@
    "static_kb": 830,
    "functions_types": 174,
    "static_initializers": 21
-  },
-  "own": {
-   "script_files": 320,
-   "classes": 516,
-   "static_kb": 830,
-   "functions_types": 174,
-   "static_initializers": 21
-  },
-  "ci": true
+  }
  },
  {
   "guid": "7CE2A91D48F603B5",
   "name": "COE2 Patrolling Vehicles",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 319,
@@ -2865,15 +2802,7 @@
    "static_kb": 847,
    "functions_types": 176,
    "static_initializers": 21
-  },
-  "own": {
-   "script_files": 319,
-   "classes": 515,
-   "static_kb": 847,
-   "functions_types": 176,
-   "static_initializers": 21
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6A0A9031594BEFB0",
@@ -2970,7 +2899,7 @@
     "version": "1.0.60"
    }
   ],
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 427,
@@ -2978,15 +2907,7 @@
    "static_kb": 2214,
    "functions_types": 435,
    "static_initializers": 31
-  },
-  "own": {
-   "script_files": 342,
-   "classes": 615,
-   "static_kb": 1144,
-   "functions_types": 245,
-   "static_initializers": 23
-  },
-  "ci": true
+  }
  },
  {
   "guid": "68FCF11534562F2E",
@@ -3061,7 +2982,7 @@
   "name": "Cookies 1.8 Realistic Ragdolls",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 4,
@@ -3069,15 +2990,7 @@
    "static_kb": 31,
    "functions_types": 5,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 4,
-   "classes": 6,
-   "static_kb": 31,
-   "functions_types": 5,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "60D23A92813D0C8E",
@@ -3177,7 +3090,7 @@
   "name": "Date Sync",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.2",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 1,
@@ -3185,15 +3098,7 @@
    "static_kb": 5,
    "functions_types": 2,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 1,
-   "classes": 2,
-   "static_kb": 5,
-   "functions_types": 2,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5EDAAE0D3CC60D6B",
@@ -3276,7 +3181,7 @@
   "name": "Deko Hacking",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.60",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 85,
@@ -3284,22 +3189,14 @@
    "static_kb": 1070,
    "functions_types": 190,
    "static_initializers": 8
-  },
-  "own": {
-   "script_files": 85,
-   "classes": 285,
-   "static_kb": 1070,
-   "functions_types": 190,
-   "static_initializers": 8
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5F2944B7474F043F",
   "name": "Disable Game Master Budgets",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 1,
@@ -3314,8 +3211,7 @@
    "static_kb": 4,
    "functions_types": 2,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5EF8AADD3B3C81F2",
@@ -3736,7 +3632,7 @@
   "name": "G300 Power Bundeswehr",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 263,
@@ -3744,15 +3640,7 @@
    "static_kb": 2035,
    "functions_types": 378,
    "static_initializers": 1
-  },
-  "own": {
-   "script_files": 263,
-   "classes": 693,
-   "static_kb": 2035,
-   "functions_types": 378,
-   "static_initializers": 1
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5964E0B3BB7410CE",
@@ -3805,7 +3693,7 @@
   "name": "GM Markers",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 3,
@@ -3813,15 +3701,7 @@
    "static_kb": 23,
    "functions_types": 8,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 3,
-   "classes": 6,
-   "static_kb": 23,
-   "functions_types": 8,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "666947D8218E3B3F",
@@ -4194,7 +4074,7 @@
   "name": "GRS_BEARDS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 3,
@@ -4209,8 +4089,7 @@
    "static_kb": 2,
    "functions_types": 1,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "686CC0D56EB1031E",
@@ -4551,7 +4430,7 @@
   "name": "Keep Gun When Uncon",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 1,
@@ -4559,15 +4438,7 @@
    "static_kb": 0,
    "functions_types": 1,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 1,
-   "classes": 1,
-   "static_kb": 0,
-   "functions_types": 1,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5ED61DC0AFE17E8E",
@@ -5020,7 +4891,7 @@
   "name": "ModularVoiceRange",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.19",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 10,
@@ -5035,8 +4906,7 @@
    "static_kb": 16,
    "functions_types": 3,
    "static_initializers": 1
-  },
-  "ci": true
+  }
  },
  {
   "guid": "66FAF6113997388F",
@@ -5094,7 +4964,7 @@
   "name": "Motorbike",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.24",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 1,
@@ -5109,8 +4979,7 @@
    "static_kb": 1,
    "functions_types": 0,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6A46D7D65A7A5C9A",
@@ -5938,7 +5807,7 @@
   "name": "RIS Laser Attachments",
   "game_version": "1.9.0.42",
   "mod_version": "1.8.0",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 15,
@@ -5953,8 +5822,7 @@
    "static_kb": 75,
    "functions_types": 15,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6A50B44B4570559A",
@@ -6149,7 +6017,7 @@
   "name": "Server Admin Tools",
   "game_version": "1.9.0.42",
   "mod_version": "1.7.1",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 31,
@@ -6157,15 +6025,7 @@
    "static_kb": 150,
    "functions_types": 28,
    "static_initializers": 3
-  },
-  "own": {
-   "script_files": 31,
-   "classes": 80,
-   "static_kb": 150,
-   "functions_types": 28,
-   "static_initializers": 3
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6A1201C8CBEE7A5D",
@@ -6241,7 +6101,7 @@
   "name": "SH-SimulatedMovement",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 12,
@@ -6256,8 +6116,7 @@
    "static_kb": 83,
    "functions_types": 15,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "59BA048FA618471A",
@@ -6360,7 +6219,7 @@
   "name": "Silence PVE - Kunar",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 47,
@@ -6368,22 +6227,14 @@
    "static_kb": 481,
    "functions_types": 104,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 47,
-   "classes": 107,
-   "static_kb": 481,
-   "functions_types": 104,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6AF950B4F482FAFE",
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 43,
@@ -6391,22 +6242,14 @@
    "static_kb": 464,
    "functions_types": 96,
    "static_initializers": 0
-  },
-  "own": {
-   "script_files": 43,
-   "classes": 94,
-   "static_kb": 464,
-   "functions_types": 96,
-   "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6AFB02DEE85D5A44",
   "name": "Silence PVE - Ruha",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
-  "status": "submitted",
+  "status": "withdrawn",
   "submissions": 1,
   "values": {
    "script_files": 49,
@@ -6414,15 +6257,7 @@
    "static_kb": 497,
    "functions_types": 113,
    "static_initializers": 1
-  },
-  "own": {
-   "script_files": 49,
-   "classes": 118,
-   "static_kb": 497,
-   "functions_types": 113,
-   "static_initializers": 1
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6864C085DBF0E9D5",
@@ -6547,7 +6382,7 @@
   "name": "Stun Grenade",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.0",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 5,
@@ -6562,8 +6397,7 @@
    "static_kb": 21,
    "functions_types": 4,
    "static_initializers": 3
-  },
-  "ci": true
+  }
  },
  {
   "guid": "5DC80CC55F805CAE",
@@ -6615,7 +6449,7 @@
   "name": "TacticalAnimationOverhaul TEST",
   "game_version": "1.9.0.42",
   "mod_version": "2.0.78",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 17,
@@ -6630,8 +6464,7 @@
    "static_kb": 87,
    "functions_types": 13,
    "static_initializers": 4
-  },
-  "ci": true
+  }
  },
  {
   "guid": "615EEBD9BDFEEE9B",
@@ -7241,7 +7074,7 @@
   "name": "Wirecutters 2",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.12",
-  "status": "confirmed",
+  "status": "submitted",
   "submissions": 2,
   "values": {
    "script_files": 2,
@@ -7256,8 +7089,7 @@
    "static_kb": 4,
    "functions_types": 1,
    "static_initializers": 0
-  },
-  "ci": true
+  }
  },
  {
   "guid": "6052A9DD45564825",

@@ -63,6 +63,7 @@
   #fresh.new { color: var(--free); }
   .st.withdrawn { color: var(--muted); text-decoration: line-through; }
   tr.withdrawn td { opacity: .55; }
+  .old { white-space: nowrap; font-size: 11px; padding: 0 5px; border: 1px solid var(--warn); border-radius: 4px; color: var(--warn); margin-left: 4px; }
   .ci { font-size: 11px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
   a { color: var(--bar); }
   footer { margin-top: 24px; }
@@ -133,7 +134,10 @@
       shown with "all mod versions"). <span class="ci">ci</span> measured by the
       <a href="https://github.com/0xmex/ravens-data/tree/main/.github/workflows">measuring workflow</a>; the maintainer
       reviews each run before it is filed, and it cannot confirm itself.
-      The measurement is exact, so a key (game version, mod version, versions of the mods it needs) has one right value.</p>
+      The measurement is exact, so a key (game version, mod version, versions of the mods it needs) has one right value;
+      only the order the server loads the mods in can move it a little (a few K, one unit), so Muninn 0.11.12 and later
+      load them in one fixed order. <span class="old">built for 1.6</span> the mod version was published for an older
+      game version (from the Workshop) and not updated since: it still loads, but it was not made for this game.</p>
     <p><b>Own and with needs:</b> <i>own</i> is what the mod adds to the mods it needs (the start with them against the
       start with only them); <i>with needs</i> is the mod with everything it needs against no mods, what it costs on
       its own server. In the bar the light part is what the needed mods take. To estimate a modset, add up the
@@ -212,6 +216,11 @@ function draw() {
     const name = el("td");
     const a = el("a", "", r.name); a.href = `https://reforger.armaplatform.com/workshop/${r.guid}`; a.rel = "noopener";
     name.append(a, el("span", "muted", ` ${r.mod_version}`));
+    if (olderGame(r.built_for, r.game_version)) {
+      const o = el("span", "old", `built for ${r.built_for.split(".").slice(0, 2).join(".")}`);
+      o.title = `this mod version was published for game ${r.built_for} and not updated since; measured on ${r.game_version}`;
+      name.append(o);
+    }
     if (r.needs && r.needs.length) name.append(el("div", "muted small", "with " + r.needs.map((d) => `${d.name} ${d.version}`).join(", ")));
     tr.append(name);
     const px = (v, k) => Math.min(120, Math.round(120 * Math.abs(v) / max[k]));
@@ -335,6 +344,12 @@ fetch("https://api.github.com/repos/0xmex/ravens/releases/latest").then((r) => r
 // 2 minutes while the tab is visible and when it becomes visible: new measurements show up without a reload,
 // filters and sorting stay. A new game version is selected only when the newest one was selected before.
 let indexText = "", lastCheck = 0;
+// olderGame: the mod version was published for an older major.minor game version than the one it was measured on
+const olderGame = (built, game) => {
+  if (!built || built === "unknown") return false;
+  const a = built.split(".").map(Number), b = game.split(".").map(Number);
+  return a[0] < b[0] || (a[0] === b[0] && a[1] < b[1]);
+};
 const keyOf = (e) => `${e.game_version}|${e.guid}|${e.version}|${(e.needs || []).map((n) => n.guid + "@" + n.version).join(",")}`;
 function setGames(d) {
   const games = [...new Set(d.map((e) => e.game_version))].sort(cmpVersion).reverse();

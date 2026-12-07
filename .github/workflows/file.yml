@@ -50,6 +50,11 @@ jobs:
             /tmp/muninn/muninn data add -data data -by "$AUTHOR" -issue "$ISSUE" -reply /tmp/reply.md /tmp/body.md
             status=$?
             if [ "$status" != 0 ]; then break; fi
+            # the game version each new mod version was published for, from the Workshop (Muninn 0.11.12 and
+            # later); a page that does not answer is filled in by the next filing
+            if /tmp/muninn/muninn data 2>&1 | grep -q built-for; then
+              /tmp/muninn/muninn data built-for -data data || true
+            fi
             git add data
             if git diff --cached --quiet; then break; fi
             git commit -q -m "data: measurement from #$ISSUE"

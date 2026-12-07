@@ -5,6 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.0.68",
+   "built_for": "1.9.0.37",
    "needs": [
     {
      "guid": "66D6340C1D565C98",

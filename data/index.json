@@ -19,6 +19,7 @@
   "name": "506IRRU - Enhanced Radio",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.38",
+  "built_for": "1.8.0.10",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -42,6 +43,7 @@
   "name": "6TP - Military Free Fall",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.16",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "69EEAA01F4A11001",
@@ -64,6 +66,7 @@
   "name": "6TP - Military Free Fall",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.16",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "5D0551624969C92E",
@@ -99,6 +102,7 @@
   "name": "A400M Atlas",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "69A8A34027DA65C5",
@@ -128,6 +132,7 @@
   "name": "ACE All in One",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "5DBD560C5148E1DA",
@@ -233,6 +238,7 @@
   "name": "ACE All in One Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6586079789278413",
@@ -373,6 +379,7 @@
   "name": "ACE Backblast",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -403,6 +410,7 @@
   "name": "ACE Backblast Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -433,6 +441,7 @@
   "name": "ACE Ballistics Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -463,6 +472,7 @@
   "name": "ACE Captives",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -493,6 +503,7 @@
   "name": "ACE Captives Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -523,6 +534,7 @@
   "name": "ACE Carrying",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -553,6 +565,7 @@
   "name": "ACE Carrying Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -583,6 +596,7 @@
   "name": "ACE Chopping",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -613,6 +627,7 @@
   "name": "ACE Chopping Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -643,6 +658,7 @@
   "name": "ACE Compass",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -673,6 +689,7 @@
   "name": "ACE Compass Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -703,6 +720,7 @@
   "name": "ACE Cook-Off Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -733,6 +751,7 @@
   "name": "ACE Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.4",
+  "built_for": "1.7.0.41",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -756,6 +775,7 @@
   "name": "ACE Core Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "confirmed",
   "submissions": 3,
   "values": {
@@ -779,6 +799,7 @@
   "name": "ACE Explosives",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -809,6 +830,7 @@
   "name": "ACE Explosives Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -839,6 +861,7 @@
   "name": "ACE Facepaint",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -869,6 +892,7 @@
   "name": "ACE Facepaint Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -899,6 +923,7 @@
   "name": "ACE Finger",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -929,6 +954,7 @@
   "name": "ACE Finger Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -959,6 +985,7 @@
   "name": "ACE Magazine Repack",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -982,6 +1009,7 @@
   "name": "ACE Magazine Repack Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1012,6 +1040,7 @@
   "name": "ACE Magazine Repack MANW",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.8",
+  "built_for": "1.6.0.87",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -1035,6 +1064,7 @@
   "name": "ACE Medical AI Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6586079789278413",
@@ -1070,6 +1100,7 @@
   "name": "ACE Medical Breathing Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6586079789278413",
@@ -1110,6 +1141,7 @@
   "name": "ACE Medical Circulation Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6586079789278413",
@@ -1145,6 +1177,7 @@
   "name": "ACE Medical Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -1175,6 +1208,7 @@
   "name": "ACE Medical Core Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1205,6 +1239,7 @@
   "name": "ACE Medical Hitzones",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4C12DAE90727B",
@@ -1240,6 +1275,7 @@
   "name": "ACE Medical Hitzones Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6586079789278413",
@@ -1275,6 +1311,7 @@
   "name": "ACE Overheating Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1305,6 +1342,7 @@
   "name": "ACE Overheating Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1320,6 +1358,7 @@
   "name": "ACE Radio",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1335,6 +1374,7 @@
   "name": "ACE Radio",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -1365,6 +1405,7 @@
   "name": "ACE Radio Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1380,6 +1421,7 @@
   "name": "ACE Radio Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1410,6 +1452,7 @@
   "name": "ACE RHS Compat Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.34",
+  "built_for": "1.7.0.54",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1425,6 +1468,7 @@
   "name": "ACE RHS Compat Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.34",
+  "built_for": "1.7.0.54",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -1470,6 +1514,7 @@
   "name": "ACE Scopes Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1485,6 +1530,7 @@
   "name": "ACE Scopes Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1515,6 +1561,7 @@
   "name": "ACE Tactical Ladder",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1530,6 +1577,7 @@
   "name": "ACE Tactical Ladder",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -1560,6 +1608,7 @@
   "name": "ACE Tactical Ladder Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1590,6 +1639,7 @@
   "name": "ACE Tactical Ladder Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1605,6 +1655,7 @@
   "name": "ACE Tactical Periscope",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1620,6 +1671,7 @@
   "name": "ACE Tactical Periscope",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -1650,6 +1702,7 @@
   "name": "ACE Tactical Periscope Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1665,6 +1718,7 @@
   "name": "ACE Tactical Periscope Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1695,6 +1749,7 @@
   "name": "ACE Trenches",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1710,6 +1765,7 @@
   "name": "ACE Trenches",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.3",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "60C4CE4888FF4621",
@@ -1740,6 +1796,7 @@
   "name": "ACE Trenches Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.43",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1770,6 +1827,7 @@
   "name": "ACE Trenches Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.43",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1785,6 +1843,7 @@
   "name": "ACE Weather Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1800,6 +1859,7 @@
   "name": "ACE Weather Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7D0D9941A380",
@@ -1830,6 +1890,7 @@
   "name": "ADSSway - Core",
   "game_version": "1.9.0.42",
   "mod_version": "0.3.42",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "6608FD6F58F3B90A",
@@ -1862,6 +1923,7 @@
   "name": "ADSSway - PIP DOF - TEST",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.9",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "6632F94B46173164",
@@ -1884,6 +1946,7 @@
   "name": "Advanced Zeroing System",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.22",
+  "built_for": "1.7.0.41",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1899,6 +1962,7 @@
   "name": "AI Can See Drones",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1914,6 +1978,7 @@
   "name": "AI Horny Mute",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -1929,6 +1994,7 @@
   "name": "AI Marker Crash Fix",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -1952,6 +2018,7 @@
   "name": "AI Using Stingers",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.38",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1967,6 +2034,7 @@
   "name": "Aiming Deadzone",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.21",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -1982,6 +2050,7 @@
   "name": "Air Assets and Operations",
   "game_version": "1.9.0.42",
   "mod_version": "0.5.8",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -2004,6 +2073,7 @@
   "name": "AKI_Core",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.2",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "629B2BA37EFFD577",
@@ -2034,6 +2104,7 @@
   "name": "AKI_Core",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.2",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2049,6 +2120,7 @@
   "name": "Anizay",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.13",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -2072,6 +2144,7 @@
   "name": "Arabic Voices",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2087,6 +2160,7 @@
   "name": "ArlandBundeswehrTrainingGround",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
+  "built_for": "1.8.0.10",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -2147,6 +2221,7 @@
   "name": "ArmaTerrainCore",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.10",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -2170,6 +2245,7 @@
   "name": "arsenal",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.43",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2185,6 +2261,7 @@
   "name": "Atmospheric Weather Mod",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.39",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2200,6 +2277,7 @@
   "name": "Attachment Framework",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.43",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "687CD82F6E41D627",
@@ -2230,6 +2308,7 @@
   "name": "Attachment Framework-Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.20",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -2253,6 +2332,7 @@
   "name": "Bacon Loadout Editor",
   "game_version": "1.9.0.42",
   "mod_version": "1.9.0",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -2268,6 +2348,7 @@
   "name": "better bullet crack sound",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.50",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2283,6 +2364,7 @@
   "name": "Better Ragdoll",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.10",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -2305,6 +2387,7 @@
   "name": "BetterSounds Voice overhaul",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.6.0.54",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -2320,6 +2403,7 @@
   "name": "BetterTracers -ABANDONED-",
   "game_version": "1.9.0.42",
   "mod_version": "3.0.4",
+  "built_for": "1.6.0.68",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -2335,6 +2419,7 @@
   "name": "BFS - Custom Player Names",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.5",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -2358,6 +2443,7 @@
   "name": "BFS - Custom Player Names CSI",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.4",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "5B0D1E4380971EBD",
@@ -2393,6 +2479,7 @@
   "name": "BFS - F.R.I.E.S Reforged",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.7",
+  "built_for": "1.8.0.10",
   "needs": [
    {
     "guid": "69156B5B321244C9",
@@ -2423,6 +2510,7 @@
   "name": "BGONE",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.25",
+  "built_for": "1.2.0.124",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2438,6 +2526,7 @@
   "name": "Bifrost View Distance",
   "game_version": "1.9.0.42",
   "mod_version": "1.9.1",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -2460,6 +2549,7 @@
   "name": "Bon Action Animations",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.4",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -2483,6 +2573,7 @@
   "name": "Breachable Doors",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.11",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2498,6 +2589,7 @@
   "name": "Brutal Voices",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.4.0.45",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2513,6 +2605,7 @@
   "name": "Bundeswehr",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.1",
+  "built_for": "1.3.0.130",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -2568,6 +2661,7 @@
   "name": "Bundeswehr Dingo to US ARMY",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -2590,6 +2684,7 @@
   "name": "Bundeswehr Equipment - Stable",
   "game_version": "1.9.0.42",
   "mod_version": "3.0.0",
+  "built_for": "1.4.0.53",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -2635,6 +2730,7 @@
   "name": "Bundeswehr Gebirgsjaeger",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -2665,6 +2761,7 @@
   "name": "Bundeswehr GTK Boxer",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.1.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2680,6 +2777,7 @@
   "name": "Bundeswehr GTK Boxer",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.1.0.42",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -2725,6 +2823,7 @@
   "name": "Bundeswehr Mod",
   "game_version": "1.9.0.42",
   "mod_version": "0.3.0",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 4,
   "values": {
@@ -2748,6 +2847,7 @@
   "name": "Bundeswehr PvE Conflict",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.7.0.54",
   "needs": [
    {
     "guid": "60B524F7A5AE96A8",
@@ -2803,6 +2903,7 @@
   "name": "Bundeswehr_Northcom_Voices",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -2825,6 +2926,7 @@
   "name": "BW Mod GRS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -2847,6 +2949,7 @@
   "name": "BWMod to US Arsenal",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.3",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2862,6 +2965,7 @@
   "name": "BWMod to US Arsenal",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.3",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -2892,6 +2996,7 @@
   "name": "Catch a Ride",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
+  "built_for": "1.4.0.55",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2907,6 +3012,7 @@
   "name": "Chimeras More Map Markers",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2922,6 +3028,7 @@
   "name": "Chungus Bolt Guns",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.68",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "66D6340C1D565C98",
@@ -2944,6 +3051,7 @@
   "name": "Chungus Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.14",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -2959,6 +3067,7 @@
   "name": "Civilian Escort",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -2974,6 +3083,7 @@
   "name": "CM-SquadRadioSound",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.11",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "64C4C737F0774668",
@@ -2996,6 +3106,7 @@
   "name": "CM-SquadRadioSound-Addon",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.8",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -3011,6 +3122,7 @@
   "name": "COALITION Squad Interface",
   "game_version": "1.9.0.42",
   "mod_version": "1.9.12",
+  "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -3034,6 +3146,7 @@
   "name": "COE2",
   "game_version": "1.9.0.42",
   "mod_version": "2.3.6",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "5ED61DC0AFE17E8E",
@@ -3074,6 +3187,7 @@
   "name": "COE2 Building Presence",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3089,6 +3203,7 @@
   "name": "COE2 Patrolling Vehicles",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3104,6 +3219,7 @@
   "name": "COE2 Persistent Ops PvE",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.26",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3119,6 +3235,7 @@
   "name": "COE2 Takistan",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.7.0.49",
   "needs": [
    {
     "guid": "5ED61DC0AFE17E8E",
@@ -3179,6 +3296,7 @@
   "name": "COE2 x Deko Hacking",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.21",
+  "built_for": "1.9.0.42",
   "needs": [
    {
     "guid": "6A89697B0864AC36",
@@ -3201,6 +3319,7 @@
   "name": "Competent AI driving",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3216,6 +3335,7 @@
   "name": "ConflictPVERemixedVanilla2.0",
   "game_version": "1.9.0.42",
   "mod_version": "2.6.25",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -3239,6 +3359,7 @@
   "name": "Congos Tactical Graphics",
   "game_version": "1.9.0.42",
   "mod_version": "3.1.0",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -3262,6 +3383,7 @@
   "name": "Cookies 1.8 Realistic Ragdolls",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3277,6 +3399,7 @@
   "name": "Country Flag Patches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.22",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -3317,6 +3440,7 @@
   "name": "CPO Frontline PvE",
   "game_version": "1.9.0.42",
   "mod_version": "2.7.0",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6A0A9031594BEFB0",
@@ -3339,6 +3463,7 @@
   "name": "CPO Frontline PvE",
   "game_version": "1.9.0.42",
   "mod_version": "2.7.0",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "5ED61DC0AFE17E8E",
@@ -3389,6 +3514,7 @@
   "name": "CRX - Sharper AI",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "5F268647F8A1A1F4",
@@ -3419,6 +3545,7 @@
   "name": "CRX Enfusion A.I.",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.78",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -3442,6 +3569,7 @@
   "name": "Date Sync",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.2",
+  "built_for": "1.7.0.41",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3457,6 +3585,7 @@
   "name": "DCO_AI Reforger",
   "game_version": "1.9.0.42",
   "mod_version": "0.4.149",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -3472,6 +3601,7 @@
   "name": "DCO_AI_Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3487,6 +3617,7 @@
   "name": "Death sound effect",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.7.0.54",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -3510,6 +3641,7 @@
   "name": "Defused",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3525,6 +3657,7 @@
   "name": "Deko Hacking",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.60",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3540,6 +3673,7 @@
   "name": "Disable Game Master Budgets",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
+  "built_for": "1.3.0.130",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -3555,6 +3689,7 @@
   "name": "Disable VON unconscious",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.0.0.59",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3570,6 +3705,7 @@
   "name": "DWP_Weather",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -3593,6 +3729,7 @@
   "name": "Edelweiss Patches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3608,6 +3745,7 @@
   "name": "EE_Suppression",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
+  "built_for": "1.6.0.68",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3623,6 +3761,7 @@
   "name": "Environmental Ambience Mod",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.14",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -3646,6 +3785,7 @@
   "name": "EoH Takistan - Poppy Field",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3661,6 +3801,7 @@
   "name": "EoH Takistan - Poppy Field",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "690F115FDD3D2A3A",
@@ -3691,6 +3832,7 @@
   "name": "FarmaFields",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.6.0.119",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -3714,6 +3856,7 @@
   "name": "FF - FIA and AFRF Vehicles",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "5D6EA74A94173EDF",
@@ -3759,6 +3902,7 @@
   "name": "FF - Instinct AI Compat",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "5D6EA74A94173EDF",
@@ -3804,6 +3948,7 @@
   "name": "FORTEX - RTG TEST Delete",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.22",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "645F08FA9E7CDEDE",
@@ -3854,6 +3999,7 @@
   "name": "FORTEX Framework",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.48",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "645F08FA9E7CDEDE",
@@ -3894,6 +4040,7 @@
   "name": "FORTEX RTG Asset pack",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -3917,6 +4064,7 @@
   "name": "FRS_Core",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.169",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -3932,6 +4080,7 @@
   "name": "FschJgZg_Keiler_ZU23_RHS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -3977,6 +4126,7 @@
   "name": "G-Series G300",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.13",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "629B2BA37EFFD577",
@@ -4007,6 +4157,7 @@
   "name": "G29",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.7",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -4030,6 +4181,7 @@
   "name": "G300 Power Bundeswehr",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4045,6 +4197,7 @@
   "name": "Game Master Enhanced",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.9",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4060,6 +4213,7 @@
   "name": "Game Master FX",
   "game_version": "1.9.0.42",
   "mod_version": "1.9.0",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -4083,6 +4237,7 @@
   "name": "GM Markers",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
+  "built_for": "1.7.0.49",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4098,6 +4253,7 @@
   "name": "GM Trenches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.4.0.55",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4113,6 +4269,7 @@
   "name": "Grey Mans Chute Framework",
   "game_version": "1.9.0.42",
   "mod_version": "0.2.8",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -4136,6 +4293,7 @@
   "name": "GRS - Apparel",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.68",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "657B064AE0E231DF",
@@ -4163,6 +4321,7 @@
   "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.59",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "6515672F96701110",
@@ -4190,6 +4349,7 @@
   "name": "GRS - Bundle",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "6515672F96701110",
@@ -4242,6 +4402,7 @@
   "name": "GRS - Dev Framework",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.56",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -4265,6 +4426,7 @@
   "name": "GRS - Essentials",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.70",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "65DACC64CE785B6C",
@@ -4295,6 +4457,7 @@
   "name": "GRS - Modular Vests \u0026 Rigs",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.45",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "6515672F96701110",
@@ -4335,6 +4498,7 @@
   "name": "GRS - Patches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.27",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "65DACC64CE785B6C",
@@ -4365,6 +4529,7 @@
   "name": "GRS - Watches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4380,6 +4545,7 @@
   "name": "GRS Armor Plates",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6515672F96701110",
@@ -4422,6 +4588,7 @@
   "name": "GRS_BEARDS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -4437,6 +4604,7 @@
   "name": "GTG Groups and Radios",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.6",
+  "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -4460,6 +4628,7 @@
   "name": "HLS Bundeswehr Anizay PvE",
   "game_version": "1.9.0.42",
   "mod_version": "0.5.0",
+  "built_for": "1.9.0.42",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -4537,6 +4706,7 @@
   "name": "HLS Bundeswehr Anizay PvE",
   "game_version": "1.9.0.42",
   "mod_version": "0.5.0",
+  "built_for": "1.9.0.42",
   "needs": [
    {
     "guid": "59673B087BFF710C",
@@ -4627,6 +4797,7 @@
   "name": "HLS Feldjaeger",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
   "needs": [
    {
     "guid": "629B2BA37EFFD577",
@@ -4662,6 +4833,7 @@
   "name": "HX77",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4677,6 +4849,7 @@
   "name": "Identity \u0026 Character Selector",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
+  "built_for": "1.3.0.157",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4692,6 +4865,7 @@
   "name": "Immersive Third Person",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.11",
+  "built_for": "1.2.1.202",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -4715,6 +4889,7 @@
   "name": "INK Map Markers For GM Only",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.19",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4730,6 +4905,7 @@
   "name": "Integrity Script System",
   "game_version": "1.9.0.42",
   "mod_version": "0.4.2",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4745,6 +4921,7 @@
   "name": "Intruder",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.13",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -4768,6 +4945,7 @@
   "name": "Intruder - Bundeswehr Mod",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "0981C800A41541D4",
@@ -4803,6 +4981,7 @@
   "name": "Julimond_Getraenke",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.3",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4818,6 +4997,7 @@
   "name": "Keep Gun When Uncon",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.1.0.34",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4833,6 +5013,7 @@
   "name": "Kex Scenario Core",
   "game_version": "1.9.0.42",
   "mod_version": "0.4.45",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "65AD7C249E4ECDFB",
@@ -4868,6 +5049,7 @@
   "name": "Kova x ATAK",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.10",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -4883,6 +5065,7 @@
   "name": "Kova x ATAK 3D Map",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.5",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6A49417788E13618",
@@ -4910,6 +5093,7 @@
   "name": "Kova x ATAK Plugin Core",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.3",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "6A49417788E13618",
@@ -4932,6 +5116,7 @@
   "name": "LinearConflictPVE",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.10",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "61B514B96692C049",
@@ -4962,6 +5147,7 @@
   "name": "Lunacy Audio",
   "game_version": "1.9.0.42",
   "mod_version": "2.2.0",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -4985,6 +5171,7 @@
   "name": "Lunacy Overdrive",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "64DE57C0A1601D14",
@@ -5015,6 +5202,7 @@
   "name": "M777 Howitzer Artillery",
   "game_version": "1.9.0.42",
   "mod_version": "2.2.5",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5038,6 +5226,7 @@
   "name": "M777 Lunacy Compatibility",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "686AC479236F235D",
@@ -5068,6 +5257,7 @@
   "name": "Map Drawing",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.1",
+  "built_for": "1.7.0.54",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5091,6 +5281,7 @@
   "name": "MFD Framework",
   "game_version": "1.9.0.42",
   "mod_version": "0.5.10",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5114,6 +5305,7 @@
   "name": "MG3 with RIS rail",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
+  "built_for": "1.7.0.54",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5129,6 +5321,7 @@
   "name": "Middle East Insurgents",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.5",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5152,6 +5345,7 @@
   "name": "Middle Eastern Irregulars",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5167,6 +5361,7 @@
   "name": "Milan ATGM Launcher Bundeswehr",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5182,6 +5377,7 @@
   "name": "Milsim Creator Framework-Core",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.62",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5205,6 +5401,7 @@
   "name": "Milsim Creator Framework-Intel",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.52",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "6A50E40BA3B94A4F",
@@ -5235,6 +5432,7 @@
   "name": "ModularVoiceRange",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.19",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -5250,6 +5448,7 @@
   "name": "More Brutal Voices",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
+  "built_for": "1.6.0.95",
   "needs": [
    {
     "guid": "6174A376E06661BF",
@@ -5272,6 +5471,7 @@
   "name": "MoreCampaignBuildingAssets",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.0.0.47",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5287,6 +5487,7 @@
   "name": "Motorbike",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.24",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -5302,6 +5503,7 @@
   "name": "Nested Attachments - Content",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "6A3CCEC67529CE12",
@@ -5324,6 +5526,7 @@
   "name": "Nested Attachments - Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5339,6 +5542,7 @@
   "name": "No More GM Voting",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.3.0.157",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5354,6 +5558,7 @@
   "name": "No Speaking when unconscious",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.1",
+  "built_for": "1.4.0.48",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5369,6 +5574,7 @@
   "name": "No Weapon HUD",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5384,6 +5590,7 @@
   "name": "NV-System",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.40",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "645F08FA9E7CDEDE",
@@ -5419,6 +5626,7 @@
   "name": "Outside Terrain Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.0",
+  "built_for": "1.2.1.202",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -5442,6 +5650,7 @@
   "name": "Pezinho",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.7.0.49",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5465,6 +5674,7 @@
   "name": "Physics Rope",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.7",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5488,6 +5698,7 @@
   "name": "Prontos Parachutes",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.2",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5503,6 +5714,7 @@
   "name": "Propeller Flight Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.19",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -5525,6 +5737,7 @@
   "name": "PVE_Takistan",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.7.0.54",
   "needs": [
    {
     "guid": "60B524F7A5AE96A8",
@@ -5575,6 +5788,7 @@
   "name": "Rayzi Utils",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
+  "built_for": "1.6.0.119",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5590,6 +5804,7 @@
   "name": "Rayzis Optics",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.85",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "6632F94B46173164",
@@ -5627,6 +5842,7 @@
   "name": "RBR Lunacy Audio Adjustments",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.6.0.95",
   "needs": [
    {
     "guid": "64DE57C0A1601D14",
@@ -5662,6 +5878,7 @@
   "name": "Realism Overhaul - AI",
   "game_version": "1.9.0.42",
   "mod_version": "1.6.2",
+  "built_for": "1.6.0.68",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5685,6 +5902,7 @@
   "name": "Realistic Combat Drones",
   "game_version": "1.9.0.42",
   "mod_version": "2.3.9",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -5708,6 +5926,7 @@
   "name": "Realistic Combat Drones - RHS",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.10",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5723,6 +5942,7 @@
   "name": "Realistic Rotor Wash",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5746,6 +5966,7 @@
   "name": "REAPER_AiHelicopters - WCS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.11",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5761,6 +5982,7 @@
   "name": "REAPER_NH-90 HQ",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -5776,6 +5998,7 @@
   "name": "ReFX - Effects Enhancement",
   "game_version": "1.9.0.42",
   "mod_version": "3.1.0",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -5799,6 +6022,7 @@
   "name": "RHS - Content Pack 01",
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 4,
   "values": {
@@ -5822,6 +6046,7 @@
   "name": "RHS - Content Pack 01 Dev",
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5312",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -5845,6 +6070,7 @@
   "name": "RHS - Content Pack 02",
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 4,
   "values": {
@@ -5868,6 +6094,7 @@
   "name": "RHS - Content Pack 02 Dev",
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5312",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -5891,6 +6118,7 @@
   "name": "RHS - Status Quo",
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -5926,6 +6154,7 @@
   "name": "RHS - Status Quo Dev",
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5312",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "ACCE55EDFACE4201",
@@ -5961,6 +6190,7 @@
   "name": "RHS TerraCore2",
   "game_version": "1.9.0.42",
   "mod_version": "0.1.35",
+  "built_for": "1.4.0.29",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -5984,6 +6214,7 @@
   "name": "RHS X GRS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -6044,6 +6275,7 @@
   "name": "RIS Laser Attachments",
   "game_version": "1.9.0.42",
   "mod_version": "1.8.0",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -6059,6 +6291,7 @@
   "name": "Russian Armed Forces - Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "606B100247F5C709",
@@ -6111,6 +6344,7 @@
   "name": "Russian_flag",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6126,6 +6360,7 @@
   "name": "RUVicExpansion",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6141,6 +6376,7 @@
   "name": "S\u0026D Drone Systems",
   "game_version": "1.9.0.42",
   "mod_version": "0.5.2",
+  "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -6163,6 +6399,7 @@
   "name": "SBBG - Wrecks",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.4",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -6186,6 +6423,7 @@
   "name": "Schulterklappen Bundeswehr",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.10",
+  "built_for": "1.7.0.41",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -6226,6 +6464,7 @@
   "name": "Server Admin Tools",
   "game_version": "1.9.0.42",
   "mod_version": "1.7.1",
+  "built_for": "1.7.0.54",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6241,6 +6480,7 @@
   "name": "ServerPerformanceByCryneX",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.20",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -6264,6 +6504,7 @@
   "name": "SFD Bundeswehr NVG Visible",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.5",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6279,6 +6520,7 @@
   "name": "SFD NATO_BUNDESWEHR",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.12",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -6294,6 +6536,7 @@
   "name": "SH-SimulatedMovement",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -6309,6 +6552,7 @@
   "name": "Shrapnel 2.1",
   "game_version": "1.9.0.42",
   "mod_version": "2.1.6",
+  "built_for": "1.9.0.37",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6324,6 +6568,7 @@
   "name": "SHS Modular Framework",
   "game_version": "1.9.0.42",
   "mod_version": "1.2.15",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6339,6 +6584,7 @@
   "name": "SHS- IVAS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.161",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "688719AD953F7AD6",
@@ -6361,6 +6607,7 @@
   "name": "Silence - PVE Remix Mod",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.73",
+  "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -6376,6 +6623,7 @@
   "name": "Silence PVE - Civilians",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6391,6 +6639,7 @@
   "name": "Silence PVE - Kunar",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6406,6 +6655,7 @@
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6421,6 +6671,7 @@
   "name": "Silence PVE - Ruha",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6436,6 +6687,7 @@
   "name": "SimMovement - Headbob",
   "game_version": "1.9.0.42",
   "mod_version": "2.0.17",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6451,6 +6703,7 @@
   "name": "SM-Hs Modular Helmets Pack",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.29",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "657B064AE0E231DF",
@@ -6488,6 +6741,7 @@
   "name": "Smokeable Smokes",
   "game_version": "1.9.0.42",
   "mod_version": "3.2.4",
+  "built_for": "1.9.0.42",
   "needs": [
    {
     "guid": "5D0551624969C92E",
@@ -6517,6 +6771,7 @@
   "name": "Static Line Parachutes",
   "game_version": "1.9.0.42",
   "mod_version": "1.4.0",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -6540,6 +6795,7 @@
   "name": "Stun Grenade",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.0",
+  "built_for": "1.3.0.130",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -6555,6 +6811,7 @@
   "name": "Suspicious Item Props",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.4",
+  "built_for": "1.0.0.70",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6570,6 +6827,7 @@
   "name": "T.A.O DEV",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.64",
+  "built_for": "1.8.0.10",
   "status": "submitted",
   "submissions": 3,
   "values": {
@@ -6593,6 +6851,7 @@
   "name": "TacticalAnimationOverhaul TEST",
   "game_version": "1.9.0.42",
   "mod_version": "2.0.78",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -6608,6 +6867,7 @@
   "name": "Takistan",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.6",
+  "built_for": "1.7.0.49",
   "needs": [
    {
     "guid": "60B524F7A5AE96A8",
@@ -6643,6 +6903,7 @@
   "name": "Takistan Plus",
   "game_version": "1.9.0.42",
   "mod_version": "1.2.14",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "60B524F7A5AE96A8",
@@ -6693,6 +6954,7 @@
   "name": "Takistan Plus Navmesh \u0026 GM",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "60B524F7A5AE96A8",
@@ -6748,6 +7010,7 @@
   "name": "Takistan PvE Bundeswehr",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.2",
+  "built_for": "1.6.0.119",
   "needs": [
    {
     "guid": "6266DCA9193C705E",
@@ -6778,6 +7041,7 @@
   "name": "TALOS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.90",
+  "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -6801,6 +7065,7 @@
   "name": "TC Bundeswehr Mod-Experimental",
   "game_version": "1.9.0.42",
   "mod_version": "3.0.0",
+  "built_for": "1.4.0.53",
   "needs": [
    {
     "guid": "1337C0DE5DABBEEF",
@@ -6846,6 +7111,7 @@
   "name": "TraceVehCore",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.67",
+  "built_for": "1.7.0.54",
   "needs": [
    {
     "guid": "629B2BA37EFFD577",
@@ -6876,6 +7142,7 @@
   "name": "Triad ACE Trenches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.4",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -6891,6 +7158,7 @@
   "name": "Triad ACE Trenches",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.4",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "65AD7CE59E8DB349",
@@ -6926,6 +7194,7 @@
   "name": "UH-60",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.65",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "64EE818E08AFCF94",
@@ -6956,6 +7225,7 @@
   "name": "Used Civilian Vehicles",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
+  "built_for": "1.8.0.10",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6971,6 +7241,7 @@
   "name": "VCRPTaserD10",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.14",
+  "built_for": "1.8.0.13",
   "status": "withdrawn",
   "submissions": 1,
   "values": {
@@ -6986,6 +7257,7 @@
   "name": "Vehicle Only Third Person",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.3",
+  "built_for": "1.6.0.119",
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -7009,6 +7281,7 @@
   "name": "Vinny - Sounds",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.2",
+  "built_for": "1.3.0.157",
   "needs": [
    {
     "guid": "5994AD5A9F33BE57",
@@ -7039,6 +7312,7 @@
   "name": "WCS_Armaments",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
+  "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 5,
   "values": {
@@ -7062,6 +7336,7 @@
   "name": "WCS_BMP-1",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.2",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "5E389BB9F58B79A6",
@@ -7097,6 +7372,7 @@
   "name": "WCS_Earplugs",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.3",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -7120,6 +7396,7 @@
   "name": "WCS_LoadoutEditor",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.3",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -7143,6 +7420,7 @@
   "name": "WCS_Mi-24V",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.0",
+  "built_for": "1.9.0.42",
   "needs": [
    {
     "guid": "629B2BA37EFFD577",
@@ -7178,6 +7456,7 @@
   "name": "WCS_SpaceCore",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.0",
+  "built_for": "1.9.0.37",
   "needs": [
    {
     "guid": "629B2BA37EFFD577",
@@ -7208,6 +7487,7 @@
   "name": "WCS_Weapon_Scripts",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.0",
+  "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -7231,6 +7511,7 @@
   "name": "Whiskey Middle East Ambience",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.2",
+  "built_for": "1.8.0.13",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -7254,6 +7535,7 @@
   "name": "Wirecutters 2",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.12",
+  "built_for": "1.6.0.76",
   "status": "withdrawn",
   "submissions": 2,
   "values": {
@@ -7269,6 +7551,7 @@
   "name": "You can sit",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
+  "built_for": "1.2.0.124",
   "status": "submitted",
   "submissions": 2,
   "values": {
@@ -7292,6 +7575,7 @@
   "name": "Zagoria 89 T80U",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.22",
+  "built_for": "1.8.0.13",
   "needs": [
    {
     "guid": "696AFA6207142000",
@@ -7322,6 +7606,7 @@
   "name": "Zeliks Character",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.21",
+  "built_for": "1.7.0.54",
   "status": "confirmed",
   "submissions": 3,
   "values": {
@@ -7345,6 +7630,7 @@
   "name": "ZU-23",
   "game_version": "1.9.0.42",
   "mod_version": "1.7.1",
+  "built_for": "1.7.0.54",
   "status": "submitted",
   "submissions": 3,
   "values": {

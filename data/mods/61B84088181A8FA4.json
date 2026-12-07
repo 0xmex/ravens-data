@@ -5,6 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.0.24",
+   "built_for": "1.9.0.37",
    "status": "withdrawn",
    "values": {
     "script_files": 1,

@@ -5,6 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.4.4",
+   "built_for": "1.7.0.41",
    "status": "submitted",
    "values": {
     "script_files": 61,

@@ -5,6 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "0.17.5312",
+   "built_for": "1.9.0.37",
    "needs": [
     {
      "guid": "ACCE55EDFACE4201",

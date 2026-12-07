@@ -5,6 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "0.0.3",
+   "built_for": "1.8.0.13",
    "status": "withdrawn",
    "values": {
     "script_files": 120,
@@ -45,6 +46,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "0.0.3",
+   "built_for": "1.8.0.13",
    "needs": [
     {
      "guid": "59673B087BFF710C",

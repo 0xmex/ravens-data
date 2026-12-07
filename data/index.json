@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 6,
+  "submissions": 7,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -1691,6 +1691,29 @@
   "ci": true
  },
  {
+  "guid": "616549F4A150E0DD",
+  "name": "Bundeswehr GTK Boxer",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "ci": true
+ },
+ {
   "guid": "59673B087BFF710C",
   "name": "Bundeswehr Mod",
   "game_version": "1.9.0.42",
@@ -3097,6 +3120,29 @@
   "ci": true
  },
  {
+  "guid": "686CC0D56EB1031E",
+  "name": "GTG Groups and Radios",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.6",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 13,
+   "static_kb": 33,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 13,
+   "static_kb": 33,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6B0708ABB92631FE",
   "name": "HLS Feldjaeger",
   "game_version": "1.9.0.42",
@@ -3257,6 +3303,29 @@
    "functions_types": 4,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "64C8D58C09911353",
+  "name": "Immersive Third Person",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.11",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "69231459DC470DF9",
@@ -3524,6 +3593,59 @@
    "functions_types": 0,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "686AC479236F235D",
+  "name": "M777 Howitzer Artillery",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.2.5",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 110,
+   "classes": 232,
+   "static_kb": 867,
+   "functions_types": 121,
+   "static_initializers": 14
+  },
+  "own": {
+   "script_files": 110,
+   "classes": 232,
+   "static_kb": 867,
+   "functions_types": 121,
+   "static_initializers": 14
+  },
+  "ci": true
+ },
+ {
+  "guid": "6896852984E00689",
+  "name": "M777 Lunacy Compatibility",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "needs": [
+   {
+    "guid": "686AC479236F235D",
+    "name": "M777 Howitzer Artillery",
+    "version": "2.2.5"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 110,
+   "classes": 232,
+   "static_kb": 867,
+   "functions_types": 121,
+   "static_initializers": 14
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "656AC01634459D8D",

@@ -1,0 +1,51 @@
+{
+ "guid": "616549F4A150E0DD",
+ "name": "Bundeswehr GTK Boxer",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "status": "submitted",
+   "values": {
+    "script_files": 517,
+    "classes": 1181,
+    "static_kb": 3059,
+    "functions_types": 489,
+    "static_initializers": 49
+   },
+   "own": {
+    "script_files": 517,
+    "classes": 1181,
+    "static_kb": 3059,
+    "functions_types": 489,
+    "static_initializers": 49
+   },
+   "submissions": [
+    {
+     "issue": 12,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 517,
+      "classes": 1181,
+      "static_kb": 3059,
+      "functions_types": 489,
+      "static_initializers": 49
+     },
+     "own": {
+      "script_files": 517,
+      "classes": 1181,
+      "static_kb": 3059,
+      "functions_types": 489,
+      "static_initializers": 49
+     },
+     "compile_ms": 180.1,
+     "world_load_ms": 218.7
+    }
+   ]
+  }
+ ]
+}

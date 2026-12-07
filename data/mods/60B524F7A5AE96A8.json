@@ -1,0 +1,51 @@
+{
+ "guid": "60B524F7A5AE96A8",
+ "name": "ArmaTerrainCore",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.1.10",
+   "status": "submitted",
+   "values": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 11,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 84.1,
+     "world_load_ms": -579.3
+    }
+   ]
+  }
+ ]
+}

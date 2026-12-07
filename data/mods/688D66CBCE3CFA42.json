@@ -1,0 +1,58 @@
+{
+ "guid": "688D66CBCE3CFA42",
+ "name": "UH-60",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.65",
+   "needs": [
+    {
+     "guid": "64EE818E08AFCF94",
+     "name": "MFD Framework",
+     "version": "0.5.10"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 38,
+    "classes": 161,
+    "static_kb": 804,
+    "functions_types": 120,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 5,
+    "classes": 26,
+    "static_kb": 76,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 11,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 38,
+      "classes": 161,
+      "static_kb": 804,
+      "functions_types": 120,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 5,
+      "classes": 26,
+      "static_kb": 76,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "compile_ms": 147,
+     "world_load_ms": 1331.4
+    }
+   ]
+  }
+ ]
+}

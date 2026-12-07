@@ -1,0 +1,51 @@
+{
+ "guid": "0981C800A41541D4",
+ "name": "Intruder",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.13",
+   "status": "submitted",
+   "values": {
+    "script_files": 140,
+    "classes": 423,
+    "static_kb": 1848,
+    "functions_types": 361,
+    "static_initializers": 152
+   },
+   "own": {
+    "script_files": 140,
+    "classes": 423,
+    "static_kb": 1848,
+    "functions_types": 361,
+    "static_initializers": 152
+   },
+   "submissions": [
+    {
+     "issue": 11,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 140,
+      "classes": 423,
+      "static_kb": 1848,
+      "functions_types": 361,
+      "static_initializers": 152
+     },
+     "own": {
+      "script_files": 140,
+      "classes": 423,
+      "static_kb": 1848,
+      "functions_types": 361,
+      "static_initializers": 152
+     },
+     "compile_ms": 86.9,
+     "world_load_ms": 1324.7
+    }
+   ]
+  }
+ ]
+}

@@ -4,13 +4,36 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 5,
+  "submissions": 6,
   "values": {
    "script_files": 5779,
    "classes": 11215,
    "static_kb": 26091,
    "functions_types": 4557,
    "static_initializers": 774
+  },
+  "ci": true
+ },
+ {
+  "guid": "672B0395726428B6",
+  "name": "506IRRU - Enhanced Radio",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.38",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 16,
+   "classes": 33,
+   "static_kb": 88,
+   "functions_types": 20,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 16,
+   "classes": 33,
+   "static_kb": 88,
+   "functions_types": 20,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -113,8 +136,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 147,
    "classes": 229,
@@ -128,7 +151,8 @@
    "static_kb": 39,
    "functions_types": 7,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65AD7C379CBD394D",
@@ -222,8 +246,8 @@
   "name": "ACE Core Dev",
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 122,
    "classes": 198,
@@ -237,7 +261,8 @@
    "static_kb": 265,
    "functions_types": 58,
    "static_initializers": 12
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65AD7D1E9EEAFA53",
@@ -1040,8 +1065,8 @@
     "version": "9.1.2"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 279,
    "classes": 762,
@@ -1055,7 +1080,8 @@
    "static_kb": 173,
    "functions_types": 36,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "62CCD69DD17E4F2F",
@@ -1085,8 +1111,8 @@
   "name": "Anizay",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.13",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -1100,7 +1126,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "2E9A9A2776A918B1",
@@ -1123,6 +1150,29 @@
    "functions_types": 0,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "60B524F7A5AE96A8",
+  "name": "ArmaTerrainCore",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A2975EAD3E138CE",
@@ -1180,8 +1230,8 @@
     "version": "1.0.20"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 34,
    "classes": 102,
@@ -1195,15 +1245,16 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "687CD82F6E41D627",
   "name": "Attachment Framework-Core",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.20",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 34,
    "classes": 102,
@@ -1217,7 +1268,8 @@
    "static_kb": 164,
    "functions_types": 38,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "606B100247F5C709",
@@ -1339,8 +1391,8 @@
   "name": "BFS - Custom Player Names",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.5",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 10,
    "classes": 13,
@@ -1354,7 +1406,8 @@
    "static_kb": 36,
    "functions_types": 8,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "695F3EBA39E5AC0F",
@@ -1373,8 +1426,8 @@
     "version": "0.0.5"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 64,
    "classes": 124,
@@ -1388,7 +1441,8 @@
    "static_kb": 2,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "690F67E53E6EDB09",
@@ -1402,8 +1456,8 @@
     "version": "1.0.7"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 9,
    "classes": 28,
@@ -1417,7 +1471,8 @@
    "static_kb": 114,
    "functions_types": 16,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5F1EE615E7AE3106",
@@ -1468,8 +1523,8 @@
   "name": "Bon Action Animations",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.4",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 17,
    "classes": 38,
@@ -1483,7 +1538,8 @@
    "static_kb": 55,
    "functions_types": 13,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "646B350F36C6D3E4",
@@ -1560,12 +1616,87 @@
   "ci": true
  },
  {
+  "guid": "607890C143259412",
+  "name": "Bundeswehr Equipment - Stable",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.0.0",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 790,
+   "classes": 1945,
+   "static_kb": 5104,
+   "functions_types": 863,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 71,
+   "static_kb": 12,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AE6D9F7429E117F",
+  "name": "Bundeswehr Gebirgsjaeger",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "needs": [
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 120,
+   "classes": 344,
+   "static_kb": 912,
+   "functions_types": 141,
+   "static_initializers": 5
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "59673B087BFF710C",
   "name": "Bundeswehr Mod",
   "game_version": "1.9.0.42",
   "mod_version": "0.3.0",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 120,
    "classes": 344,
@@ -1820,8 +1951,8 @@
   "name": "COALITION Squad Interface",
   "game_version": "1.9.0.42",
   "mod_version": "1.9.12",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 53,
    "classes": 110,
@@ -1835,7 +1966,48 @@
    "static_kb": 583,
    "functions_types": 115,
    "static_initializers": 140
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "60926835F4A7B0CA",
+  "name": "COE2",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.3.6",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 318,
+   "classes": 511,
+   "static_kb": 798,
+   "functions_types": 167,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 87,
+   "classes": 125,
+   "static_kb": 278,
+   "functions_types": 60,
+   "static_initializers": 1
+  },
+  "ci": true
  },
  {
   "guid": "B8F3C9A26D147E50",
@@ -1880,6 +2052,66 @@
    "static_kb": 847,
    "functions_types": 176,
    "static_initializers": 21
+  },
+  "ci": true
+ },
+ {
+  "guid": "69A419A35223CA0B",
+  "name": "COE2 Takistan",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 320,
+   "classes": 514,
+   "static_kb": 936,
+   "functions_types": 168,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -1934,6 +2166,29 @@
    "functions_types": 0,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "6A4F3EF9908A604F",
+  "name": "Congos Tactical Graphics",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.1.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 31,
+   "classes": 184,
+   "static_kb": 1107,
+   "functions_types": 189,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 31,
+   "classes": 184,
+   "static_kb": 1107,
+   "functions_types": 189,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A96F9F356F9C960",
@@ -2024,8 +2279,8 @@
   "name": "Death sound effect",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 1,
    "classes": 2,
@@ -2039,7 +2294,8 @@
    "static_kb": 3,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "69AD494695BAEAE4",
@@ -2209,8 +2465,8 @@
     "version": "1.0.10"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 102,
    "classes": 370,
@@ -2224,7 +2480,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "66C2ED22F25B05C9",
@@ -2248,8 +2505,8 @@
     "version": "1.0.20"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 102,
    "classes": 370,
@@ -2263,15 +2520,16 @@
    "static_kb": 480,
    "functions_types": 98,
    "static_initializers": 7
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6A06D038F879DCFB",
   "name": "FORTEX RTG Asset pack",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.10",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -2285,7 +2543,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "696107822DD5B47E",
@@ -2308,6 +2567,51 @@
    "functions_types": 269,
    "static_initializers": 15
   }
+ },
+ {
+  "guid": "69293A6FC6AA582B",
+  "name": "FschJgZg_Keiler_ZU23_RHS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "5C9AD9EF76F6B5EA",
+    "name": "ZU-23",
+    "version": "1.7.1"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 519,
+   "classes": 1185,
+   "static_kb": 3061,
+   "functions_types": 490,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6996E9DDF9E5F3BF",
@@ -2367,7 +2671,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.9.0",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 30,
    "classes": 62,
@@ -2434,8 +2738,8 @@
   "name": "Grey Mans Chute Framework",
   "game_version": "1.9.0.42",
   "mod_version": "0.2.8",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 15,
    "classes": 25,
@@ -2449,7 +2753,8 @@
    "static_kb": 204,
    "functions_types": 17,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65157D09F042428A",
@@ -2976,6 +3281,64 @@
   }
  },
  {
+  "guid": "0981C800A41541D4",
+  "name": "Intruder",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.13",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 140,
+   "classes": 423,
+   "static_kb": 1848,
+   "functions_types": 361,
+   "static_initializers": 152
+  },
+  "own": {
+   "script_files": 140,
+   "classes": 423,
+   "static_kb": 1848,
+   "functions_types": 361,
+   "static_initializers": 152
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AE326034F62AC1B",
+  "name": "Intruder - Bundeswehr Mod",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "needs": [
+   {
+    "guid": "0981C800A41541D4",
+    "name": "Intruder",
+    "version": "1.0.13"
+   },
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 260,
+   "classes": 767,
+   "static_kb": 2760,
+   "functions_types": 501,
+   "static_initializers": 157
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6ADC9436545B8161",
   "name": "Julimond_Getraenke",
   "game_version": "1.9.0.42",
@@ -3017,6 +3380,41 @@
    "static_kb": 0,
    "functions_types": 1,
    "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "5ED61DC0AFE17E8E",
+  "name": "Kex Scenario Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.4.45",
+  "needs": [
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 231,
+   "classes": 386,
+   "static_kb": 520,
+   "functions_types": 107,
+   "static_initializers": 20
+  },
+  "own": {
+   "script_files": 84,
+   "classes": 157,
+   "static_kb": 216,
+   "functions_types": 42,
+   "static_initializers": 8
   },
   "ci": true
  },
@@ -3132,8 +3530,8 @@
   "name": "Map Drawing",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.1",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 7,
    "classes": 11,
@@ -3147,7 +3545,8 @@
    "static_kb": 49,
    "functions_types": 10,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "64EE818E08AFCF94",
@@ -3155,7 +3554,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.5.10",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 33,
    "classes": 135,
@@ -3476,8 +3875,8 @@
     "version": "1.0.20"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 63,
    "classes": 152,
@@ -3491,15 +3890,39 @@
    "static_kb": 90,
    "functions_types": 20,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "61F0D506562D9BC9",
+  "name": "Outside Terrain Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 137,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 137,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "69956405999E4756",
   "name": "Pezinho",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -3513,15 +3936,16 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "69156B5B321244C9",
   "name": "Physics Rope",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.7",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 3,
    "classes": 7,
@@ -3535,7 +3959,8 @@
    "static_kb": 53,
    "functions_types": 7,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "68996556700D5CA1",
@@ -3652,8 +4077,8 @@
   "name": "Realistic Combat Drones",
   "game_version": "1.9.0.42",
   "mod_version": "2.3.9",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 47,
    "classes": 74,
@@ -3667,15 +4092,16 @@
    "static_kb": 224,
    "functions_types": 33,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6AAB77ACAAAE062E",
   "name": "Realistic Rotor Wash",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -3689,7 +4115,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "69A4D664A6284E06",
@@ -3734,6 +4161,87 @@
    "functions_types": 17,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "1337C0DE5DABBEEF",
+  "name": "RHS - Content Pack 01",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5281",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "BADC0DEDABBEDA5E",
+  "name": "RHS - Content Pack 02",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5281",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "595F2BF2F44836FB",
+  "name": "RHS - Status Quo",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5281",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "ci": true
  },
  {
   "guid": "5ABD0CB57F7E9EB1",
@@ -3888,8 +4396,8 @@
   "name": "SBBG - Wrecks",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.4",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -3903,7 +4411,8 @@
    "static_kb": 0,
    "functions_types": 58,
    "static_initializers": 16
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5AAAC70D754245DD",
@@ -3933,8 +4442,8 @@
   "name": "ServerPerformanceByCryneX",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.20",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 12,
    "classes": 12,
@@ -3948,7 +4457,8 @@
    "static_kb": 48,
    "functions_types": 10,
    "static_initializers": 4
-  }
+  },
+  "ci": true
  },
  {
   "guid": "69AF0C354A786ED3",
@@ -4364,12 +4874,47 @@
   "ci": true
  },
  {
+  "guid": "615EEBD9BDFEEE9B",
+  "name": "Takistan",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "needs": [
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 137,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "696AFA6207142000",
   "name": "TALOS",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.90",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 90,
    "classes": 254,
@@ -4383,7 +4928,8 @@
    "static_kb": 1606,
    "functions_types": 163,
    "static_initializers": 39
-  }
+  },
+  "ci": true
  },
  {
   "guid": "632F64CB7D65D1FC",
@@ -4397,8 +4943,8 @@
     "version": "9.1.2"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 276,
    "classes": 720,
@@ -4412,7 +4958,8 @@
    "static_kb": 21,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "F583B9B2D9C0B25B",
@@ -4435,6 +4982,36 @@
    "functions_types": 63,
    "static_initializers": 12
   }
+ },
+ {
+  "guid": "688D66CBCE3CFA42",
+  "name": "UH-60",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.65",
+  "needs": [
+   {
+    "guid": "64EE818E08AFCF94",
+    "name": "MFD Framework",
+    "version": "0.5.10"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 38,
+   "classes": 161,
+   "static_kb": 804,
+   "functions_types": 120,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 26,
+   "static_kb": 76,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6659622FA432A13D",
@@ -4481,6 +5058,29 @@
   }
  },
  {
+  "guid": "68A12C42CFB34A49",
+  "name": "Vehicle Only Third Person",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "61D358A07E15C5FE",
   "name": "Vinny - Sounds",
   "game_version": "1.9.0.42",
@@ -4492,8 +5092,8 @@
     "version": "1.9.0"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 30,
    "classes": 62,
@@ -4507,15 +5107,16 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "629B2BA37EFFD577",
   "name": "WCS_Armaments",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 263,
    "classes": 693,
@@ -4529,7 +5130,8 @@
    "static_kb": 2035,
    "functions_types": 378,
    "static_initializers": 1
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5E524E4FEECCA92B",
@@ -4548,8 +5150,8 @@
     "version": "9.1.2"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 284,
    "classes": 765,
@@ -4563,15 +5165,16 @@
    "static_kb": 3,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "612F512CD4CB21D5",
   "name": "WCS_Earplugs",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.3",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 5,
    "classes": 9,
@@ -4585,15 +5188,16 @@
    "static_kb": 11,
    "functions_types": 3,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "61D57616CAFBB23D",
   "name": "WCS_LoadoutEditor",
   "game_version": "1.9.0.42",
   "mod_version": "9.0.3",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 42,
    "classes": 108,
@@ -4607,7 +5211,8 @@
    "static_kb": 532,
    "functions_types": 109,
    "static_initializers": 4
-  }
+  },
+  "ci": true
  },
  {
   "guid": "628933A0D3A0D700",
@@ -4626,8 +5231,8 @@
     "version": "9.0.2"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 280,
    "classes": 766,
@@ -4641,7 +5246,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5E389BB9F58B79A6",
@@ -4655,8 +5261,8 @@
     "version": "9.1.2"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 283,
    "classes": 749,
@@ -4670,15 +5276,16 @@
    "static_kb": 53,
    "functions_types": 6,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "68F006D910E7546F",
   "name": "WCS_Weapon_Scripts",
   "game_version": "1.9.0.42",
   "mod_version": "9.1.0",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 59,
    "classes": 408,
@@ -4692,15 +5299,16 @@
    "static_kb": 169,
    "functions_types": 24,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "68DEB9C2C5D3754A",
   "name": "Whiskey Middle East Ambience",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.2",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 2,
    "classes": 19,
@@ -4714,7 +5322,8 @@
    "static_kb": 72,
    "functions_types": 14,
    "static_initializers": 1
-  }
+  },
+  "ci": true
  },
  {
   "guid": "62F364B35E9B51B0",
@@ -4744,8 +5353,8 @@
   "name": "You can sit",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.8",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4759,7 +5368,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "672EBE927A8B6D96",
@@ -4773,8 +5383,8 @@
     "version": "1.0.90"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 92,
    "classes": 258,
@@ -4788,15 +5398,16 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5D0551624969C92E",
   "name": "Zeliks Character",
   "game_version": "1.9.0.42",
   "mod_version": "1.1.21",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 3,
    "classes": 14,
@@ -4810,7 +5421,8 @@
    "static_kb": 2,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5C9AD9EF76F6B5EA",
@@ -4818,7 +5430,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.7.1",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 2,
    "classes": 4,

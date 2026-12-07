@@ -77,6 +77,7 @@ jobs:
             echo "### Plan"
             jq -r '"\(.watched) watched, \(.due) due, \(.groups | length) groups"' /tmp/plan.json
             jq -r '.groups[] | "- group \(.id): \(.names | length) mods, \(.bytes / 1073741824 * 10 | floor / 10) GB"' /tmp/plan.json
+            jq -r '(.left_out // [])[] | "- left out: \(.)"' /tmp/plan.json
             jq -r '(.errors // [])[] | "- error: \(.)"' /tmp/plan.json
           } >> "$GITHUB_STEP_SUMMARY"
 

@@ -1,0 +1,51 @@
+{
+ "guid": "64475DC102F2BDA4",
+ "name": "ACE Radio",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.3",
+   "status": "submitted",
+   "values": {
+    "script_files": 64,
+    "classes": 91,
+    "static_kb": 127,
+    "functions_types": 30,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 64,
+    "classes": 91,
+    "static_kb": 127,
+    "functions_types": 30,
+    "static_initializers": 10
+   },
+   "submissions": [
+    {
+     "issue": 4,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 64,
+      "classes": 91,
+      "static_kb": 127,
+      "functions_types": 30,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 64,
+      "classes": 91,
+      "static_kb": 127,
+      "functions_types": 30,
+      "static_initializers": 10
+     },
+     "compile_ms": 26.7,
+     "world_load_ms": 2424.5
+    }
+   ]
+  }
+ ]
+}

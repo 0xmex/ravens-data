@@ -1,0 +1,51 @@
+{
+ "guid": "C88213484E2EEF83",
+ "name": "Edelweiss Patches",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "status": "submitted",
+   "values": {
+    "script_files": 156,
+    "classes": 389,
+    "static_kb": 1009,
+    "functions_types": 157,
+    "static_initializers": 5
+   },
+   "own": {
+    "script_files": 156,
+    "classes": 389,
+    "static_kb": 1009,
+    "functions_types": 157,
+    "static_initializers": 5
+   },
+   "submissions": [
+    {
+     "issue": 4,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 156,
+      "classes": 389,
+      "static_kb": 1009,
+      "functions_types": 157,
+      "static_initializers": 5
+     },
+     "own": {
+      "script_files": 156,
+      "classes": 389,
+      "static_kb": 1009,
+      "functions_types": 157,
+      "static_initializers": 5
+     },
+     "compile_ms": 82.1,
+     "world_load_ms": 2322.2
+    }
+   ]
+  }
+ ]
+}

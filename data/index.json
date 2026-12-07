@@ -3,15 +3,16 @@
   "guid": "vanilla",
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
-  "status": "submitted",
-  "submissions": 3,
+  "status": "confirmed",
+  "submissions": 4,
   "values": {
    "script_files": 5779,
    "classes": 11215,
    "static_kb": 26091,
    "functions_types": 4557,
    "static_initializers": 774
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6867754CA817D856",
@@ -491,6 +492,144 @@
   }
  },
  {
+  "guid": "65B8EA178A3E94E3",
+  "name": "ACE Overheating Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 158,
+   "classes": 257,
+   "static_kb": 394,
+   "functions_types": 87,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 158,
+   "classes": 257,
+   "static_kb": 394,
+   "functions_types": 87,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "64475DC102F2BDA4",
+  "name": "ACE Radio",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 127,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 127,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7C75826B46C6",
+  "name": "ACE Radio Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 133,
+   "classes": 210,
+   "static_kb": 285,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 133,
+   "classes": 210,
+   "static_kb": 285,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "69D0C0E789FF456C",
+  "name": "ACE RHS Compat Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.34",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 639,
+   "classes": 1379,
+   "static_kb": 3324,
+   "functions_types": 546,
+   "static_initializers": 60
+  },
+  "own": {
+   "script_files": 639,
+   "classes": 1379,
+   "static_kb": 3324,
+   "functions_types": 546,
+   "static_initializers": 60
+  },
+  "ci": true
+ },
+ {
+  "guid": "68FC0EDE9F677A3C",
+  "name": "ACE Scopes Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 203,
+   "static_kb": 277,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 126,
+   "classes": 203,
+   "static_kb": 277,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "61226BB18D360BDD",
+  "name": "ACE Tactical Ladder",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 129,
+   "functions_types": 31,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 129,
+   "functions_types": 31,
+   "static_initializers": 10
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7CB89F219E38",
   "name": "ACE Tactical Ladder Dev",
   "game_version": "1.9.0.42",
@@ -520,6 +659,98 @@
   }
  },
  {
+  "guid": "65AD7CB89F219E38",
+  "name": "ACE Tactical Ladder Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 202,
+   "static_kb": 271,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 126,
+   "classes": 202,
+   "static_kb": 271,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "62F802951CC8A37E",
+  "name": "ACE Tactical Periscope",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 65,
+   "classes": 92,
+   "static_kb": 123,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 65,
+   "classes": 92,
+   "static_kb": 123,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7CD09CAEC4E2",
+  "name": "ACE Tactical Periscope Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 128,
+   "classes": 204,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 128,
+   "classes": 204,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "60EAEA0389DB3CC2",
+  "name": "ACE Trenches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 65,
+   "classes": 93,
+   "static_kb": 129,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 65,
+   "classes": 93,
+   "static_kb": 129,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7CE59E8DB349",
   "name": "ACE Trenches Dev",
   "game_version": "1.9.0.42",
@@ -547,6 +778,52 @@
    "functions_types": 2,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "65AD7CE59E8DB349",
+  "name": "ACE Trenches Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.43",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 129,
+   "classes": 207,
+   "static_kb": 273,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 129,
+   "classes": 207,
+   "static_kb": 273,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "667B230F9505C8BA",
+  "name": "ACE Weather Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 145,
+   "classes": 226,
+   "static_kb": 333,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 145,
+   "classes": 226,
+   "static_kb": 333,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "ci": true
  },
  {
   "guid": "648D682E7038491E",
@@ -734,6 +1011,29 @@
   }
  },
  {
+  "guid": "62CCD69DD17E4F2F",
+  "name": "AKI_Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "9.0.2",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 279,
+   "classes": 762,
+   "static_kb": 2208,
+   "functions_types": 414,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 279,
+   "classes": 762,
+   "static_kb": 2208,
+   "functions_types": 414,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "6266DCA9193C705E",
   "name": "Anizay",
   "game_version": "1.9.0.42",
@@ -895,6 +1195,29 @@
   }
  },
  {
+  "guid": "687CD5AF7A229911",
+  "name": "better bullet crack sound",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.50",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "A8E14CF1A4F2B10C",
   "name": "Better Ragdoll",
   "game_version": "1.9.0.42",
@@ -921,8 +1244,8 @@
   "name": "BetterSounds Voice overhaul",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.0",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -936,15 +1259,16 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "59673B6FBB95459F",
   "name": "BetterTracers -ABANDONED-",
   "game_version": "1.9.0.42",
   "mod_version": "3.0.4",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 4,
    "classes": 7,
@@ -958,7 +1282,8 @@
    "static_kb": 27,
    "functions_types": 2,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "695CF766C1D378B4",
@@ -1372,8 +1697,8 @@
   "name": "CRX Enfusion A.I.",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.78",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 220,
    "classes": 273,
@@ -1387,7 +1712,8 @@
    "static_kb": 743,
    "functions_types": 95,
    "static_initializers": 20
-  }
+  },
+  "ci": true
  },
  {
   "guid": "5EDAAE0D3CC60D6B",
@@ -1425,6 +1751,29 @@
    "functions_types": 1,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "69AD494695BAEAE4",
+  "name": "Defused",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 9,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 9,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "5F2944B7474F043F",
@@ -1469,6 +1818,29 @@
    "functions_types": 0,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "C88213484E2EEF83",
+  "name": "Edelweiss Patches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 156,
+   "classes": 389,
+   "static_kb": 1009,
+   "functions_types": 157,
+   "static_initializers": 5
+  },
+  "own": {
+   "script_files": 156,
+   "classes": 389,
+   "static_kb": 1009,
+   "functions_types": 157,
+   "static_initializers": 5
+  },
+  "ci": true
  },
  {
   "guid": "665C00EFCCAE1AB3",
@@ -3146,6 +3518,29 @@
   }
  },
  {
+  "guid": "69AF0C354A786ED3",
+  "name": "SFD NATO_BUNDESWEHR",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1308,
+   "classes": 3578,
+   "static_kb": 7942,
+   "functions_types": 1300,
+   "static_initializers": 87
+  },
+  "own": {
+   "script_files": 1308,
+   "classes": 3578,
+   "static_kb": 7942,
+   "functions_types": 1300,
+   "static_initializers": 87
+  },
+  "ci": true
+ },
+ {
   "guid": "69B252D91D8172C2",
   "name": "SH-SimulatedMovement",
   "game_version": "1.9.0.42",
@@ -3166,6 +3561,29 @@
    "functions_types": 15,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "59BA048FA618471A",
+  "name": "Shrapnel 2.1",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.1.6",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "688719AD953F7AD6",
@@ -3232,6 +3650,29 @@
    "functions_types": 95,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "6AF951B8EC906073",
+  "name": "Silence PVE - Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 44,
+   "classes": 100,
+   "static_kb": 478,
+   "functions_types": 99,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 44,
+   "classes": 100,
+   "static_kb": 478,
+   "functions_types": 99,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6864C085DBF0E9D5",

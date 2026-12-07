@@ -1,0 +1,51 @@
+{
+ "guid": "667B230F9505C8BA",
+ "name": "ACE Weather Dev",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 145,
+    "classes": 226,
+    "static_kb": 333,
+    "functions_types": 65,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 145,
+    "classes": 226,
+    "static_kb": 333,
+    "functions_types": 65,
+    "static_initializers": 12
+   },
+   "submissions": [
+    {
+     "issue": 4,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 145,
+      "classes": 226,
+      "static_kb": 333,
+      "functions_types": 65,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 145,
+      "classes": 226,
+      "static_kb": 333,
+      "functions_types": 65,
+      "static_initializers": 12
+     },
+     "compile_ms": 63.8,
+     "world_load_ms": 2503.5
+    }
+   ]
+  }
+ ]
+}

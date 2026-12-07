@@ -1,0 +1,51 @@
+{
+ "guid": "69D0C0E789FF456C",
+ "name": "ACE RHS Compat Dev",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.34",
+   "status": "submitted",
+   "values": {
+    "script_files": 639,
+    "classes": 1379,
+    "static_kb": 3324,
+    "functions_types": 546,
+    "static_initializers": 60
+   },
+   "own": {
+    "script_files": 639,
+    "classes": 1379,
+    "static_kb": 3324,
+    "functions_types": 546,
+    "static_initializers": 60
+   },
+   "submissions": [
+    {
+     "issue": 4,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 639,
+      "classes": 1379,
+      "static_kb": 3324,
+      "functions_types": 546,
+      "static_initializers": 60
+     },
+     "own": {
+      "script_files": 639,
+      "classes": 1379,
+      "static_kb": 3324,
+      "functions_types": 546,
+      "static_initializers": 60
+     },
+     "compile_ms": 310.3,
+     "world_load_ms": 2222.9
+    }
+   ]
+  }
+ ]
+}

@@ -120,7 +120,11 @@ jobs:
         env:
           MODS: ${{ matrix.group.mods }}
         run: |
-          /tmp/muninn/muninn initcost -mods "$MODS" -alone -limits -no-submit -server "$HOME/server" \
+          # -no-lists: the plan gives every mod to one group; resolving mod lists here measured the same mods in
+          # several groups of one run (only Muninn 0.11.11 and later know it)
+          lists=""
+          if /tmp/muninn/muninn initcost -h 2>&1 | grep -q -- '-no-lists'; then lists="-no-lists"; fi
+          /tmp/muninn/muninn initcost -mods "$MODS" -alone -limits -no-submit $lists -server "$HOME/server" \
             -cache "$HOME/mods" -o "$HOME/out" -timeout 20m
 
       - name: Open the issue for review

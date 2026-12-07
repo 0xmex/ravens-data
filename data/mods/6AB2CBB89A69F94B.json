@@ -1,6 +1,6 @@
 {
  "guid": "6AB2CBB89A69F94B",
- "name": "HLSBundeswehrAnizayPvE",
+ "name": "HLS Bundeswehr Anizay PvE",
  "entries": [
   {
    "game_version": "1.9.0.42",
@@ -101,6 +101,118 @@
      "withdrawn_on": "2026-12-07",
      "compile_ms": 299.3,
      "world_load_ms": -2377.5
+    }
+   ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.5.0",
+   "needs": [
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.3.0"
+    },
+    {
+     "guid": "5B0D1E4380971EBD",
+     "name": "COALITION Squad Interface",
+     "version": "1.9.12"
+    },
+    {
+     "guid": "5D0551624969C92E",
+     "name": "Zeliks Character",
+     "version": "1.1.21"
+    },
+    {
+     "guid": "5F268647F8A1A1F4",
+     "name": "CRX Enfusion A.I.",
+     "version": "1.3.78"
+    },
+    {
+     "guid": "6266DCA9193C705E",
+     "name": "Anizay",
+     "version": "1.0.13"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "633D67EA4C3EDB17",
+     "name": "T.A.O DEV",
+     "version": "1.0.64"
+    },
+    {
+     "guid": "64CEC8E005828E5D",
+     "name": "Middle East Insurgents",
+     "version": "1.3.5"
+    },
+    {
+     "guid": "695CF766C1D378B4",
+     "name": "BFS - Custom Player Names",
+     "version": "0.0.5"
+    },
+    {
+     "guid": "6996E9DDF9E5F3BF",
+     "name": "G-Series G300",
+     "version": "1.0.13"
+    },
+    {
+     "guid": "6A50E40BA3B94A4F",
+     "name": "Milsim Creator Framework-Core",
+     "version": "0.0.62"
+    },
+    {
+     "guid": "6A50E40BA3B94B03",
+     "name": "Milsim Creator Framework-Intel",
+     "version": "0.0.52"
+    },
+    {
+     "guid": "6B0708ABB92631FE",
+     "name": "HLS Feldjaeger",
+     "version": "1.0.0"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 916,
+    "classes": 2192,
+    "static_kb": 6842,
+    "functions_types": 1235,
+    "static_initializers": 203
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 17,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 916,
+      "classes": 2192,
+      "static_kb": 6842,
+      "functions_types": 1235,
+      "static_initializers": 203
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 521.9,
+     "world_load_ms": -2010.6
     }
    ]
   }

@@ -1,0 +1,133 @@
+{
+ "guid": "60C4E0B49618CC62",
+ "name": "ACE All in One",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.3",
+   "needs": [
+    {
+     "guid": "5DBD560C5148E1DA",
+     "name": "ACE Carrying",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "5EB744C5F42E0800",
+     "name": "ACE Chopping",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "606C369BAC3F6CC3",
+     "name": "ACE Finger",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "60C4C12DAE90727B",
+     "name": "ACE Medical Core",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "60C4CE4888FF4621",
+     "name": "ACE Core",
+     "version": "1.4.4"
+    },
+    {
+     "guid": "60C53A9372ED3964",
+     "name": "ACE Compass",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "60E573C9B04CC408",
+     "name": "ACE Backblast",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "60EAEA0389DB3CC2",
+     "name": "ACE Trenches",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "611CB1D409001EB0",
+     "name": "ACE Magazine Repack",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "61226BB18D360BDD",
+     "name": "ACE Tactical Ladder",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "61B7763A8AEB53B7",
+     "name": "ACE Explosives",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "62F802951CC8A37E",
+     "name": "ACE Tactical Periscope",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "64475DC102F2BDA4",
+     "name": "ACE Radio",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "646D52AF8BB3FF15",
+     "name": "ACE Captives",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "65860252A17554C7",
+     "name": "ACE Medical Hitzones",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "68EAA4976497C46A",
+     "name": "ACE Facepaint",
+     "version": "1.4.3"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 198,
+    "classes": 255,
+    "static_kb": 368,
+    "functions_types": 76,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 17,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 198,
+      "classes": 255,
+      "static_kb": 368,
+      "functions_types": 76,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 57.2,
+     "world_load_ms": 1488.6
+    }
+   ]
+  }
+ ]
+}

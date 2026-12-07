@@ -5,15 +5,8 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.0.0",
-   "status": "submitted",
+   "status": "withdrawn",
    "values": {
-    "script_files": 517,
-    "classes": 1181,
-    "static_kb": 3059,
-    "functions_types": 489,
-    "static_initializers": 49
-   },
-   "own": {
     "script_files": 517,
     "classes": 1181,
     "static_kb": 3059,
@@ -42,6 +35,8 @@
       "functions_types": 489,
       "static_initializers": 49
      },
+     "withdrawn": "Measured with Muninn 0.11.10 or older: with -mods, a mod whose needed mods were not in the list was taken for one that needs nothing, so \"needs\" is empty and the own share equals the value with needs (fixed in 0.11.11). The mods are measured again.",
+     "withdrawn_on": "2026-12-07",
      "compile_ms": 180.1,
      "world_load_ms": 218.7
     }

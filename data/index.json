@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 8,
+  "submissions": 9,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -67,6 +67,41 @@
   }
  },
  {
+  "guid": "6867754CA817D856",
+  "name": "6TP - Military Free Fall",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.16",
+  "needs": [
+   {
+    "guid": "5D0551624969C92E",
+    "name": "Zeliks Character",
+    "version": "1.1.21"
+   },
+   {
+    "guid": "69EEAA01F4A11001",
+    "name": "Grey Mans Chute Framework",
+    "version": "0.2.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 18,
+   "classes": 39,
+   "static_kb": 206,
+   "functions_types": 18,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "2A8F80393FA071F1",
   "name": "A400M Atlas",
   "game_version": "1.9.0.42",
@@ -96,6 +131,36 @@
   }
  },
  {
+  "guid": "60E573C9B04CC408",
+  "name": "ACE Backblast",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 62,
+   "classes": 91,
+   "static_kb": 129,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 7,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7C139EB4C1A1",
   "name": "ACE Backblast Dev",
   "game_version": "1.9.0.42",
@@ -107,8 +172,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 124,
    "classes": 202,
@@ -122,7 +187,68 @@
    "static_kb": 5,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "68F77A54920B80AF",
+  "name": "ACE Ballistics Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 203,
+   "static_kb": 272,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 5,
+   "static_kb": 7,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "646D52AF8BB3FF15",
+  "name": "ACE Captives",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 82,
+   "classes": 114,
+   "static_kb": 158,
+   "functions_types": 35,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 21,
+   "classes": 27,
+   "static_kb": 36,
+   "functions_types": 6,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65AD7C249E4ECDFB",
@@ -137,7 +263,7 @@
    }
   ],
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 147,
    "classes": 229,
@@ -155,6 +281,36 @@
   "ci": true
  },
  {
+  "guid": "5DBD560C5148E1DA",
+  "name": "ACE Carrying",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 68,
+   "classes": 95,
+   "static_kb": 128,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 8,
+   "static_kb": 6,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7C379CBD394D",
   "name": "ACE Carrying Dev",
   "game_version": "1.9.0.42",
@@ -166,8 +322,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 130,
    "classes": 206,
@@ -181,7 +337,38 @@
    "static_kb": 6,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "5EB744C5F42E0800",
+  "name": "ACE Chopping",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 65,
+   "classes": 97,
+   "static_kb": 135,
+   "functions_types": 32,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 10,
+   "static_kb": 13,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65AD7BCC9F6B3B4E",
@@ -195,8 +382,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 124,
    "classes": 199,
@@ -210,7 +397,68 @@
    "static_kb": -1,
    "functions_types": -1,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "60C53A9372ED3964",
+  "name": "ACE Compass",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 63,
+   "classes": 89,
+   "static_kb": 125,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 2,
+   "static_kb": 3,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7CF69FAF1FDD",
+  "name": "ACE Compass Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 131,
+   "classes": 208,
+   "static_kb": 280,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 10,
+   "static_kb": 15,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "664AFDC993C9CE1A",
@@ -224,8 +472,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 130,
    "classes": 215,
@@ -239,7 +487,31 @@
    "static_kb": 33,
    "functions_types": 8,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "60C4CE4888FF4621",
+  "name": "ACE Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.4",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 61,
+   "classes": 87,
+   "static_kb": 122,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 61,
+   "classes": 87,
+   "static_kb": 122,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "ci": true
  },
  {
   "guid": "65AD7D0D9941A380",
@@ -247,7 +519,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.5.42",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 122,
    "classes": 198,
@@ -265,6 +537,36 @@
   "ci": true
  },
  {
+  "guid": "61B7763A8AEB53B7",
+  "name": "ACE Explosives",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 68,
+   "classes": 94,
+   "static_kb": 127,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 7,
+   "static_kb": 5,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7D1E9EEAFA53",
   "name": "ACE Explosives Dev",
   "game_version": "1.9.0.42",
@@ -276,8 +578,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 139,
    "classes": 218,
@@ -291,7 +593,38 @@
    "static_kb": 25,
    "functions_types": 7,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "68EAA4976497C46A",
+  "name": "ACE Facepaint",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 131,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 4,
+   "static_kb": 9,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "68EAA4B96976D557",
@@ -305,8 +638,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 126,
    "classes": 202,
@@ -320,7 +653,38 @@
    "static_kb": 8,
    "functions_types": 1,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "606C369BAC3F6CC3",
+  "name": "ACE Finger",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 73,
+   "classes": 104,
+   "static_kb": 153,
+   "functions_types": 34,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 17,
+   "static_kb": 31,
+   "functions_types": 5,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "65AD7D2E9866FA6E",
@@ -334,8 +698,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 135,
    "classes": 215,
@@ -349,7 +713,119 @@
    "static_kb": 33,
    "functions_types": 5,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "611CB1D409001EB0",
+  "name": "ACE Magazine Repack",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 9,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 9,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7D4099944EBD",
+  "name": "ACE Magazine Repack Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 127,
+   "classes": 203,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 5,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65E6D76B990D1947",
+  "name": "ACE Magazine Repack MANW",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.8",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 2,
+   "static_kb": 9,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 2,
+   "static_kb": 9,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A1AF6DD9938A580",
+  "name": "ACE Medical AI Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 192,
+   "classes": 274,
+   "static_kb": 373,
+   "functions_types": 79,
+   "static_initializers": 15
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 10,
+   "static_kb": 16,
+   "functions_types": 5,
+   "static_initializers": 3
+  },
+  "ci": true
  },
  {
   "guid": "671F73D99978B4F2",
@@ -373,8 +849,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 303,
    "classes": 419,
@@ -388,7 +864,8 @@
    "static_kb": 88,
    "functions_types": 15,
    "static_initializers": 2
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65AD7D4F994EA327",
@@ -407,8 +884,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 259,
    "classes": 370,
@@ -422,7 +899,38 @@
    "static_kb": 180,
    "functions_types": 37,
    "static_initializers": 4
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "60C4C12DAE90727B",
+  "name": "ACE Medical Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 111,
+   "classes": 139,
+   "static_kb": 198,
+   "functions_types": 43,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 50,
+   "classes": 52,
+   "static_kb": 76,
+   "functions_types": 14,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6586079789278413",
@@ -436,8 +944,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 182,
    "classes": 264,
@@ -451,7 +959,43 @@
    "static_kb": 92,
    "functions_types": 16,
    "static_initializers": 0
-  }
+  },
+  "ci": true
+ },
+ {
+  "guid": "65860252A17554C7",
+  "name": "ACE Medical Hitzones",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4C12DAE90727B",
+    "name": "ACE Medical Core",
+    "version": "1.4.3"
+   },
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 124,
+   "classes": 154,
+   "static_kb": 218,
+   "functions_types": 49,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 13,
+   "classes": 15,
+   "static_kb": 20,
+   "functions_types": 6,
+   "static_initializers": 2
+  },
+  "ci": true
  },
  {
   "guid": "65B343F799FB521B",
@@ -470,8 +1014,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 197,
    "classes": 279,
@@ -485,7 +1029,8 @@
    "static_kb": 22,
    "functions_types": 7,
    "static_initializers": 1
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65B8EA178A3E94E3",
@@ -499,8 +1044,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 158,
    "classes": 257,
@@ -514,7 +1059,8 @@
    "static_kb": 129,
    "functions_types": 29,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65B8EA178A3E94E3",
@@ -563,6 +1109,36 @@
   "ci": true
  },
  {
+  "guid": "64475DC102F2BDA4",
+  "name": "ACE Radio",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 127,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 4,
+   "static_kb": 5,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7C75826B46C6",
   "name": "ACE Radio Dev",
   "game_version": "1.9.0.42",
@@ -582,6 +1158,36 @@
    "static_kb": 285,
    "functions_types": 61,
    "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7C75826B46C6",
+  "name": "ACE Radio Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 133,
+   "classes": 210,
+   "static_kb": 285,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 11,
+   "classes": 12,
+   "static_kb": 20,
+   "functions_types": 3,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -609,6 +1215,51 @@
   "ci": true
  },
  {
+  "guid": "69D0C0E789FF456C",
+  "name": "ACE RHS Compat Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.34",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 639,
+   "classes": 1379,
+   "static_kb": 3324,
+   "functions_types": 546,
+   "static_initializers": 60
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68FC0EDE9F677A3C",
   "name": "ACE Scopes Dev",
   "game_version": "1.9.0.42",
@@ -628,6 +1279,36 @@
    "static_kb": 277,
    "functions_types": 61,
    "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "68FC0EDE9F677A3C",
+  "name": "ACE Scopes Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 203,
+   "static_kb": 277,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 5,
+   "static_kb": 12,
+   "functions_types": 3,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -655,6 +1336,36 @@
   "ci": true
  },
  {
+  "guid": "61226BB18D360BDD",
+  "name": "ACE Tactical Ladder",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 91,
+   "static_kb": 129,
+   "functions_types": 31,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 4,
+   "static_kb": 7,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7CB89F219E38",
   "name": "ACE Tactical Ladder Dev",
   "game_version": "1.9.0.42",
@@ -666,8 +1377,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 126,
    "classes": 202,
@@ -681,7 +1392,8 @@
    "static_kb": 6,
    "functions_types": 2,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65AD7CB89F219E38",
@@ -730,6 +1442,36 @@
   "ci": true
  },
  {
+  "guid": "62F802951CC8A37E",
+  "name": "ACE Tactical Periscope",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 65,
+   "classes": 92,
+   "static_kb": 123,
+   "functions_types": 29,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 5,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7CD09CAEC4E2",
   "name": "ACE Tactical Periscope Dev",
   "game_version": "1.9.0.42",
@@ -749,6 +1491,36 @@
    "static_kb": 266,
    "functions_types": 58,
    "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7CD09CAEC4E2",
+  "name": "ACE Tactical Periscope Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 128,
+   "classes": 204,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 6,
+   "static_kb": 1,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -776,6 +1548,36 @@
   "ci": true
  },
  {
+  "guid": "60EAEA0389DB3CC2",
+  "name": "ACE Trenches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.3",
+  "needs": [
+   {
+    "guid": "60C4CE4888FF4621",
+    "name": "ACE Core",
+    "version": "1.4.4"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 65,
+   "classes": 93,
+   "static_kb": 129,
+   "functions_types": 30,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 6,
+   "static_kb": 7,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7CE59E8DB349",
   "name": "ACE Trenches Dev",
   "game_version": "1.9.0.42",
@@ -787,8 +1589,8 @@
     "version": "1.5.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 129,
    "classes": 207,
@@ -802,7 +1604,8 @@
    "static_kb": 8,
    "functions_types": 2,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "65AD7CE59E8DB349",
@@ -847,6 +1650,36 @@
    "static_kb": 333,
    "functions_types": 65,
    "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
+  "guid": "667B230F9505C8BA",
+  "name": "ACE Weather Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 145,
+   "classes": 226,
+   "static_kb": 333,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 23,
+   "classes": 28,
+   "static_kb": 68,
+   "functions_types": 7,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -1112,7 +1945,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.13",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -1392,7 +2225,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.0.5",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 10,
    "classes": 13,
@@ -1719,7 +2552,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.3.0",
   "status": "confirmed",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 120,
    "classes": 344,
@@ -1975,7 +2808,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.9.12",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 53,
    "classes": 110,
@@ -2265,7 +3098,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.3.78",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 220,
    "classes": 273,
@@ -2503,6 +3336,29 @@
   }
  },
  {
+  "guid": "6528C95796EBEDE0",
+  "name": "Environmental Ambience Mod",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.14",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "690F115FDD3D2A3A",
   "name": "FarmaFields",
   "game_version": "1.9.0.42",
@@ -2717,8 +3573,8 @@
     "version": "9.1.2"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 263,
    "classes": 693,
@@ -2732,7 +3588,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6A90D9B2002BE559",
@@ -2831,7 +3688,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.2.8",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 15,
    "classes": 25,
@@ -3228,8 +4085,8 @@
     "version": "1.0.13"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 263,
    "classes": 693,
@@ -3243,7 +4100,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6AB2CBB89A69F94B",
@@ -3819,8 +4677,8 @@
   "name": "Middle East Insurgents",
   "game_version": "1.9.0.42",
   "mod_version": "1.3.5",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 6,
    "classes": 9,
@@ -3834,15 +4692,16 @@
    "static_kb": 13,
    "functions_types": 2,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6A50E40BA3B94A4F",
   "name": "Milsim Creator Framework-Core",
   "game_version": "1.9.0.42",
   "mod_version": "0.0.62",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 148,
    "classes": 537,
@@ -3856,7 +4715,8 @@
    "static_kb": 1471,
    "functions_types": 319,
    "static_initializers": 23
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6A50E40BA3B94B03",
@@ -3870,8 +4730,8 @@
     "version": "0.0.62"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 223,
    "classes": 712,
@@ -3885,7 +4745,8 @@
    "static_kb": 963,
    "functions_types": 182,
    "static_initializers": 10
-  }
+  },
+  "ci": true
  },
  {
   "guid": "648297C0F03CE43A",
@@ -4439,7 +5300,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4462,7 +5323,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4497,7 +5358,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 517,
    "classes": 1181,
@@ -5104,7 +5965,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.64",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 18,
    "classes": 25,
@@ -5432,7 +6293,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
   "status": "confirmed",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 263,
    "classes": 693,
@@ -5723,7 +6584,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.21",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 3,
    "classes": 14,

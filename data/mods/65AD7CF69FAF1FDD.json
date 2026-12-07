@@ -1,0 +1,58 @@
+{
+ "guid": "65AD7CF69FAF1FDD",
+ "name": "ACE Compass Dev",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.42",
+   "needs": [
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 131,
+    "classes": 208,
+    "static_kb": 280,
+    "functions_types": 60,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 9,
+    "classes": 10,
+    "static_kb": 15,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 131,
+      "classes": 208,
+      "static_kb": 280,
+      "functions_types": 60,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 9,
+      "classes": 10,
+      "static_kb": 15,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 18.3,
+     "world_load_ms": 3.1
+    }
+   ]
+  }
+ ]
+}

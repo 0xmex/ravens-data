@@ -1,0 +1,58 @@
+{
+ "guid": "5DBD560C5148E1DA",
+ "name": "ACE Carrying",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.3",
+   "needs": [
+    {
+     "guid": "60C4CE4888FF4621",
+     "name": "ACE Core",
+     "version": "1.4.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 68,
+    "classes": 95,
+    "static_kb": 128,
+    "functions_types": 30,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 7,
+    "classes": 8,
+    "static_kb": 6,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 68,
+      "classes": 95,
+      "static_kb": 128,
+      "functions_types": 30,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 7,
+      "classes": 8,
+      "static_kb": 6,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 36.6,
+     "world_load_ms": 101.1
+    }
+   ]
+  }
+ ]
+}

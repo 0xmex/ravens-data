@@ -1,0 +1,63 @@
+{
+ "guid": "65860252A17554C7",
+ "name": "ACE Medical Hitzones",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.3",
+   "needs": [
+    {
+     "guid": "60C4C12DAE90727B",
+     "name": "ACE Medical Core",
+     "version": "1.4.3"
+    },
+    {
+     "guid": "60C4CE4888FF4621",
+     "name": "ACE Core",
+     "version": "1.4.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 124,
+    "classes": 154,
+    "static_kb": 218,
+    "functions_types": 49,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 13,
+    "classes": 15,
+    "static_kb": 20,
+    "functions_types": 6,
+    "static_initializers": 2
+   },
+   "submissions": [
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 124,
+      "classes": 154,
+      "static_kb": 218,
+      "functions_types": 49,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 13,
+      "classes": 15,
+      "static_kb": 20,
+      "functions_types": 6,
+      "static_initializers": 2
+     },
+     "compile_ms": 11.1,
+     "world_load_ms": -256.4
+    }
+   ]
+  }
+ ]
+}

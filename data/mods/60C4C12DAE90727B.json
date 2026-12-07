@@ -1,0 +1,58 @@
+{
+ "guid": "60C4C12DAE90727B",
+ "name": "ACE Medical Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.3",
+   "needs": [
+    {
+     "guid": "60C4CE4888FF4621",
+     "name": "ACE Core",
+     "version": "1.4.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 111,
+    "classes": 139,
+    "static_kb": 198,
+    "functions_types": 43,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 50,
+    "classes": 52,
+    "static_kb": 76,
+    "functions_types": 14,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 111,
+      "classes": 139,
+      "static_kb": 198,
+      "functions_types": 43,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 50,
+      "classes": 52,
+      "static_kb": 76,
+      "functions_types": 14,
+      "static_initializers": 0
+     },
+     "compile_ms": 36.2,
+     "world_load_ms": 134.1
+    }
+   ]
+  }
+ ]
+}

@@ -12,7 +12,7 @@
      "version": "1.5.42"
     }
    ],
-   "status": "submitted",
+   "status": "confirmed",
    "values": {
     "script_files": 182,
     "classes": 264,
@@ -51,6 +51,30 @@
      },
      "compile_ms": 11.8,
      "world_load_ms": 9
+    },
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 182,
+      "classes": 264,
+      "static_kb": 357,
+      "functions_types": 74,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 60,
+      "classes": 66,
+      "static_kb": 92,
+      "functions_types": 16,
+      "static_initializers": 0
+     },
+     "compile_ms": 17.8,
+     "world_load_ms": -216.2
     }
    ]
   }

@@ -1,0 +1,63 @@
+{
+ "guid": "6A1AF6DD9938A580",
+ "name": "ACE Medical AI Dev",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.42",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 192,
+    "classes": 274,
+    "static_kb": 373,
+    "functions_types": 79,
+    "static_initializers": 15
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 10,
+    "static_kb": 16,
+    "functions_types": 5,
+    "static_initializers": 3
+   },
+   "submissions": [
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 192,
+      "classes": 274,
+      "static_kb": 373,
+      "functions_types": 79,
+      "static_initializers": 15
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 10,
+      "static_kb": 16,
+      "functions_types": 5,
+      "static_initializers": 3
+     },
+     "compile_ms": 35.9,
+     "world_load_ms": -92
+    }
+   ]
+  }
+ ]
+}

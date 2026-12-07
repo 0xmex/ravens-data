@@ -1,0 +1,58 @@
+{
+ "guid": "606C369BAC3F6CC3",
+ "name": "ACE Finger",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.3",
+   "needs": [
+    {
+     "guid": "60C4CE4888FF4621",
+     "name": "ACE Core",
+     "version": "1.4.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 73,
+    "classes": 104,
+    "static_kb": 153,
+    "functions_types": 34,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 12,
+    "classes": 17,
+    "static_kb": 31,
+    "functions_types": 5,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 16,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 73,
+      "classes": 104,
+      "static_kb": 153,
+      "functions_types": 34,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 12,
+      "classes": 17,
+      "static_kb": 31,
+      "functions_types": 5,
+      "static_initializers": 0
+     },
+     "compile_ms": 10.4,
+     "world_load_ms": -308.4
+    }
+   ]
+  }
+ ]
+}

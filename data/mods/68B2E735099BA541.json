@@ -1,0 +1,51 @@
+{
+ "guid": "68B2E735099BA541",
+ "name": "AI Using Stingers",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.38",
+   "status": "submitted",
+   "values": {
+    "script_files": 278,
+    "classes": 726,
+    "static_kb": 2180,
+    "functions_types": 406,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 278,
+    "classes": 726,
+    "static_kb": 2180,
+    "functions_types": 406,
+    "static_initializers": 2
+   },
+   "submissions": [
+    {
+     "issue": 6,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 278,
+      "classes": 726,
+      "static_kb": 2180,
+      "functions_types": 406,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 278,
+      "classes": 726,
+      "static_kb": 2180,
+      "functions_types": 406,
+      "static_initializers": 2
+     },
+     "compile_ms": 146.9,
+     "world_load_ms": 129.6
+    }
+   ]
+  }
+ ]
+}

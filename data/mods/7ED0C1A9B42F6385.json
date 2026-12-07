@@ -1,0 +1,51 @@
+{
+ "guid": "7ED0C1A9B42F6385",
+ "name": "Civilian Escort",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 5,
+    "static_kb": 16,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 5,
+    "static_kb": 16,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 6,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 2,
+      "classes": 5,
+      "static_kb": 16,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 5,
+      "static_kb": 16,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "compile_ms": 69.1,
+     "world_load_ms": -52
+    }
+   ]
+  }
+ ]
+}

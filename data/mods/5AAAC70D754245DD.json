@@ -1,0 +1,51 @@
+{
+ "guid": "5AAAC70D754245DD",
+ "name": "Server Admin Tools",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.7.1",
+   "status": "submitted",
+   "values": {
+    "script_files": 31,
+    "classes": 80,
+    "static_kb": 150,
+    "functions_types": 28,
+    "static_initializers": 3
+   },
+   "own": {
+    "script_files": 31,
+    "classes": 80,
+    "static_kb": 150,
+    "functions_types": 28,
+    "static_initializers": 3
+   },
+   "submissions": [
+    {
+     "issue": 6,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 31,
+      "classes": 80,
+      "static_kb": 150,
+      "functions_types": 28,
+      "static_initializers": 3
+     },
+     "own": {
+      "script_files": 31,
+      "classes": 80,
+      "static_kb": 150,
+      "functions_types": 28,
+      "static_initializers": 3
+     },
+     "compile_ms": 43.2,
+     "world_load_ms": 99.9
+    }
+   ]
+  }
+ ]
+}

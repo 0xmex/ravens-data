@@ -1,0 +1,58 @@
+{
+ "guid": "6A935A70063F13E8",
+ "name": "COE2 x Deko Hacking",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.21",
+   "needs": [
+    {
+     "guid": "6A89697B0864AC36",
+     "name": "Deko Hacking",
+     "version": "1.0.60"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 427,
+    "classes": 900,
+    "static_kb": 2214,
+    "functions_types": 435,
+    "static_initializers": 31
+   },
+   "own": {
+    "script_files": 342,
+    "classes": 615,
+    "static_kb": 1144,
+    "functions_types": 245,
+    "static_initializers": 23
+   },
+   "submissions": [
+    {
+     "issue": 6,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.8",
+     "values": {
+      "script_files": 427,
+      "classes": 900,
+      "static_kb": 2214,
+      "functions_types": 435,
+      "static_initializers": 31
+     },
+     "own": {
+      "script_files": 342,
+      "classes": 615,
+      "static_kb": 1144,
+      "functions_types": 245,
+      "static_initializers": 23
+     },
+     "compile_ms": 181.9,
+     "world_load_ms": -493.3
+    }
+   ]
+  }
+ ]
+}

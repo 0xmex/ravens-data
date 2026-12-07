@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 7,
+  "submissions": 8,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -1157,7 +1157,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.10",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -2191,6 +2191,29 @@
   }
  },
  {
+  "guid": "61B514B96692C049",
+  "name": "ConflictPVERemixedVanilla2.0",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.6.25",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 16,
+   "classes": 23,
+   "static_kb": 123,
+   "functions_types": 28,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 16,
+   "classes": 23,
+   "static_kb": 123,
+   "functions_types": 28,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "6A4F3EF9908A604F",
   "name": "Congos Tactical Graphics",
   "game_version": "1.9.0.42",
@@ -2412,6 +2435,29 @@
   }
  },
  {
+  "guid": "6954F3B92541BF37",
+  "name": "DWP_Weather",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 62,
+   "classes": 94,
+   "static_kb": 294,
+   "functions_types": 29,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 62,
+   "classes": 94,
+   "static_kb": 294,
+   "functions_types": 29,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "C88213484E2EEF83",
   "name": "Edelweiss Patches",
   "game_version": "1.9.0.42",
@@ -2455,6 +2501,29 @@
    "functions_types": 1,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "690F115FDD3D2A3A",
+  "name": "FarmaFields",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6A02B35D22BF34F1",
@@ -3573,6 +3642,36 @@
   }
  },
  {
+  "guid": "628729E87E79DA7F",
+  "name": "LinearConflictPVE",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.10",
+  "needs": [
+   {
+    "guid": "61B514B96692C049",
+    "name": "ConflictPVERemixedVanilla2.0",
+    "version": "2.6.25"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 29,
+   "classes": 42,
+   "static_kb": 174,
+   "functions_types": 46,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 13,
+   "classes": 19,
+   "static_kb": 51,
+   "functions_types": 18,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "64DE57C0A1601D14",
   "name": "Lunacy Audio",
   "game_version": "1.9.0.42",
@@ -4021,7 +4120,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.0",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 2,
    "classes": 3,
@@ -4127,6 +4226,56 @@
    "functions_types": 16,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "69E17553CC7F23BA",
+  "name": "PVE_Takistan",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61B514B96692C049",
+    "name": "ConflictPVERemixedVanilla2.0",
+    "version": "2.6.25"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "628729E87E79DA7F",
+    "name": "LinearConflictPVE",
+    "version": "1.5.10"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 31,
+   "classes": 45,
+   "static_kb": 312,
+   "functions_types": 47,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "6632F94B46173164",
@@ -4290,7 +4439,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4313,7 +4462,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4348,7 +4497,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 517,
    "classes": 1181,
@@ -5013,7 +5162,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 2,
    "classes": 3,
@@ -5050,6 +5199,51 @@
    "static_kb": 1606,
    "functions_types": 163,
    "static_initializers": 39
+  },
+  "ci": true
+ },
+ {
+  "guid": "61074E6967AF669F",
+  "name": "TC Bundeswehr Mod-Experimental",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.0.0",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 790,
+   "classes": 1945,
+   "static_kb": 5101,
+   "functions_types": 864,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 71,
+   "static_kb": 11,
+   "functions_types": 1,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -5238,7 +5432,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 263,
    "classes": 693,

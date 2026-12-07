@@ -1,0 +1,73 @@
+{
+ "guid": "61074E6967AF669F",
+ "name": "TC Bundeswehr Mod-Experimental",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "3.0.0",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5281"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 790,
+    "classes": 1945,
+    "static_kb": 5101,
+    "functions_types": 864,
+    "static_initializers": 49
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 71,
+    "static_kb": 11,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 13,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 790,
+      "classes": 1945,
+      "static_kb": 5101,
+      "functions_types": 864,
+      "static_initializers": 49
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 71,
+      "static_kb": 11,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 392.2,
+     "world_load_ms": -206.3
+    }
+   ]
+  }
+ ]
+}

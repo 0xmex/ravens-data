@@ -68,6 +68,229 @@
      "world_load_ms": 1958.1
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.12",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "3B8081D9CAD979D2",
+     "name": "WCS_RHS_Scopes",
+     "version": "9.1.1"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.3.0"
+    },
+    {
+     "guid": "5D0551624969C92E",
+     "name": "Zeliks Character",
+     "version": "1.1.21"
+    },
+    {
+     "guid": "5E8CA06EE59E7F13",
+     "name": "Prontos Brit Kit",
+     "version": "1.2.66"
+    },
+    {
+     "guid": "606B100247F5C709",
+     "name": "Bacon Loadout Editor",
+     "version": "1.9.0"
+    },
+    {
+     "guid": "607890C143259412",
+     "name": "Bundeswehr Equipment - Stable",
+     "version": "3.0.0"
+    },
+    {
+     "guid": "6152CB0BD0684837",
+     "name": "WCS_Clothing",
+     "version": "9.1.1"
+    },
+    {
+     "guid": "615806DC6C57AF02",
+     "name": "WCS_NATO",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "615818DA7C0343FD",
+     "name": "WCS_RU",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "616D46068078051D",
+     "name": "IR Laser Light Show",
+     "version": "0.1.15"
+    },
+    {
+     "guid": "61C74A8B647617DA",
+     "name": "WCS_Attachments",
+     "version": "9.1.1"
+    },
+    {
+     "guid": "624702ECDEC10628",
+     "name": "Prontos L403A1",
+     "version": "1.0.21"
+    },
+    {
+     "guid": "629929B931C6E4C8",
+     "name": "GFO - Group Flag Overhaul",
+     "version": "1.0.4"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "62A668F513428630",
+     "name": "WCS_Scopes",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "631A9C6C92283C44",
+     "name": "Pronto Hub",
+     "version": "1.0.101"
+    },
+    {
+     "guid": "631C3C1AEE9C90BC",
+     "name": "WCS_Sounds",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "6453312931757090",
+     "name": "Midnights Equipment",
+     "version": "1.1.75"
+    },
+    {
+     "guid": "64656BF043969017",
+     "name": "Prontos Attachments",
+     "version": "1.0.21"
+    },
+    {
+     "guid": "65117E01FC88FE08",
+     "name": "RTG Armbands",
+     "version": "1.0.5"
+    },
+    {
+     "guid": "652C4AE57E042BFA",
+     "name": "Midnight Core",
+     "version": "2.0.31"
+    },
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65CF7AE8574E06D2",
+     "name": "WCS_Weapons",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "65F929DF622BAD50",
+     "name": "WCS_RHS_Weapons",
+     "version": "9.1.1"
+    },
+    {
+     "guid": "6602C1EC7E5A4A87",
+     "name": "WCS_Clothing_Assets",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "68577A6878A7ECAC",
+     "name": "Goliaths DiveSuit",
+     "version": "1.0.15"
+    },
+    {
+     "guid": "68F006D910E7546F",
+     "name": "WCS_Weapon_Scripts",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "6A6509AC32B5A49A",
+     "name": "Minnesinger Clothes",
+     "version": "0.9.11"
+    },
+    {
+     "guid": "6A717EEA63A35E67",
+     "name": "WCS_RHS_Attachments",
+     "version": "9.0.2"
+    },
+    {
+     "guid": "6AAE2A3269AD5C39",
+     "name": "WCS_RHS_Sounds",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "6AAEEB19367529A1",
+     "name": "WCS_RHS_Clothing",
+     "version": "9.1.1"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5281"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 1308,
+    "classes": 3578,
+    "static_kb": 7942,
+    "functions_types": 1300,
+    "static_initializers": 87
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 43,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 19,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 1308,
+      "classes": 3578,
+      "static_kb": 7942,
+      "functions_types": 1300,
+      "static_initializers": 87
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 43,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 684.3,
+     "world_load_ms": 1759.2
+    }
+   ]
   }
  ]
 }

@@ -42,6 +42,64 @@
      "world_load_ms": 1000.7
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "2E9A9A2776A918B1",
+     "name": "Arabic Voices",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "64CEC8E005828E5D",
+     "name": "Middle East Insurgents",
+     "version": "1.3.5"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 7,
+    "classes": 16,
+    "static_kb": 42,
+    "functions_types": 8,
+    "static_initializers": 77
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 7,
+    "static_kb": 29,
+    "functions_types": 6,
+    "static_initializers": 77
+   },
+   "submissions": [
+    {
+     "issue": 19,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 7,
+      "classes": 16,
+      "static_kb": 42,
+      "functions_types": 8,
+      "static_initializers": 77
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 7,
+      "static_kb": 29,
+      "functions_types": 6,
+      "static_initializers": 77
+     },
+     "compile_ms": -45,
+     "world_load_ms": 1253.2
+    }
+   ]
   }
  ]
 }

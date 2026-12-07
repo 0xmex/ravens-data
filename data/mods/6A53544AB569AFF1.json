@@ -1,0 +1,52 @@
+{
+ "guid": "6A53544AB569AFF1",
+ "name": "DEVO Discord Status",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.1.6",
+   "built_for": "1.8.0.13",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 4,
+    "static_kb": 21,
+    "functions_types": 4,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 4,
+    "static_kb": 21,
+    "functions_types": 4,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 19,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 2,
+      "classes": 4,
+      "static_kb": 21,
+      "functions_types": 4,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 4,
+      "static_kb": 21,
+      "functions_types": 4,
+      "static_initializers": 0
+     },
+     "compile_ms": -66.6,
+     "world_load_ms": 1214.5
+    }
+   ]
+  }
+ ]
+}

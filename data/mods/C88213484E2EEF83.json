@@ -42,6 +42,69 @@
      "world_load_ms": 2322.2
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.3.0"
+    },
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 156,
+    "classes": 389,
+    "static_kb": 1009,
+    "functions_types": 157,
+    "static_initializers": 5
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 2,
+    "static_kb": 2,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 19,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 156,
+      "classes": 389,
+      "static_kb": 1009,
+      "functions_types": 157,
+      "static_initializers": 5
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 2,
+      "static_kb": 2,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 54.1,
+     "world_load_ms": 1799.7
+    }
+   ]
   }
  ]
 }

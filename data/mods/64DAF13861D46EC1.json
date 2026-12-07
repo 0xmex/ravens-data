@@ -1,0 +1,104 @@
+{
+ "guid": "64DAF13861D46EC1",
+ "name": "Bundeswehr Soldat Spawn US",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.2.1.202",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5281"
+    },
+    {
+     "guid": "607890C143259412",
+     "name": "Bundeswehr Equipment - Stable",
+     "version": "3.0.0"
+    },
+    {
+     "guid": "615806DC6C57AF02",
+     "name": "WCS_NATO",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "615818DA7C0343FD",
+     "name": "WCS_RU",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "62A668F513428630",
+     "name": "WCS_Scopes",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "631C3C1AEE9C90BC",
+     "name": "WCS_Sounds",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "68F006D910E7546F",
+     "name": "WCS_Weapon_Scripts",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5281"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 849,
+    "classes": 2353,
+    "static_kb": 5270,
+    "functions_types": 884,
+    "static_initializers": 49
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 19,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.11",
+     "values": {
+      "script_files": 849,
+      "classes": 2353,
+      "static_kb": 5270,
+      "functions_types": 884,
+      "static_initializers": 49
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 324.7,
+     "world_load_ms": 1244.4
+    }
+   ]
+  }
+ ]
+}

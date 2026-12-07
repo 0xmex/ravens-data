@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 10,
+  "submissions": 11,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -20,7 +20,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.38",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 16,
    "classes": 33,
@@ -1990,7 +1990,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.10",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -2419,6 +2419,61 @@
   }
  },
  {
+  "guid": "6511448D5CB9B192",
+  "name": "Bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.1",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "607890C143259412",
+    "name": "Bundeswehr Equipment - Stable",
+    "version": "3.0.0"
+   },
+   {
+    "guid": "60D23A92813D0C8E",
+    "name": "Country Flag Patches",
+    "version": "1.0.22"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 790,
+   "classes": 1945,
+   "static_kb": 5101,
+   "functions_types": 864,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AE14516F96A47F2",
   "name": "Bundeswehr Dingo to US ARMY",
   "game_version": "1.9.0.42",
@@ -2475,8 +2530,8 @@
     "version": "0.17.5281"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "differs",
+  "submissions": 2,
   "values": {
    "script_files": 790,
    "classes": 1945,
@@ -3139,6 +3194,46 @@
   "ci": true
  },
  {
+  "guid": "60D23A92813D0C8E",
+  "name": "Country Flag Patches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "61F3A9C24D7B80E5",
   "name": "CPO Frontline PvE",
   "game_version": "1.9.0.42",
@@ -3481,12 +3576,42 @@
   "ci": true
  },
  {
+  "guid": "696D29B3B4F32E2A",
+  "name": "EoH Takistan - Poppy Field",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "needs": [
+   {
+    "guid": "690F115FDD3D2A3A",
+    "name": "FarmaFields",
+    "version": "1.0.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "690F115FDD3D2A3A",
   "name": "FarmaFields",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.1",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4005,8 +4130,8 @@
   "name": "GRS - Dev Framework",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.56",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 32,
    "classes": 41,
@@ -4020,7 +4145,8 @@
    "static_kb": 89,
    "functions_types": 17,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6515672F96701110",
@@ -4034,8 +4160,8 @@
     "version": "1.0.56"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -4049,7 +4175,8 @@
    "static_kb": 5,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "651834C8D77BF86B",
@@ -4073,8 +4200,8 @@
     "version": "1.0.56"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 35,
    "classes": 101,
@@ -4088,7 +4215,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "657B064AE0E231DF",
@@ -4102,8 +4230,8 @@
     "version": "1.0.56"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 34,
    "classes": 43,
@@ -4117,7 +4245,8 @@
    "static_kb": 5,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "6A4C66E4F04065A3",
@@ -4725,6 +4854,36 @@
   "name": "Lunacy Audio",
   "game_version": "1.9.0.42",
   "mod_version": "2.2.0",
+  "status": "confirmed",
+  "submissions": 2,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "650F545AB9B7E3CD",
+  "name": "Lunacy Overdrive",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "needs": [
+   {
+    "guid": "64DE57C0A1601D14",
+    "name": "Lunacy Audio",
+    "version": "2.2.0"
+   }
+  ],
   "status": "submitted",
   "submissions": 1,
   "values": {
@@ -4740,7 +4899,8 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
-  }
+  },
+  "ci": true
  },
  {
   "guid": "686AC479236F235D",
@@ -5241,7 +5401,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.1.0",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 2,
    "classes": 3,
@@ -5465,6 +5625,41 @@
   }
  },
  {
+  "guid": "685AEB9991A56FC2",
+  "name": "RBR Lunacy Audio Adjustments",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "needs": [
+   {
+    "guid": "64DE57C0A1601D14",
+    "name": "Lunacy Audio",
+    "version": "2.2.0"
+   },
+   {
+    "guid": "650F545AB9B7E3CD",
+    "name": "Lunacy Overdrive",
+    "version": "1.0.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "631CD0023FD58D35",
   "name": "Realism Overhaul - AI",
   "game_version": "1.9.0.42",
@@ -5493,7 +5688,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "2.3.9",
   "status": "confirmed",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 47,
    "classes": 74,
@@ -5629,7 +5824,30 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "ACCE55EDFACE4201",
+  "name": "RHS - Content Pack 01 Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5312",
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -5652,7 +5870,30 @@
   "game_version": "1.9.0.42",
   "mod_version": "0.17.5281",
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "B00BFACE420DABE1",
+  "name": "RHS - Content Pack 02 Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5312",
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -5687,7 +5928,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 517,
    "classes": 1181,
@@ -5701,6 +5942,124 @@
    "static_kb": 3059,
    "functions_types": 489,
    "static_initializers": 49
+  },
+  "ci": true
+ },
+ {
+  "guid": "5CF4A61BE1D960C6",
+  "name": "RHS - Status Quo Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5312",
+  "needs": [
+   {
+    "guid": "ACCE55EDFACE4201",
+    "name": "RHS - Content Pack 01 Dev",
+    "version": "0.17.5312"
+   },
+   {
+    "guid": "B00BFACE420DABE1",
+    "name": "RHS - Content Pack 02 Dev",
+    "version": "0.17.5312"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 552,
+   "classes": 1255,
+   "static_kb": 3541,
+   "functions_types": 552,
+   "static_initializers": 57
+  },
+  "own": {
+   "script_files": 552,
+   "classes": 1255,
+   "static_kb": 3541,
+   "functions_types": 552,
+   "static_initializers": 57
+  },
+  "ci": true
+ },
+ {
+  "guid": "5E58A3FB8CE68CBB",
+  "name": "RHS TerraCore2",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.1.35",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A547BE1D26B67E3",
+  "name": "RHS X GRS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.70"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.45"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 552,
+   "classes": 1282,
+   "static_kb": 3157,
+   "functions_types": 504,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -5872,6 +6231,46 @@
    "static_kb": 0,
    "functions_types": 58,
    "static_initializers": 16
+  },
+  "ci": true
+ },
+ {
+  "guid": "6874162B316B93D2",
+  "name": "Schulterklappen Bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.10",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 517,
+   "classes": 1181,
+   "static_kb": 3059,
+   "functions_types": 489,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -6398,7 +6797,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 2,
    "classes": 3,
@@ -6411,6 +6810,111 @@
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "66BF2B0C3EA6BC9B",
+  "name": "Takistan Plus",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.2.14",
+  "needs": [
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "690F115FDD3D2A3A",
+    "name": "FarmaFields",
+    "version": "1.0.1"
+   },
+   {
+    "guid": "696D29B3B4F32E2A",
+    "name": "EoH Takistan - Poppy Field",
+    "version": "1.0.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 4,
+   "classes": 6,
+   "static_kb": 147,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 10,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "696D0A6913DA76A7",
+  "name": "Takistan Plus Navmesh \u0026 GM",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "needs": [
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "66BF2B0C3EA6BC9B",
+    "name": "Takistan Plus",
+    "version": "1.2.14"
+   },
+   {
+    "guid": "690F115FDD3D2A3A",
+    "name": "FarmaFields",
+    "version": "1.0.1"
+   },
+   {
+    "guid": "696D29B3B4F32E2A",
+    "name": "EoH Takistan - Poppy Field",
+    "version": "1.0.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 5,
+   "classes": 7,
+   "static_kb": 147,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 1,
    "static_initializers": 0
   },
   "ci": true
@@ -6669,7 +7173,7 @@
   "game_version": "1.9.0.42",
   "mod_version": "9.1.2",
   "status": "confirmed",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 263,
    "classes": 693,

@@ -5,7 +5,7 @@
   {
    "game_version": "1.9.0.42",
    "mod_version": "1.0.56",
-   "status": "submitted",
+   "status": "confirmed",
    "values": {
     "script_files": 32,
     "classes": 41,
@@ -44,6 +44,30 @@
      },
      "compile_ms": 23.2,
      "world_load_ms": -744.4
+    },
+    {
+     "issue": 15,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-07",
+     "added": "2026-12-07",
+     "platform": "linux",
+     "muninn": "0.11.9",
+     "values": {
+      "script_files": 32,
+      "classes": 41,
+      "static_kb": 89,
+      "functions_types": 17,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 32,
+      "classes": 41,
+      "static_kb": 89,
+      "functions_types": 17,
+      "static_initializers": 0
+     },
+     "compile_ms": 104.7,
+     "world_load_ms": -113
     }
    ]
   }

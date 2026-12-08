@@ -278,7 +278,7 @@ function drawHowto() {
   const rename = howto.os === "windows" ? `Rename-Item ${file} muninn.exe` : `mv ${file} muninn && chmod +x muninn`;
   const run = howto.os === "windows" ? ".\\muninn.exe" : "./muninn";
   const p1 = el("p", "", "1. Download ");
-  const a = el("a", "", file); a.href = howto.version ? `https://github.com/ravens-arma/ravens/releases/download/v${v}/${file}` : rel;
+  const a = el("a", "", file); a.href = howto.version ? `https://github.com/ravens-arma/ravens/releases/download/${howto.tag}/${file}` : rel;
   p1.append(a, ` into a folder with enough free space: the server downloads your modset's mods there (often tens of GB),
     and Muninn removes them at the end. Open ${howto.os === "windows" ? "PowerShell" : "a terminal"} in that folder.`);
   box.append(p1);
@@ -286,7 +286,7 @@ function drawHowto() {
   const hash = howto.digests[file];
   const p2 = el("p", "", "2. Check that the file is the one the release built, before you run it. ");
   const sums = el("a", "", "SHA256SUMS"); sums.href = howto.sums || rel;
-  const relPage = el("a", "", "release page"); relPage.href = howto.version ? `https://github.com/ravens-arma/ravens/releases/tag/v${v}` : rel;
+  const relPage = el("a", "", "release page"); relPage.href = howto.version ? `https://github.com/ravens-arma/ravens/releases/tag/${howto.tag}` : rel;
   if (hash) {
     p2.append("The SHA-256 below is the one GitHub reports for this file of the ", relPage, ", the same as in its ", sums,
       " (written by the release workflow when it built the file). The command must print ",
@@ -331,8 +331,11 @@ for (const b of document.querySelectorAll(".tabs button")) b.addEventListener("c
 drawHowto();
 fetch("https://api.github.com/repos/ravens-arma/ravens/releases/latest").then((r) => r.ok ? r.json() : null)
   .then((r) => {
-    if (!r || !/^v\d/.test(r.tag_name)) return;
-    howto.version = r.tag_name.slice(1);
+    // tags: muninn-v<version> since Muninn and Huginn have their own versions (0.11.21), v<version> before
+    const m = r && /^(?:muninn-)?v(\d[\w.]*)$/.exec(r.tag_name);
+    if (!m) return;
+    howto.version = m[1];
+    howto.tag = r.tag_name;
     for (const a of r.assets || []) {
       if (a.name === "SHA256SUMS") howto.sums = a.browser_download_url;
       if (/^sha256:[0-9a-f]{64}$/.test(a.digest || "")) howto.digests[a.name] = a.digest.slice(7);

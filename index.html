@@ -73,7 +73,7 @@
 <main>
   <h1>Ravens data</h1>
   <p>What Arma Reforger mods cost under the two script limits all scripts of a server share, measured by admins with
-    <a href="https://github.com/0xmex/ravens">Muninn</a> (<code>muninn initcost -alone -limits</code>): each mod's own
+    <a href="https://github.com/ravens-arma/ravens">Muninn</a> (<code>muninn initcost -alone -limits</code>): each mod's own
     share, and the mod with the mods it needs against a server without mods. A mod that takes a large share leaves less room for the others; when
     the room runs out, the server fails with <em>Too many instructions</em> or crashes in <em>#InitGlobals</em>.</p>
   <details class="why">
@@ -95,14 +95,14 @@
       <a href="https://reforger.armaplatform.com/workshop/B8ED52DBF80F518C">InitGlobals Budget Fix</a>, mods that moved
       their statics out of the shared init (<a href="https://github.com/propst-design/ArmaCommanderReforger/pull/185">ArmaCommanderReforger PR #185</a>,
       <a href="https://github.com/Life-Framework/Life-Framework/issues/2756">Life-Framework issue #2756</a>), and
-      <a href="https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">our own measurements</a>. Details: <a href="https://github.com/0xmex/ravens-data#the-problem">README</a> and
-      <a href="https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">Ravens design notes</a>.</p>
+      <a href="https://github.com/ravens-arma/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">our own measurements</a>. Details: <a href="https://github.com/ravens-arma/ravens-data#the-problem">README</a> and
+      <a href="https://github.com/ravens-arma/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026">Ravens design notes</a>.</p>
   </details>
   <details class="why" id="help">
     <summary>How can I help? Measure your mods and submit them</summary>
     <p>On a PC with the free <b>Arma Reforger Server</b> (Steam, Library, Tools), Muninn starts the server with each mod
       of your config and measures what it takes. At the end it asks whether to submit and opens the filled-in
-      <a href="https://github.com/0xmex/ravens-data/issues/new?template=submit.yml">form</a>; you check it and submit it
+      <a href="https://github.com/ravens-arma/ravens-data/issues/new?template=submit.yml">form</a>; you check it and submit it
       with your GitHub account. Muninn itself sends nothing.</p>
     <div class="tabs" role="tablist" aria-label="Your system">
       <button type="button" role="tab" data-os="windows">Windows</button>
@@ -132,7 +132,7 @@
       <span class="st differs">differs</span> measurements disagree (never averaged; open the history);
       <span class="st withdrawn">withdrawn</span> taken back by the maintainer because it was shown wrong (kept as history,
       shown with "all mod versions"). <span class="ci">ci</span> measured by the
-      <a href="https://github.com/0xmex/ravens-data/tree/main/.github/workflows">measuring workflow</a>; the maintainer
+      <a href="https://github.com/ravens-arma/ravens-data/tree/main/.github/workflows">measuring workflow</a>; the maintainer
       reviews each run before it is filed, and it cannot confirm itself.
       The measurement is exact, so a key (game version, mod version, versions of the mods it needs) has one right value;
       only the order the server loads the mods in can move it a little (a few K, one unit), so Muninn 0.11.12 and later
@@ -244,7 +244,7 @@ function draw() {
     }
     for (const v of [r.files, r.static]) tr.append(v === null ? el("td", "num muted", "–") : el("td", "num", num(v)));
     const st = el("td"); const h = el("a", "st " + r.status, `${r.status} (${r.submissions})`);
-    h.href = `https://github.com/0xmex/ravens-data/blob/main/data/mods/${r.guid}.json`; h.title = "history of all measurements";
+    h.href = `https://github.com/ravens-arma/ravens-data/blob/main/data/mods/${r.guid}.json`; h.title = "history of all measurements";
     st.append(h);
     if (r.ci) { const c = el("span", "ci", "ci"); c.title = "measured by the measuring workflow (reviewed by the maintainer before filing)"; st.append(" ", c); }
     tr.append(st);
@@ -265,11 +265,11 @@ function drawHowto() {
   for (const b of document.querySelectorAll(".tabs button")) b.setAttribute("aria-selected", b.dataset.os === howto.os);
   const box = $("howto"); box.textContent = "";
   const v = howto.version || "<version>";
-  const rel = "https://github.com/0xmex/ravens/releases/latest";
+  const rel = "https://github.com/ravens-arma/ravens/releases/latest";
   if (howto.os === "mac") {
     const p = el("p", "", "The Arma Reforger dedicated server exists for Windows and Linux only, so a Mac cannot measure. " +
       "You can still analyse your server's logs on the ");
-    const m = el("a", "", "Muninn page"); m.href = "https://0xmex.github.io/ravens/";
+    const m = el("a", "", "Muninn page"); m.href = "https://ravens-arma.github.io/ravens/";
     p.append(m, "; to measure, use a Windows or Linux PC.");
     box.append(p);
     return;
@@ -278,7 +278,7 @@ function drawHowto() {
   const rename = howto.os === "windows" ? `Rename-Item ${file} muninn.exe` : `mv ${file} muninn && chmod +x muninn`;
   const run = howto.os === "windows" ? ".\\muninn.exe" : "./muninn";
   const p1 = el("p", "", "1. Download ");
-  const a = el("a", "", file); a.href = howto.version ? `https://github.com/0xmex/ravens/releases/download/v${v}/${file}` : rel;
+  const a = el("a", "", file); a.href = howto.version ? `https://github.com/ravens-arma/ravens/releases/download/v${v}/${file}` : rel;
   p1.append(a, ` into a folder with enough free space: the server downloads your modset's mods there (often tens of GB),
     and Muninn removes them at the end. Open ${howto.os === "windows" ? "PowerShell" : "a terminal"} in that folder.`);
   box.append(p1);
@@ -286,7 +286,7 @@ function drawHowto() {
   const hash = howto.digests[file];
   const p2 = el("p", "", "2. Check that the file is the one the release built, before you run it. ");
   const sums = el("a", "", "SHA256SUMS"); sums.href = howto.sums || rel;
-  const relPage = el("a", "", "release page"); relPage.href = howto.version ? `https://github.com/0xmex/ravens/releases/tag/v${v}` : rel;
+  const relPage = el("a", "", "release page"); relPage.href = howto.version ? `https://github.com/ravens-arma/ravens/releases/tag/v${v}` : rel;
   if (hash) {
     p2.append("The SHA-256 below is the one GitHub reports for this file of the ", relPage, ", the same as in its ", sums,
       " (written by the release workflow when it built the file). The command must print ",
@@ -329,7 +329,7 @@ function drawHowto() {
 }
 for (const b of document.querySelectorAll(".tabs button")) b.addEventListener("click", () => { howto.os = b.dataset.os; drawHowto(); });
 drawHowto();
-fetch("https://api.github.com/repos/0xmex/ravens/releases/latest").then((r) => r.ok ? r.json() : null)
+fetch("https://api.github.com/repos/ravens-arma/ravens/releases/latest").then((r) => r.ok ? r.json() : null)
   .then((r) => {
     if (!r || !/^v\d/.test(r.tag_name)) return;
     howto.version = r.tag_name.slice(1);

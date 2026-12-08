@@ -47,7 +47,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p /tmp/muninn && cd /tmp/muninn
-          gh release download --repo 0xmex/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
+          gh release download --repo ravens-arma/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
           sha256sum --check --ignore-missing SHA256SUMS
           mv muninn-*-linux-amd64 muninn && chmod +x muninn && ./muninn version
 
@@ -102,7 +102,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p /tmp/muninn && cd /tmp/muninn
-          gh release download --repo 0xmex/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
+          gh release download --repo ravens-arma/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
           sha256sum --check --ignore-missing SHA256SUMS
           mv muninn-*-linux-amd64 muninn && chmod +x muninn && ./muninn version
 

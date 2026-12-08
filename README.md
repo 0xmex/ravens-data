@@ -1,7 +1,7 @@
 # Ravens data
 
 What Arma Reforger mods cost under the two script limits all scripts of a server share, measured by server admins
-with [Muninn](https://github.com/0xmex/ravens) and collected here. The table: **https://0xmex.github.io/ravens-data/**
+with [Muninn](https://github.com/ravens-arma/ravens) and collected here. The table: **https://ravens-arma.github.io/ravens-data/**
 
 ## The problem
 
@@ -41,7 +41,7 @@ start any more, about 30 starts of a few seconds in a binary search. Measured on
 - **The number of `Too many instructions` lines** says how much did not fit, but not in a fixed unit; the probe
   measurement does.
 
-The method and every measurement: [DESIGN.md, "Script limits"](https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026).
+The method and every measurement: [DESIGN.md, "Script limits"](https://github.com/ravens-arma/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026).
 
 ## Sources
 
@@ -52,14 +52,14 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
   statics of 223 vanilla scripts to first use to free room; reports a 112-mod list "over the limit by about 74 units".
 - Mods that moved their statics out of the shared init: [ArmaCommanderReforger PR #185](https://github.com/propst-design/ArmaCommanderReforger/pull/185),
   [Life-Framework issue #2756](https://github.com/Life-Framework/Life-Framework/issues/2756).
-- [Our own measurements](https://github.com/0xmex/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026) with [Muninn](https://github.com/0xmex/ravens) (`muninn initcost -limits`),
+- [Our own measurements](https://github.com/ravens-arma/ravens/blob/main/docs/DESIGN.md#script-limits-6-december-2026) with [Muninn](https://github.com/ravens-arma/ravens) (`muninn initcost -limits`),
   repeatable on any machine.
 
 ## How a value gets here
 
 1. An admin measures on their own machine: `muninn initcost -config config.json -alone -limits` (or
    `-mods <GUID>,<GUID>`). Each mod is started with only the mods it needs and compared with a start without mods.
-2. At the end Muninn asks whether to submit and opens the [issue form](https://github.com/0xmex/ravens-data/issues/new?template=submit.yml)
+2. At the end Muninn asks whether to submit and opens the [issue form](https://github.com/ravens-arma/ravens-data/issues/new?template=submit.yml)
    filled in. The admin checks it and submits it under their own GitHub account.
 3. A GitHub Action checks it with `muninn data add` (schema, plausible values, nothing like a path or server
    address), files it into `data/`, replies with each mod's status and closes the issue.

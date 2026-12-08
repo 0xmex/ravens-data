@@ -1,7 +1,8 @@
 name: Withdraw a measurement
 
 # The maintainer takes back every submission of an issue with a comment on it:
-#   /withdraw <reason>
+#   /withdraw <reason>          every submission of the issue
+#   /withdraw <GUID> <reason>   only that mod's submissions (the issue's other mods stay)
 # Muninn (muninn data withdraw) marks them withdrawn with the reason: they stay in the history and count nothing.
 # Only the repository owner's comments are acted on; the comment text reaches Muninn only as an environment variable.
 
@@ -43,8 +44,15 @@ jobs:
           ISSUE: ${{ github.event.issue.number }}
         run: |
           reason=$(printf '%s' "$COMMENT" | head -n 1 | sed -e 's#^/withdraw[[:space:]]*##')
+          # "/withdraw <GUID> <reason>" takes back only that mod's submissions (Muninn 0.11.22 and later)
+          mod=()
+          first=${reason%%[[:space:]]*}
+          if [[ "$first" =~ ^[0-9A-Fa-f]{16}$ ]]; then
+            mod=(-mod "$first")
+            reason=$(printf '%s' "${reason#"$first"}" | sed -e 's#^[[:space:]]*##')
+          fi
           set +e
-          /tmp/muninn/muninn data withdraw -data data -issue "$ISSUE" -reason "$reason" -reply /tmp/reply.md
+          /tmp/muninn/muninn data withdraw -data data -issue "$ISSUE" "${mod[@]}" -reason "$reason" -reply /tmp/reply.md
           echo "status=$?" >> "$GITHUB_OUTPUT"
 
       - name: Commit
@@ -55,7 +63,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git commit -m "data: withdraw the measurements from #$ISSUE"
+          git commit -m "data: withdraw measurements from #$ISSUE"
           git push || { git pull --rebase && git push; }
 
       - name: Reply

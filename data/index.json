@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 16,
+  "submissions": 17,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -5774,6 +5774,29 @@
    "static_initializers": 0
   },
   "ci": true
+ },
+ {
+  "guid": "6B0B5C75E278A8F2",
+  "name": "Huginn - Ravens Server Monitor",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.9.0",
+  "built_for": "unknown",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 12,
+   "classes": 14,
+   "static_kb": 64,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 12,
+   "classes": 14,
+   "static_kb": 64,
+   "functions_types": 10,
+   "static_initializers": 0
+  }
  },
  {
   "guid": "6AD7687665EA87C1",

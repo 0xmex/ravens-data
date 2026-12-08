@@ -1,0 +1,52 @@
+{
+ "guid": "6B0B5C75E278A8F2",
+ "name": "Huginn - Ravens Server Monitor",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.9.0",
+   "built_for": "unknown",
+   "status": "submitted",
+   "values": {
+    "script_files": 12,
+    "classes": 14,
+    "static_kb": 64,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 12,
+    "classes": 14,
+    "static_kb": 64,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 23,
+     "by": "0xmex",
+     "measured": "2026-12-08",
+     "added": "2026-12-08",
+     "platform": "linux",
+     "muninn": "0.11.21",
+     "values": {
+      "script_files": 12,
+      "classes": 14,
+      "static_kb": 64,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 12,
+      "classes": 14,
+      "static_kb": 64,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "compile_ms": 52.8,
+     "world_load_ms": -1143.3
+    }
+   ]
+  }
+ ]
+}

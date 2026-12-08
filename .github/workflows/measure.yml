@@ -70,8 +70,12 @@ jobs:
         run: |
           flags=""
           if [ "$ALL" = "true" ] || [ "$BUILD" != "$(cat ci/server-build 2>/dev/null)" ]; then flags="-all"; fi
-          /tmp/muninn/muninn data watch -watchlist watchlist.json -index data/index.json $flags -o /tmp/plan.json
-          echo "groups=$(jq -c '[.groups[] | {id, mods}]' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
+          # measurement requests (ci/requests.json, from request.yml): the ones due in this run become groups r1, r2, …
+          # pinned to their versions; Muninn marks them planned in the queue file, committed below
+          queue=""
+          if /tmp/muninn/muninn data 2>&1 | grep -q -- '-queue'; then queue="-queue ci/requests.json -rules ci/rules.json"; fi
+          /tmp/muninn/muninn data watch -watchlist watchlist.json -index data/index.json $flags $queue -o /tmp/plan.json
+          echo "groups=$(jq -c '[.groups[] | {id, mods, issues: (.issues // [])}]' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
           echo "count=$(jq '.groups | length' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
           {
             echo "### Plan"
@@ -80,6 +84,13 @@ jobs:
             jq -r '(.left_out // [])[] | "- left out: \(.)"' /tmp/plan.json
             jq -r '(.errors // [])[] | "- error: \(.)"' /tmp/plan.json
           } >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$queue" ] && ! git diff --quiet ci/requests.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ci/requests.json
+            git commit -m "ci: requests planned"
+            for i in 1 2 3; do git push && break; git pull --rebase; done
+          fi
 
   measure:
     needs: plan
@@ -131,10 +142,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GROUP: ${{ matrix.group.id }}
+          ISSUES: ${{ join(matrix.group.issues, ' #') }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           game=$(jq -r .game_version "$HOME/out/initcost.json")
           {
+            if [ -n "$ISSUES" ]; then echo "Requested in #$ISSUES."; echo; fi
             echo "Measured by the [measuring workflow]($RUN), group $GROUP. **Review before filing**: the label"
             echo "\`measurement\` files it, closing the issue drops it."
             echo

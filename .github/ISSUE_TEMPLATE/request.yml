@@ -1,0 +1,32 @@
+name: Request a measurement
+description: Ask for the mods of your modset to be measured on GitHub, in the versions your server runs.
+title: "Measurement request"
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easiest way: drop your server's `config.json` on [Muninn's page](https://ravens-arma.github.io/ravens/)
+        (tab "Measure modset", the file stays in your browser) and click "Have GitHub measure it": it fills in this
+        form. Or list the mods by hand below.
+
+        Each mod version is measured once, whoever asks: a version already in the data is answered at once with its
+        results, one already waiting keeps its place. The rules (mods per run, waiting time, requests per week) are
+        in [ci/rules.json](https://github.com/ravens-arma/ravens-data/blob/main/ci/rules.json). A first request
+        waits for a maintainer's approval.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods
+      description: "One mod per line: `GUID` (the newest version) or `GUID version`. Text after # is ignored."
+      placeholder: |
+        595F2BF2F44836FB 0.17.5281   # RHS - Status Quo
+        5D0551624969C92E
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional.

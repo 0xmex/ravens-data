@@ -1,0 +1,15 @@
+{
+ "notes": [
+  "Rules for measurement requests (issues with the label request), read by muninn data request and data watch.",
+  "A run is the daily measuring workflow (run_at, UTC). Requested mods share a run up to mods_per_run mods and",
+  "gb_per_run of downloads (with what they need); a mod that would wait more than max_wait_runs runs is not queued,",
+  "the reply then says how to measure it yourself. Maintainers have no weekly limit."
+ ],
+ "mods_per_run": 60,
+ "gb_per_run": 60,
+ "max_wait_runs": 7,
+ "mods_per_request": 300,
+ "requests_per_week": 2,
+ "run_at": "04:17",
+ "maintainers": ["0xmex"]
+}

@@ -1,0 +1,98 @@
+name: Measurement request
+# Answers an issue with the label "request" (form request.yml): muninn data request queues the mod versions the data
+# lacks, within ci/rules.json, writes ci/requests.json and the reply; the measuring workflow takes the queue run by
+# run. A user's first request waits until a maintainer adds the label "approved".
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+# No concurrency group: GitHub cancels pending runs of a group, so requests opened together would be lost. Each run
+# answers on the newest ci/requests.json instead and starts over when its push collides with another run's.
+
+jobs:
+  request:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'request') && github.event.issue.state == 'open' &&
+      (github.event.action == 'opened' || github.event.label.name == 'approved')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Approved?
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTION: ${{ github.event.action }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          ASSOCIATION: ${{ github.event.issue.author_association }}
+          SENDER: ${{ github.event.sender.login }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          ok=false
+          if [ "$ACTION" = labeled ]; then
+            perm=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$SENDER/permission" --jq .permission 2>/dev/null || echo none)
+            case "$perm" in admin|maintain|write) ok=true ;; *) echo "label by $SENDER ($perm) does not approve" ;; esac
+          else
+            case "$ASSOCIATION" in OWNER|MEMBER|COLLABORATOR) ok=true ;; esac
+            if [ "$ok" = false ]; then
+              earlier=$(gh issue list --repo "$GITHUB_REPOSITORY" --author "$AUTHOR" --label queued --state all --json number --jq length)
+              [ "$earlier" -gt 0 ] && ok=true
+            fi
+            if [ "$ok" = false ]; then
+              gh issue edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --add-label needs-approval
+              gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "Thanks for the request! As it is your first one, a maintainer approves it first (label \`approved\`); then it is answered here."
+            fi
+          fi
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+
+      - name: Get Muninn (latest release, checked against SHA256SUMS)
+        if: steps.gate.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/muninn && cd /tmp/muninn
+          gh release download --repo ravens-arma/ravens --pattern 'muninn-*-linux-amd64' --pattern SHA256SUMS
+          sha256sum --check --ignore-missing SHA256SUMS
+          mv muninn-*-linux-amd64 muninn && chmod +x muninn && ./muninn version
+
+      - name: Answer
+        if: steps.gate.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.issue.body }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if ! /tmp/muninn/muninn data 2>&1 | grep -q 'data request'; then
+            gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "Requests need a newer Muninn release than the one published; a maintainer will run it again."
+            exit 1
+          fi
+          printf '%s\n' "$BODY" > /tmp/body.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            status=0
+            /tmp/muninn/muninn data request -index data/index.json -queue ci/requests.json -rules ci/rules.json \
+              -by "$AUTHOR" -issue "$NUMBER" -reply /tmp/reply.md /tmp/body.md || status=$?
+            if [ "$status" -ne 0 ] && [ "$status" -ne 3 ]; then exit "$status"; fi
+            [ "$status" -eq 3 ] && break
+            git diff --quiet ci/requests.json && break
+            git add ci/requests.json
+            git commit -q -m "ci: request #$NUMBER queued"
+            git push -q origin HEAD:main && break
+            echo "push collided with another run, answering again on the newest queue"
+            [ "$attempt" -eq 5 ] && exit 1
+            sleep $((attempt * 5))
+          done
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file /tmp/reply.md
+          gh issue edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --remove-label needs-approval 2>/dev/null || true
+          if [ "$status" -eq 3 ]; then
+            gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --reason "not planned"
+          else
+            gh issue edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --add-label queued
+          fi

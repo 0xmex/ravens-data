@@ -70,6 +70,16 @@ update all of them. Each group of mods runs on its own GitHub runner and ends in
 maintainer reviews it: the label `measurement` files it like any submission, closing it drops it. Its values are
 marked **ci** and never confirm themselves: a person's measurement confirms them.
 
+**Measurement requests:** no Muninn and no server of your own needed. Open a
+[request](https://github.com/ravens-arma/ravens-data/issues/new?template=request.yml) with the mods of your modset
+(or drop your `config.json` on Muninn's page, tab "Measure modset", which fills it in; the file stays in your
+browser). `request.yml` answers with one line per mod: already measured (with the results), already waiting, or
+added with the run expected to measure it. The key is mod and version, so your version is measured even when others
+are in the data. The measuring workflow takes the queue ([ci/requests.json](ci/requests.json)) run by run, within
+the rules in [ci/rules.json](ci/rules.json): mods and download size per run, the longest wait, requests per week.
+What does not fit is not queued, and the reply says how to measure it yourself. A first request waits for a
+maintainer's approval; the results go through the same review as every measurement of the workflow.
+
 ## Why the values can be trusted
 
 - **Exact measurement:** the limits are counted in probe declarations up to the limit, and script files, classes and

@@ -1,4 +1,299 @@
 {
- "queue": [],
- "log": []
+ "queue": [
+  {
+   "guid": "6867754CA817D856",
+   "version": "1.0.16",
+   "name": "6TP - Military Free Fall",
+   "bytes": 241434156,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "60C4E0B49618CC62",
+   "version": "1.4.3",
+   "name": "ACE All in One",
+   "bytes": 23658343,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "65AD7BE594439A52",
+   "version": "1.5.42",
+   "name": "ACE All in One Dev",
+   "bytes": 66711722,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6A1AF6DD9938A580",
+   "version": "1.5.42",
+   "name": "ACE Medical AI Dev",
+   "bytes": 12546819,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "65860252A17554C7",
+   "version": "1.4.3",
+   "name": "ACE Medical Hitzones",
+   "bytes": 14674010,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "697F6DDA9FB1DC3C",
+   "version": "1.0.12",
+   "name": "ArlandBundeswehrTrainingGround",
+   "bytes": 11713010526,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "695F3EBA39E5AC0F",
+   "version": "0.0.4",
+   "name": "BFS - Custom Player Names CSI",
+   "bytes": 3006415,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6511448D5CB9B192",
+   "version": "0.0.1",
+   "name": "Bundeswehr",
+   "bytes": 11677659369,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "616549F4A150E0DD",
+   "version": "1.0.0",
+   "name": "Bundeswehr GTK Boxer",
+   "bytes": 8992135955,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "69ED10425AD6AD4C",
+   "version": "1.0.0",
+   "name": "Bundeswehr PvE Conflict",
+   "bytes": 2900083154,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "64DAF13861D46EC1",
+   "version": "1.0.0",
+   "name": "Bundeswehr Soldat Spawn US",
+   "bytes": 13903195759,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6A935E67B4A79974",
+   "version": "1.0.6",
+   "name": "Bundeswehr_Northcom_Voices",
+   "bytes": 3882531182,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "60D23A92813D0C8E",
+   "version": "1.0.22",
+   "name": "Country Flag Patches",
+   "bytes": 8881299045,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6462F8F99E61E816",
+   "version": "1.0.0",
+   "name": "EDFA RHS no bundeswehr",
+   "bytes": 8850729537,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "7C41E2A96D05B3F8",
+   "version": "1.0.6",
+   "name": "FF - FIA and AFRF Vehicles",
+   "bytes": 267884060,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6F3A9C41D27B58E6",
+   "version": "1.0.0",
+   "name": "FF - Instinct AI Compat",
+   "bytes": 215177362,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6A02B35D22BF34F1",
+   "version": "1.0.22",
+   "name": "FORTEX - RTG TEST Delete",
+   "bytes": 2224347076,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "66C2ED22F25B05C9",
+   "version": "1.0.48",
+   "name": "FORTEX Framework",
+   "bytes": 267471342,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6A90D9B2002BE559",
+   "version": "1.0.3",
+   "name": "G300 Power Bundeswehr",
+   "bytes": 559760795,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6AE326034F62AC1B",
+   "version": "1.0.1",
+   "name": "Intruder - Bundeswehr Mod",
+   "bytes": 3875485566,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "64722DADC53CB75E",
+   "version": "1.0.40",
+   "name": "NV-System",
+   "bytes": 183481200,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "69E17553CC7F23BA",
+   "version": "1.0.0",
+   "name": "PVE_Takistan",
+   "bytes": 2900078501,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "5CF4A61BE1D960C6",
+   "version": "0.17.5312",
+   "name": "RHS - Status Quo Dev",
+   "bytes": 8880851992,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6874162B316B93D2",
+   "version": "1.1.10",
+   "name": "Schulterklappen Bundeswehr",
+   "bytes": 8823330467,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6A2F10D504E00B0B",
+   "version": "1.0.5",
+   "name": "SFD Bundeswehr NVG Visible",
+   "bytes": 12658330304,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "69AF0C354A786ED3",
+   "version": "1.0.12",
+   "name": "SFD NATO_BUNDESWEHR",
+   "bytes": 23018093483,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6AF93E5B96F3017E",
+   "version": "1.0.8",
+   "name": "Silence PVE - Kunar",
+   "bytes": 2287752672,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "6AFB02DEE85D5A44",
+   "version": "1.0.3",
+   "name": "Silence PVE - Ruha",
+   "bytes": 1217343211,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "61074E6967AF669F",
+   "version": "3.0.0",
+   "name": "TC Bundeswehr Mod-Experimental",
+   "bytes": 11604986940,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "F583B9B2D9C0B25B",
+   "version": "1.0.4",
+   "name": "Triad ACE Trenches",
+   "bytes": 40771944,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "5E524E4FEECCA92B",
+   "version": "9.0.2",
+   "name": "WCS_BMP-1",
+   "bytes": 592117206,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  },
+  {
+   "guid": "628933A0D3A0D700",
+   "version": "9.1.0",
+   "name": "WCS_Mi-24V",
+   "bytes": 635548742,
+   "issue": 24,
+   "by": "0xmex",
+   "added": "2026-12-09"
+  }
+ ],
+ "log": [
+  {
+   "by": "0xmex",
+   "issue": 24,
+   "date": "2026-12-09"
+  }
+ ]
 }

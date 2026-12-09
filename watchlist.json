@@ -3,7 +3,8 @@
   "authors: every mod of these Workshop users; names: every mod whose name contains it;",
   "mods: single mods (RHS 595F2BF2F44836FB, GRS, CEOofBacon, the rest of the FschJgRgt and Edelweiss modsets);",
   "lists: the mods these mods need are measured too (RHS with its content packs, the FschJgRgt mod list). No SRS (Ben, 7 December 2026).",
-  "exclude: Edelweiss Takistan Base (6ACC6D50EE746A40), outdated, no longer needed (Ben, 7 December 2026)."
+  "exclude: Edelweiss Takistan Base (6ACC6D50EE746A40), outdated, no longer needed (Ben, 7 December 2026).",
+  "Quartermaster - Core (6B036E23C9D5EFD9) on its own, not only through the FschJgRgt list (Ben, 10 December 2026)."
  ],
  "authors": [
   "acemod",
@@ -131,7 +132,8 @@
   "686AC479236F235D",
   "6896852984E00689",
   "5EDAAE0D3CC60D6B",
-  "631CD0023FD58D35"
+  "631CD0023FD58D35",
+  "6B036E23C9D5EFD9"
  ],
  "lists": [
   "6AFB5CC76AF33FD5",

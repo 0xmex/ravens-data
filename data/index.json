@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 20,
+  "submissions": 21,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -80,7 +80,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 18,
    "classes": 39,
@@ -95,8 +95,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "2A8F80393FA071F1",
@@ -217,12 +216,12 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 198,
    "classes": 255,
    "static_kb": 368,
-   "functions_types": 76,
+   "functions_types": 77,
    "static_initializers": 12
   },
   "own": {
@@ -232,8 +231,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "65AD7BE594439A52",
@@ -359,12 +357,12 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 506,
    "classes": 678,
-   "static_kb": 1087,
-   "functions_types": 219,
+   "static_kb": 1086,
+   "functions_types": 217,
    "static_initializers": 19
   },
   "own": {
@@ -374,8 +372,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "60E573C9B04CC408",
@@ -1081,7 +1078,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 192,
    "classes": 274,
@@ -1096,8 +1093,7 @@
    "functions_types": 5,
    "static_initializers": 3
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "671F73D99978B4F2",
@@ -1259,7 +1255,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 124,
    "classes": 154,
@@ -1274,8 +1270,7 @@
    "functions_types": 6,
    "static_initializers": 2
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "65B343F799FB521B",
@@ -2318,12 +2313,12 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 853,
    "classes": 2052,
    "static_kb": 5412,
-   "functions_types": 909,
+   "functions_types": 913,
    "static_initializers": 49
   },
   "own": {
@@ -2333,8 +2328,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "60B524F7A5AE96A8",
@@ -2648,7 +2642,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 64,
    "classes": 124,
@@ -2659,12 +2653,11 @@
   "own": {
    "script_files": 1,
    "classes": 1,
-   "static_kb": 2,
+   "static_kb": 1,
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "690F67E53E6EDB09",
@@ -2855,12 +2848,12 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 790,
    "classes": 1945,
-   "static_kb": 5101,
-   "functions_types": 864,
+   "static_kb": 5104,
+   "functions_types": 863,
    "static_initializers": 49
   },
   "own": {
@@ -2870,8 +2863,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "6AE14516F96A47F2",

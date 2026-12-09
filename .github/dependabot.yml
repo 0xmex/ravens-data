@@ -1,0 +1,12 @@
+# Dependabot keeps the actions current; they are pinned by commit SHA. Its pull requests are reviewed by hand.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci"

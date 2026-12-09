@@ -33,6 +33,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # steamcmd's installer, checked against its hash (as in ravens' docker/muninn-measure/Dockerfile): when Valve
+  # publishes a new one the run fails here; check the new file and update the hash in both places.
+  STEAMCMD_URL: https://media.steampowered.com/client/installer/steamcmd_linux.tar.gz
+  STEAMCMD_SHA256: cebf0046bfd08cf45da6bc094ae47aa39ebf4155e5ede41373b579b8f1071e7c
   SERVER_APP: "1874900" # Arma Reforger Server on Steam
 
 jobs:
@@ -43,7 +47,7 @@ jobs:
       build: ${{ steps.build.outputs.build }}
       count: ${{ steps.plan.outputs.count }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Get Muninn (latest release, checked against SHA256SUMS)
         env:
@@ -58,7 +62,9 @@ jobs:
         id: build
         run: |
           mkdir -p /tmp/steamcmd && cd /tmp/steamcmd
-          curl -sSL https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar xz
+          curl -fsSL -o steamcmd.tar.gz "$STEAMCMD_URL"
+          echo "$STEAMCMD_SHA256  steamcmd.tar.gz" | sha256sum --check --strict
+          tar xzf steamcmd.tar.gz
           ./steamcmd.sh +login anonymous +app_info_update 1 +app_info_print "$SERVER_APP" +quit > info.txt || true
           build=$(awk '/"branches"/{b=1} b&&/"public"/{p=1} p&&/"buildid"/{gsub(/"/,"",$2); print $2; exit}' info.txt)
           if [ -z "$build" ]; then echo "no build id from steamcmd"; tail -n 20 info.txt; exit 1; fi
@@ -129,7 +135,9 @@ jobs:
       - name: Install the dedicated server
         run: |
           mkdir -p /tmp/steamcmd && cd /tmp/steamcmd
-          curl -sSL https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar xz
+          curl -fsSL -o steamcmd.tar.gz "$STEAMCMD_URL"
+          echo "$STEAMCMD_SHA256  steamcmd.tar.gz" | sha256sum --check --strict
+          tar xzf steamcmd.tar.gz
           # steamcmd updates itself on the first start and may stop with an error then: try again
           for i in 1 2 3; do
             ./steamcmd.sh +force_install_dir "$HOME/server" +login anonymous +app_update "$SERVER_APP" validate +quit && break
@@ -170,7 +178,7 @@ jobs:
 
       - name: Keep the report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: initcost-group-${{ matrix.group.id }}
           path: |
@@ -183,7 +191,7 @@ jobs:
     if: always() && needs.plan.result == 'success' && (needs.measure.result == 'success' || needs.measure.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Remember the server build
         # only the run that measured the watched mods: a requests-only run leaves a new build to the 04:17 run
         if: github.event.schedule == '' || github.event.schedule == '17 4 * * *'

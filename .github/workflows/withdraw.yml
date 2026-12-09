@@ -22,10 +22,20 @@ jobs:
   withdraw:
     if: >-
       !github.event.issue.pull_request &&
-      github.event.comment.author_association == 'OWNER' &&
+      contains(fromJSON('["OWNER", "MEMBER"]'), github.event.comment.author_association) &&
       startsWith(github.event.comment.body, '/withdraw')
     runs-on: ubuntu-latest
     steps:
+      # in an organization the owner comments as MEMBER: the repository permission decides, not the association
+      - name: Only maintainers withdraw
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.event.comment.user.login }}
+        run: |
+          p=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$LOGIN/permission" -q .permission)
+          echo "$LOGIN: $p"
+          case "$p" in admin|maintain) ;; *) echo "not a maintainer"; exit 1 ;; esac
+
       - uses: actions/checkout@v4
 
       - name: Get Muninn (latest release, checked against SHA256SUMS)

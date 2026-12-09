@@ -142,12 +142,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GROUP: ${{ matrix.group.id }}
-          ISSUES: ${{ join(matrix.group.issues, ' #') }}
+          ISSUES: ${{ join(matrix.group.issues, ' ') }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           game=$(jq -r .game_version "$HOME/out/initcost.json")
           {
-            if [ -n "$ISSUES" ]; then echo "Requested in #$ISSUES."; echo; fi
+            # "#" is not in the expression above: after a space YAML takes it for a comment
+            if [ -n "$ISSUES" ]; then echo "Requested in $(printf '#%s ' $ISSUES | sed 's/ $//; s/ /, /g')."; echo; fi
             echo "Measured by the [measuring workflow]($RUN), group $GROUP. **Review before filing**: the label"
             echo "\`measurement\` files it, closing the issue drops it."
             echo

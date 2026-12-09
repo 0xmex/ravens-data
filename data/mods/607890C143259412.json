@@ -89,6 +89,8 @@
       "functions_types": 1,
       "static_initializers": 0
      },
+     "withdrawn": "measured before Muninn 0.11.12 fixed the load order of its four dependencies (RHS, WCS); #11, #20 and #22 agree with each other, this one does not",
+     "withdrawn_on": "2026-12-09",
      "compile_ms": 400.5,
      "world_load_ms": 332.6
     },

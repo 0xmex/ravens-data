@@ -12,8 +12,11 @@ name: Measure watched mods
 # shown as "ci" and never confirming itself); closing it drops it. /withdraw takes filed data back.
 
 on:
+  # four runs a day (ci/rules.json run_at and runs_per_day): the 04:17 run measures the watched mods and the
+  # requests, the others only the requests
   schedule:
     - cron: "17 4 * * *"
+    - cron: "17 10,16,22 * * *"
   workflow_dispatch:
     inputs:
       all:
@@ -67,14 +70,20 @@ jobs:
         env:
           ALL: ${{ inputs.all }}
           BUILD: ${{ steps.build.outputs.build }}
+          CRON: ${{ github.event.schedule }}
         run: |
           flags=""
+          watchlist=watchlist.json
+          if [ -n "$CRON" ] && [ "$CRON" != "17 4 * * *" ]; then
+            echo '{}' > /tmp/no-watchlist.json; watchlist=/tmp/no-watchlist.json
+            echo "requests only (the watched mods are measured at 04:17)"
+          fi
           if [ "$ALL" = "true" ] || [ "$BUILD" != "$(cat ci/server-build 2>/dev/null)" ]; then flags="-all"; fi
           # measurement requests (ci/requests.json, from request.yml): the ones due in this run become groups r1, r2, …
           # pinned to their versions; Muninn marks them planned in the queue file, committed below
           queue=""
           if /tmp/muninn/muninn data 2>&1 | grep -q -- '-queue'; then queue="-queue ci/requests.json -rules ci/rules.json"; fi
-          /tmp/muninn/muninn data watch -watchlist watchlist.json -index data/index.json $flags $queue -o /tmp/plan.json
+          /tmp/muninn/muninn data watch -watchlist "$watchlist" -index data/index.json $flags $queue -o /tmp/plan.json
           echo "groups=$(jq -c '[.groups[] | {id, mods, issues: (.issues // [])}]' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
           echo "count=$(jq '.groups | length' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
           {
@@ -99,7 +108,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 8
       matrix:
         group: ${{ fromJson(needs.plan.outputs.groups) }}
     steps:
@@ -176,6 +185,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Remember the server build
+        # only the run that measured the watched mods: a requests-only run leaves a new build to the 04:17 run
+        if: github.event.schedule == '' || github.event.schedule == '17 4 * * *'
         env:
           BUILD: ${{ needs.plan.outputs.build }}
         run: |

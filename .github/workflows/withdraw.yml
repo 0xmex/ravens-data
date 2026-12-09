@@ -59,6 +59,7 @@ jobs:
           first=${reason%%[[:space:]]*}
           if [[ "$first" =~ ^[0-9A-Fa-f]{16}$ ]]; then
             mod=(-mod "$first")
+            echo "partly=1" >> "$GITHUB_OUTPUT"
             reason=$(printf '%s' "${reason#"$first"}" | sed -e 's#^[[:space:]]*##')
           fi
           set +e
@@ -81,9 +82,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE: ${{ github.event.issue.number }}
+          PARTLY: ${{ steps.withdraw.outputs.partly }}
         run: |
           gh issue comment "$ISSUE" --body-file /tmp/reply.md
-          if [ "${{ steps.withdraw.outputs.status }}" = 0 ]; then gh issue edit "$ISSUE" --add-label withdrawn; fi
+          # one mod taken back: the issue's other mods still count
+          label=withdrawn; [ "$PARTLY" = 1 ] && label=partly-withdrawn
+          if [ "${{ steps.withdraw.outputs.status }}" = 0 ]; then gh issue edit "$ISSUE" --add-label "$label"; fi
 
       - name: Fail on other errors
         if: steps.withdraw.outputs.status != '0' && steps.withdraw.outputs.status != '3'

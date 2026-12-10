@@ -1,136 +1,6 @@
 {
  "queue": [
   {
-   "guid": "6867754CA817D856",
-   "version": "1.0.16",
-   "name": "6TP - Military Free Fall",
-   "bytes": 241434156,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "60C4E0B49618CC62",
-   "version": "1.4.3",
-   "name": "ACE All in One",
-   "bytes": 23658343,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "65AD7BE594439A52",
-   "version": "1.5.42",
-   "name": "ACE All in One Dev",
-   "bytes": 66711722,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "6A1AF6DD9938A580",
-   "version": "1.5.42",
-   "name": "ACE Medical AI Dev",
-   "bytes": 12546819,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "65860252A17554C7",
-   "version": "1.4.3",
-   "name": "ACE Medical Hitzones",
-   "bytes": 14674010,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "697F6DDA9FB1DC3C",
-   "version": "1.0.12",
-   "name": "ArlandBundeswehrTrainingGround",
-   "bytes": 11713010526,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "695F3EBA39E5AC0F",
-   "version": "0.0.4",
-   "name": "BFS - Custom Player Names CSI",
-   "bytes": 3006415,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "6511448D5CB9B192",
-   "version": "0.0.1",
-   "name": "Bundeswehr",
-   "bytes": 11677659369,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "616549F4A150E0DD",
-   "version": "1.0.0",
-   "name": "Bundeswehr GTK Boxer",
-   "bytes": 8992135955,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "69ED10425AD6AD4C",
-   "version": "1.0.0",
-   "name": "Bundeswehr PvE Conflict",
-   "bytes": 2900083154,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "64DAF13861D46EC1",
-   "version": "1.0.0",
-   "name": "Bundeswehr Soldat Spawn US",
-   "bytes": 13903195759,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "6A935E67B4A79974",
-   "version": "1.0.6",
-   "name": "Bundeswehr_Northcom_Voices",
-   "bytes": 3882531182,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
-   "guid": "60D23A92813D0C8E",
-   "version": "1.0.22",
-   "name": "Country Flag Patches",
-   "bytes": 8881299045,
-   "issue": 24,
-   "by": "0xmex",
-   "added": "2026-12-09",
-   "planned": "2026-12-09T18:04:00Z"
-  },
-  {
    "guid": "6462F8F99E61E816",
    "version": "1.0.0",
    "name": "EDFA RHS no bundeswehr",
@@ -257,7 +127,8 @@
    "bytes": 23018093483,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   },
   {
    "guid": "6AF93E5B96F3017E",
@@ -266,7 +137,8 @@
    "bytes": 2287752672,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   },
   {
    "guid": "6AFB02DEE85D5A44",
@@ -275,7 +147,8 @@
    "bytes": 1217343211,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   },
   {
    "guid": "61074E6967AF669F",
@@ -284,7 +157,8 @@
    "bytes": 11604986940,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   },
   {
    "guid": "F583B9B2D9C0B25B",
@@ -293,7 +167,8 @@
    "bytes": 40771944,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   },
   {
    "guid": "5E524E4FEECCA92B",
@@ -302,7 +177,8 @@
    "bytes": 592117206,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   },
   {
    "guid": "628933A0D3A0D700",
@@ -311,7 +187,8 @@
    "bytes": 635548742,
    "issue": 24,
    "by": "0xmex",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "planned": "2026-12-10T00:54:00Z"
   }
  ],
  "log": [

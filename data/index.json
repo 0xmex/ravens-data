@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 27,
+  "submissions": 28,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -8434,6 +8434,42 @@
   "recheck": true
  },
  {
+  "guid": "6AFB02DEE85D5A44",
+  "name": "Silence PVE - Ruha",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "653CB36244ADBE0F",
+    "name": "Ruha",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.79"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 52,
+   "classes": 126,
+   "static_kb": 516,
+   "functions_types": 114,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 25,
+   "static_kb": 39,
+   "functions_types": 15,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "6864C085DBF0E9D5",
   "name": "SimMovement - Headbob",
   "game_version": "1.9.0.42",
@@ -8883,23 +8919,22 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 790,
    "classes": 1945,
-   "static_kb": 5101,
-   "functions_types": 864,
+   "static_kb": 5104,
+   "functions_types": 863,
    "static_initializers": 49
   },
   "own": {
    "script_files": 10,
    "classes": 71,
-   "static_kb": 11,
+   "static_kb": 12,
    "functions_types": 1,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "632F64CB7D65D1FC",
@@ -8967,7 +9002,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 134,
    "classes": 215,
@@ -8982,8 +9017,7 @@
    "functions_types": 3,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "688D66CBCE3CFA42",
@@ -9162,7 +9196,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 284,
    "classes": 765,
@@ -9177,8 +9211,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "612F512CD4CB21D5",
@@ -9247,7 +9280,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 280,
    "classes": 766,
@@ -9262,8 +9295,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "5E389BB9F58B79A6",

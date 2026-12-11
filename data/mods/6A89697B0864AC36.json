@@ -73,6 +73,52 @@
      "world_load_ms": 1213
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.62",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 100,
+    "classes": 329,
+    "static_kb": 1051,
+    "functions_types": 240,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 100,
+    "classes": 329,
+    "static_kb": 1051,
+    "functions_types": 240,
+    "static_initializers": 10
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 100,
+      "classes": 329,
+      "static_kb": 1051,
+      "functions_types": 240,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 100,
+      "classes": 329,
+      "static_kb": 1051,
+      "functions_types": 240,
+      "static_initializers": 10
+     },
+     "compile_ms": 85.4,
+     "world_load_ms": 597.7
+    }
+   ]
   }
  ]
 }

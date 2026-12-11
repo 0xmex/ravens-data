@@ -1,0 +1,74 @@
+{
+ "guid": "697CC096F5E423E0",
+ "name": "SplintACE",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.7",
+   "built_for": "1.7.0.54",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D4F994EA327",
+     "name": "ACE Medical Circulation Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65B343F799FB521B",
+     "name": "ACE Medical Hitzones Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 284,
+    "classes": 395,
+    "static_kb": 590,
+    "functions_types": 125,
+    "static_initializers": 18
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 10,
+    "static_kb": 30,
+    "functions_types": 7,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 284,
+      "classes": 395,
+      "static_kb": 590,
+      "functions_types": 125,
+      "static_initializers": 18
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 10,
+      "static_kb": 30,
+      "functions_types": 7,
+      "static_initializers": 0
+     },
+     "compile_ms": 45.7,
+     "world_load_ms": 722.2
+    }
+   ]
+  }
+ ]
+}

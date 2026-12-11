@@ -1,0 +1,84 @@
+{
+ "guid": "D36C5B996922FFDE",
+ "name": "NIRE - Medical Interface",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.0",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7C379CBD394D",
+     "name": "ACE Carrying Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D4F994EA327",
+     "name": "ACE Medical Circulation Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65B343F799FB521B",
+     "name": "ACE Medical Hitzones Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "6A05287AF042071B",
+     "name": "NIRE - Expanded Saline Bags",
+     "version": "1.2.3"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 306,
+    "classes": 425,
+    "static_kb": 894,
+    "functions_types": 169,
+    "static_initializers": 18
+   },
+   "own": {
+    "script_files": 23,
+    "classes": 30,
+    "static_kb": 320,
+    "functions_types": 49,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 306,
+      "classes": 425,
+      "static_kb": 894,
+      "functions_types": 169,
+      "static_initializers": 18
+     },
+     "own": {
+      "script_files": 23,
+      "classes": 30,
+      "static_kb": 320,
+      "functions_types": 49,
+      "static_initializers": 0
+     },
+     "compile_ms": 65.1,
+     "world_load_ms": 612.2
+    }
+   ]
+  }
+ ]
+}

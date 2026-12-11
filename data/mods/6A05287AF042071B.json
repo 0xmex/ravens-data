@@ -1,0 +1,69 @@
+{
+ "guid": "6A05287AF042071B",
+ "name": "NIRE - Expanded Saline Bags",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.2.3",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D4F994EA327",
+     "name": "ACE Medical Circulation Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 260,
+    "classes": 372,
+    "static_kb": 547,
+    "functions_types": 113,
+    "static_initializers": 16
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 2,
+    "static_kb": 10,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 260,
+      "classes": 372,
+      "static_kb": 547,
+      "functions_types": 113,
+      "static_initializers": 16
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 2,
+      "static_kb": 10,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 37.8,
+     "world_load_ms": 865.7
+    }
+   ]
+  }
+ ]
+}

@@ -54,6 +54,59 @@
      "world_load_ms": 330.1
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "3.2.6",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "5D0551624969C92E",
+     "name": "Zeliks Character",
+     "version": "1.1.21"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 54,
+    "classes": 78,
+    "static_kb": 168,
+    "functions_types": 33,
+    "static_initializers": 3
+   },
+   "own": {
+    "script_files": 51,
+    "classes": 64,
+    "static_kb": 166,
+    "functions_types": 32,
+    "static_initializers": 3
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 54,
+      "classes": 78,
+      "static_kb": 168,
+      "functions_types": 33,
+      "static_initializers": 3
+     },
+     "own": {
+      "script_files": 51,
+      "classes": 64,
+      "static_kb": 166,
+      "functions_types": 32,
+      "static_initializers": 3
+     },
+     "compile_ms": 23.5,
+     "world_load_ms": 1005.1
+    }
+   ]
   }
  ]
 }

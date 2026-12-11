@@ -1,0 +1,52 @@
+{
+ "guid": "69E67B11DA454B9E",
+ "name": "Screams of War",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "1.8.0.10",
+   "status": "submitted",
+   "values": {
+    "script_files": 3,
+    "classes": 3,
+    "static_kb": 2,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 3,
+    "static_kb": 2,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 3,
+      "classes": 3,
+      "static_kb": 2,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 3,
+      "static_kb": 2,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 0.8,
+     "world_load_ms": 683.5
+    }
+   ]
+  }
+ ]
+}

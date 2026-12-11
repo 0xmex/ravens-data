@@ -1,0 +1,52 @@
+{
+ "guid": "92D0A12C5DDB2DD2",
+ "name": "Dynamic Wounds and Bleeding",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.5",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 38,
+    "classes": 175,
+    "static_kb": 1733,
+    "functions_types": 257,
+    "static_initializers": 23
+   },
+   "own": {
+    "script_files": 38,
+    "classes": 175,
+    "static_kb": 1733,
+    "functions_types": 257,
+    "static_initializers": 23
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 38,
+      "classes": 175,
+      "static_kb": 1733,
+      "functions_types": 257,
+      "static_initializers": 23
+     },
+     "own": {
+      "script_files": 38,
+      "classes": 175,
+      "static_kb": 1733,
+      "functions_types": 257,
+      "static_initializers": 23
+     },
+     "compile_ms": 104.7,
+     "world_load_ms": 422.6
+    }
+   ]
+  }
+ ]
+}

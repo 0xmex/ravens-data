@@ -1,0 +1,52 @@
+{
+ "guid": "6B036E23C9D5EFD9",
+ "name": "Quartermaster - Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.9.6",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 73,
+    "classes": 176,
+    "static_kb": 875,
+    "functions_types": 229,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 73,
+    "classes": 176,
+    "static_kb": 875,
+    "functions_types": 229,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 73,
+      "classes": 176,
+      "static_kb": 875,
+      "functions_types": 229,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 73,
+      "classes": 176,
+      "static_kb": 875,
+      "functions_types": 229,
+      "static_initializers": 1
+     },
+     "compile_ms": 58.1,
+     "world_load_ms": 542
+    }
+   ]
+  }
+ ]
+}

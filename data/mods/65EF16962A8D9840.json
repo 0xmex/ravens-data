@@ -1,0 +1,69 @@
+{
+ "guid": "65EF16962A8D9840",
+ "name": "Press Gear - Expanded",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "2.2.5",
+   "built_for": "1.6.0.119",
+   "needs": [
+    {
+     "guid": "5D0551624969C92E",
+     "name": "Zeliks Character",
+     "version": "1.1.21"
+    },
+    {
+     "guid": "645F08FA9E7CDEDE",
+     "name": "Attachment Framework",
+     "version": "1.0.43"
+    },
+    {
+     "guid": "687CD82F6E41D627",
+     "name": "Attachment Framework-Core",
+     "version": "1.0.20"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 37,
+    "classes": 116,
+    "static_kb": 167,
+    "functions_types": 39,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 37,
+      "classes": 116,
+      "static_kb": 167,
+      "functions_types": 39,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 33.9,
+     "world_load_ms": 580.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "guid": "613B4DD4A91CA144",
+ "name": "LM Suppression",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.8.0",
+   "built_for": "1.8.0.10",
+   "status": "submitted",
+   "values": {
+    "script_files": 10,
+    "classes": 16,
+    "static_kb": 40,
+    "functions_types": 8,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 16,
+    "static_kb": 40,
+    "functions_types": 8,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 43,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 10,
+      "classes": 16,
+      "static_kb": 40,
+      "functions_types": 8,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 16,
+      "static_kb": 40,
+      "functions_types": 8,
+      "static_initializers": 1
+     },
+     "compile_ms": 20.9,
+     "world_load_ms": 573.5
+    }
+   ]
+  }
+ ]
+}

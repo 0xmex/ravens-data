@@ -1,0 +1,64 @@
+{
+ "guid": "6A67238B8E1268EB",
+ "name": "CTG x KOVA ATAK",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "6A49417788E13618",
+     "name": "Kova x ATAK",
+     "version": "0.0.10"
+    },
+    {
+     "guid": "6A4F3EF9908A604F",
+     "name": "Congos Tactical Graphics",
+     "version": "3.1.0"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 181,
+    "classes": 579,
+    "static_kb": 3641,
+    "functions_types": 648,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 3,
+    "static_kb": 10,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 42,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 181,
+      "classes": 579,
+      "static_kb": 3641,
+      "functions_types": 648,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 3,
+      "static_kb": 10,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 222.5,
+     "world_load_ms": -235.2
+    }
+   ]
+  }
+ ]
+}

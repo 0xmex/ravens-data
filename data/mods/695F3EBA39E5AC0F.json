@@ -109,6 +109,64 @@
      "world_load_ms": -435.4
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.4",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "5B0D1E4380971EBD",
+     "name": "COALITION Squad Interface",
+     "version": "1.9.13"
+    },
+    {
+     "guid": "695CF766C1D378B4",
+     "name": "BFS - Custom Player Names",
+     "version": "0.0.5"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 64,
+    "classes": 125,
+    "static_kb": 626,
+    "functions_types": 124,
+    "static_initializers": 140
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 2,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 42,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 64,
+      "classes": 125,
+      "static_kb": 626,
+      "functions_types": 124,
+      "static_initializers": 140
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 2,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 7.1,
+     "world_load_ms": -44.9
+    }
+   ]
   }
  ]
 }

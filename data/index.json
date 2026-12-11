@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 30,
+  "submissions": 31,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -2656,6 +2656,42 @@
   "ci": true
  },
  {
+  "guid": "695F3EBA39E5AC0F",
+  "name": "BFS - Custom Player Names CSI",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.4",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "5B0D1E4380971EBD",
+    "name": "COALITION Squad Interface",
+    "version": "1.9.13"
+   },
+   {
+    "guid": "695CF766C1D378B4",
+    "name": "BFS - Custom Player Names",
+    "version": "0.0.5"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 64,
+   "classes": 125,
+   "static_kb": 626,
+   "functions_types": 124,
+   "static_initializers": 140
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "690F67E53E6EDB09",
   "name": "BFS - F.R.I.E.S Reforged",
   "game_version": "1.9.0.42",
@@ -3829,7 +3865,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 320,
    "classes": 514,
@@ -3844,8 +3880,7 @@
    "functions_types": 0,
    "static_initializers": 0
   },
-  "ci": true,
-  "recheck": true
+  "ci": true
  },
  {
   "guid": "6A935A70063F13E8",
@@ -3971,6 +4006,30 @@
   "ci": true
  },
  {
+  "guid": "6AD6C63AAC2A63D1",
+  "name": "Congos Mission Architect",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.0",
+  "built_for": "1.9.0.37",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 35,
+   "classes": 311,
+   "static_kb": 1154,
+   "functions_types": 232,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 35,
+   "classes": 311,
+   "static_kb": 1154,
+   "functions_types": 232,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A4F3EF9908A604F",
   "name": "Congos Tactical Graphics",
   "game_version": "1.9.0.42",
@@ -3990,6 +4049,61 @@
    "classes": 184,
    "static_kb": 1107,
    "functions_types": 189,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ACF34A9864D2487",
+  "name": "Congos Weather System",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.1.5",
+  "built_for": "1.9.0.37",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 25,
+   "classes": 54,
+   "static_kb": 158,
+   "functions_types": 33,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 54,
+   "static_kb": 158,
+   "functions_types": 33,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "B96FB253D82E7CE1",
+  "name": "Congos Weather System - Desert",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.1.0",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "6ACF34A9864D2487",
+    "name": "Congos Weather System",
+    "version": "0.1.5"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 31,
+   "classes": 70,
+   "static_kb": 255,
+   "functions_types": 48,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 16,
+   "static_kb": 97,
+   "functions_types": 15,
    "static_initializers": 0
   },
   "ci": true
@@ -4190,6 +4304,42 @@
   "ci": true
  },
  {
+  "guid": "6A67238B8E1268EB",
+  "name": "CTG x KOVA ATAK",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "6A49417788E13618",
+    "name": "Kova x ATAK",
+    "version": "0.0.10"
+   },
+   {
+    "guid": "6A4F3EF9908A604F",
+    "name": "Congos Tactical Graphics",
+    "version": "3.1.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 181,
+   "classes": 579,
+   "static_kb": 3641,
+   "functions_types": 648,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 10,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "66E37EA95CE3245F",
   "name": "Date Sync",
   "game_version": "1.9.0.42",
@@ -4250,6 +4400,42 @@
    "static_kb": 9055,
    "functions_types": 1624,
    "static_initializers": -4
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC31403A357B39A",
+  "name": "Dead Body Drag",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "65AD7C379CBD394D",
+    "name": "ACE Carrying Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 131,
+   "classes": 214,
+   "static_kb": 287,
+   "functions_types": 64,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 8,
+   "static_kb": 16,
+   "functions_types": 5,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -6073,6 +6259,30 @@
   "recheck": true
  },
  {
+  "guid": "B076785601A267E3",
+  "name": "Kinetic SFX",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.37",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 11,
+   "classes": 40,
+   "static_kb": 193,
+   "functions_types": 28,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 11,
+   "classes": 40,
+   "static_kb": 193,
+   "functions_types": 28,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "6A49417788E13618",
   "name": "Kova x ATAK",
   "game_version": "1.9.0.42",
@@ -6600,6 +6810,42 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "652CFB1896E2AA24",
+  "name": "More Vanilla Vehicles",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.29",
+  "built_for": "1.6.0.119",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "632F64CB7D65D1FC",
+    "name": "TraceVehCore",
+    "version": "1.0.67"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 276,
+   "classes": 720,
+   "static_kb": 2056,
+   "functions_types": 378,
+   "static_initializers": 1
   },
   "own": {
    "script_files": 0,

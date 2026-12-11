@@ -1,0 +1,64 @@
+{
+ "guid": "6AC31403A357B39A",
+ "name": "Dead Body Drag",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "65AD7C379CBD394D",
+     "name": "ACE Carrying Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 131,
+    "classes": 214,
+    "static_kb": 287,
+    "functions_types": 64,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 8,
+    "static_kb": 16,
+    "functions_types": 5,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 42,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 131,
+      "classes": 214,
+      "static_kb": 287,
+      "functions_types": 64,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 8,
+      "static_kb": 16,
+      "functions_types": 5,
+      "static_initializers": 0
+     },
+     "compile_ms": -13.1,
+     "world_load_ms": -471.8
+    }
+   ]
+  }
+ ]
+}

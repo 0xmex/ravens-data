@@ -1,0 +1,52 @@
+{
+ "guid": "B076785601A267E3",
+ "name": "Kinetic SFX",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.2",
+   "built_for": "1.9.0.37",
+   "status": "submitted",
+   "values": {
+    "script_files": 11,
+    "classes": 40,
+    "static_kb": 193,
+    "functions_types": 28,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 11,
+    "classes": 40,
+    "static_kb": 193,
+    "functions_types": 28,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 42,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 11,
+      "classes": 40,
+      "static_kb": 193,
+      "functions_types": 28,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 11,
+      "classes": 40,
+      "static_kb": 193,
+      "functions_types": 28,
+      "static_initializers": 1
+     },
+     "compile_ms": 31.6,
+     "world_load_ms": -168.9
+    }
+   ]
+  }
+ ]
+}

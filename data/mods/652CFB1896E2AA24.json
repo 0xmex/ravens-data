@@ -1,0 +1,64 @@
+{
+ "guid": "652CFB1896E2AA24",
+ "name": "More Vanilla Vehicles",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.29",
+   "built_for": "1.6.0.119",
+   "needs": [
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "632F64CB7D65D1FC",
+     "name": "TraceVehCore",
+     "version": "1.0.67"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 276,
+    "classes": 720,
+    "static_kb": 2056,
+    "functions_types": 378,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 42,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 276,
+      "classes": 720,
+      "static_kb": 2056,
+      "functions_types": 378,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 139.6,
+     "world_load_ms": -176
+    }
+   ]
+  }
+ ]
+}

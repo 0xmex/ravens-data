@@ -1,0 +1,59 @@
+{
+ "guid": "B96FB253D82E7CE1",
+ "name": "Congos Weather System - Desert",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.1.0",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "6ACF34A9864D2487",
+     "name": "Congos Weather System",
+     "version": "0.1.5"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 31,
+    "classes": 70,
+    "static_kb": 255,
+    "functions_types": 48,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 6,
+    "classes": 16,
+    "static_kb": 97,
+    "functions_types": 15,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 42,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-10",
+     "added": "2026-12-11",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 31,
+      "classes": 70,
+      "static_kb": 255,
+      "functions_types": 48,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 6,
+      "classes": 16,
+      "static_kb": 97,
+      "functions_types": 15,
+      "static_initializers": 0
+     },
+     "compile_ms": 3,
+     "world_load_ms": 40.4
+    }
+   ]
+  }
+ ]
+}
